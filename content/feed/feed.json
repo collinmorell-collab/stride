@@ -1,6 +1,192 @@
 {
-  "updated": "2026-11-29T18:33:38.460Z",
+  "updated": "2026-11-30T23:10:57.894Z",
   "items": [
+    {
+      "id": "c14e84e29b",
+      "date": "2026-11-29T23:58:09.000Z",
+      "added": "2026-11-30T23:09:54.501Z",
+      "source": "Simon Willison",
+      "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "category": "pm",
+      "title": "Simon Willison on Lenny's Podcast: \"Coding is solved — now what?\"",
+      "summary": "Simon Willison's second Lenny appearance argues the hard part of software has shifted away from writing code toward deciding what to build, reviewing agent output, and owning quality — a direct challenge to how PMs and engineers split work.",
+      "why": "You use Claude Code daily; this episode reframes your job as spec-writing, review and taste rather than code, from a source Lenny vouches for.",
+      "score": 10,
+      "mustKnow": true,
+      "related": [
+        "b0",
+        "b1"
+      ],
+      "cards": [
+        {
+          "front": "What does \"coding is solved\" actually claim?",
+          "back": "Not that software is free — that producing code is now cheap, so the bottleneck moves to deciding what to build, verifying output, and taking responsibility for it."
+        },
+        {
+          "front": "If agents write the code, what's the PM's new leverage?",
+          "back": "Clear specs, good evaluation/review loops, and judgement about quality and scope — the parts a model can't own."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "According to the \"coding is solved\" argument, where does the main bottleneck in software work move?",
+          "options": [
+            "To specifying the work and verifying what the agent produced",
+            "To writing more precise low-level code by hand",
+            "To choosing the cheapest model for each coding task",
+            "To hiring more engineers to keep pace with agents"
+          ],
+          "answer": 0,
+          "why": "The claim is that code generation is cheap now, so judgement, specification and review become the scarce, valuable work."
+        }
+      ]
+    },
+    {
+      "id": "c13aec133d",
+      "date": "2026-11-30T22:30:49.000Z",
+      "added": "2026-11-30T23:09:54.501Z",
+      "source": "Claude Code releases",
+      "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+      "category": "claude-code",
+      "title": "Claude Code v2.1.333: REVIEW.md rules and stopping a single agent",
+      "summary": "The new release lets /code-review follow a REVIEW.md file on your repo's default branch, so code review follows your team's written standards. You can also stop one agent inside a multi-agent workflow while others keep running.",
+      "why": "REVIEW.md is a PM-friendly lever: you can write review standards in plain English and have Claude enforce them on every review.",
+      "score": 8,
+      "mustKnow": true,
+      "related": [
+        "b0",
+        "a5"
+      ],
+      "cards": [
+        {
+          "front": "REVIEW.md (Claude Code)",
+          "back": "A markdown file on your repo's default branch that tells /code-review what standards to check — like CLAUDE.md, but for reviews."
+        },
+        {
+          "front": "New multi-agent control in v2.1.333",
+          "back": "You can stop one running agent in a workflow while the other agents continue, instead of killing the whole run."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What does adding a REVIEW.md to your repository's default branch do in Claude Code?",
+          "options": [
+            "Gives /code-review the standards it should check against",
+            "Replaces CLAUSE-style memory files for all Claude sessions",
+            "Automatically opens a pull request after each review",
+            "Logs every review result to your git history as a commit"
+          ],
+          "answer": 0,
+          "why": "REVIEW.md is a repo-level instruction file that local /code-review runs now follow."
+        }
+      ]
+    },
+    {
+      "id": "d4370e1411",
+      "date": "2026-11-30T13:04:13.000Z",
+      "added": "2026-11-30T23:09:54.501Z",
+      "source": "Lenny's Newsletter",
+      "link": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with",
+      "category": "pm",
+      "title": "A working AI video stack: Claude Opus 5.5, Gemini 4 Neon, Suno, HyperFrames",
+      "summary": "How I AI walks through five real video workflows: recordings into shorts, changelogs into music-video style product clips, and blog posts into animated podcasts — plus which model the host reaches for in each step.",
+      "why": "Concrete, copyable workflows for turning your product changelogs and docs into shareable video with tools you can try this week.",
+      "score": 8,
+      "mustKnow": false,
+      "related": [
+        "c2"
+      ],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "43488b28ee",
+      "date": "2026-11-30T16:02:00.000Z",
+      "added": "2026-11-30T23:09:54.501Z",
+      "source": "Lenny's Newsletter",
+      "link": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench",
+      "category": "pm",
+      "title": "Lenny's weekly roundup: a late-2026 model bench for everyday work",
+      "summary": "The How I AI roundup shares which models the host currently uses for which jobs — a practical personal benchmark rather than leaderboard scores — alongside the AI video workflow episode.",
+      "why": "A quick way to sanity-check your own model defaults against someone who tests them constantly for product work.",
+      "score": 7,
+      "mustKnow": false,
+      "related": [
+        "c2"
+      ],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "1aac4b3cae",
+      "date": "2026-11-30T22:03:20.000Z",
+      "added": "2026-11-30T23:09:54.501Z",
+      "source": "One Useful Thing (Ethan Mollick)",
+      "link": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+      "category": "pm",
+      "title": "Ethan Mollick: AI is single-player, but companies are multiplayer",
+      "summary": "Mollick argues individual productivity gains from AI rarely become organizational gains, because workflows, incentives and handoffs stay unchanged. Organizations need redesigned processes, not just better tools or more licences.",
+      "why": "Explains why your team's Claude Code wins don't show up in company metrics — and what a PM can actually change about that.",
+      "score": 8,
+      "mustKnow": false,
+      "related": [],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "b146203d81",
+      "date": "2026-11-30T15:00:00.000Z",
+      "added": "2026-11-30T23:09:54.501Z",
+      "source": "Latent Space",
+      "link": "https://latent.space/p/canva/",
+      "category": "builders",
+      "title": "How Canva builds and evaluates its own AI models",
+      "summary": "Canva's head of AI Research discusses two in-house models — one that plans and generates images, one that edits designs — plus how they run evals and use MCP to connect models to the product.",
+      "why": "A rare look at eval practice and MCP integration inside a real product org, directly useful for shipping production AI features.",
+      "score": 7,
+      "mustKnow": false,
+      "related": [
+        "c2"
+      ],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "8aca65860e",
+      "date": "2026-11-30T17:00:00.000Z",
+      "added": "2026-11-30T23:09:54.501Z",
+      "source": "Google AI",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "category": "builders",
+      "title": "Google's Antigravity lead on agent-driven software engineering",
+      "summary": "Varun Mohan describes how autonomous coding agents plus Gemini 4 change daily engineering: more parallel agent runs, more review surface, and new habits around trusting and verifying agent output.",
+      "why": "Useful competitive context for your Claude Code / Copilot / Cline stack and where multi-agent workflows are heading.",
+      "score": 6,
+      "mustKnow": false,
+      "related": [
+        "b0"
+      ],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "91211e9b28",
+      "date": "2026-11-30T22:02:40.000Z",
+      "added": "2026-11-30T23:09:54.501Z",
+      "source": "Latent Space",
+      "link": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
+      "category": "labs",
+      "title": "Two years into \"Situational Awareness\": what held up, what didn't",
+      "summary": "A retrospective on the influential AI-scaling forecast: which predictions landed, why the author now expects a faster 2027, and where investors think the thesis overshoots.",
+      "why": "Helps you calibrate how fast to plan for capability jumps without buying the hype wholesale.",
+      "score": 6,
+      "mustKnow": false,
+      "related": [
+        "c2"
+      ],
+      "cards": [],
+      "quiz": []
+    },
     {
       "id": "ac63da5907",
       "date": "2026-11-29T13:31:32.000Z",
@@ -8978,196 +9164,126 @@
       ],
       "cards": [],
       "quiz": []
-    },
-    {
-      "id": "f6301490aa",
-      "date": "2026-10-01T05:25:16.000Z",
-      "added": "2026-10-01T16:55:31.736Z",
-      "source": "Product Growth (Aakash Gupta)",
-      "link": "https://www.news.aakashg.com/p/harness-engineering",
-      "category": "builders",
-      "title": "Harness engineering: the new core skill for AI product builders",
-      "summary": "Aakash Gupta argues that beyond prompts and context, the real work is the 'harness' — the scaffolding of tools, memory, retries, evals and guardrails wrapped around a model that turns it into a reliable product.",
-      "why": "This names the exact layer you own as a PM shipping agents: the harness, not the model, decides whether your product works in production.",
-      "score": 9,
-      "mustKnow": true,
-      "related": [
-        "b0",
-        "c1"
-      ],
-      "cards": [
-        {
-          "front": "What is a 'harness' around an LLM?",
-          "back": "The surrounding system — tool definitions, context assembly, memory, retries, validation, evals and guardrails — that turns a raw model into a dependable product."
-        },
-        {
-          "front": "Prompt vs context vs harness engineering",
-          "back": "Prompt = wording of the instruction; context = what information gets into the window; harness = the whole runtime loop and safety net around the model."
-        }
-      ],
-      "quiz": [
-        {
-          "q": "Which change is an example of harness engineering rather than prompt engineering?",
-          "options": [
-            "Adding automatic retries and output validation around each model call",
-            "Rewriting the system instruction to be clearer and more specific",
-            "Adding few-shot examples showing the desired answer format",
-            "Asking the model to think step by step before answering"
-          ],
-          "answer": 0,
-          "why": "Retries and validation are part of the runtime scaffolding (the harness); the other three are all edits to the text sent to the model."
-        }
-      ]
-    },
-    {
-      "id": "a4df635e20",
-      "date": "2026-10-01T16:40:24.000Z",
-      "added": "2026-10-01T16:55:31.736Z",
-      "source": "AWS Machine Learning Blog",
-      "link": "https://aws.amazon.com/blogs/machine-learning/building-ambient-agents-with-amazon-bedrock-agentcore-from-event-driven-signals-to-human-in-the-loop-workflows/",
-      "category": "builders",
-      "title": "Event-driven 'ambient' agents on Bedrock AgentCore, Lambda and SQS",
-      "summary": "AWS walks through agents triggered by events — a file upload, a schedule, an alert — rather than a chat message, using queues, Lambda and DynamoDB, plus an ask_human tool and a review queue for approvals.",
-      "why": "This is your exact production stack, and it shows the pattern for agents that work in the background with a human approval step.",
-      "score": 9,
-      "mustKnow": true,
-      "related": [
-        "b1"
-      ],
-      "cards": [
-        {
-          "front": "Ambient agent",
-          "back": "An agent triggered by an event (file upload, schedule, alert) instead of a user prompt — it runs in the background and only surfaces when it needs a human."
-        },
-        {
-          "front": "Human-in-the-loop via an 'ask_human' tool",
-          "back": "The agent treats asking a person as just another tool call: it pauses, writes a job to a queue/table, and resumes once someone answers."
-        }
-      ],
-      "quiz": [
-        {
-          "q": "What mainly distinguishes an ambient agent from a chat agent?",
-          "options": [
-            "It is started by system events rather than by a user message",
-            "It uses a smaller, cheaper model to reduce running costs",
-            "It cannot call external tools, only read stored data",
-            "It runs entirely on the user's device instead of the cloud"
-          ],
-          "answer": 0,
-          "why": "Ambient agents are event-driven — uploads, schedules, alerts start them — rather than waiting for someone to type a prompt."
-        }
-      ]
-    },
-    {
-      "id": "15e70ee5e4",
-      "date": "2026-09-30T20:01:45.000Z",
-      "added": "2026-10-01T16:55:31.736Z",
-      "source": "Google DeepMind",
-      "link": "https://deepmind.google/blog/gemini-4-argon-our-next-era-of-frontier-intelligence/",
-      "category": "labs",
-      "title": "Google DeepMind announces Gemini 4 Argon",
-      "summary": "DeepMind unveiled Gemini 4 Argon as its new frontier model, reportedly with up to a million tokens of output. Access is initially limited to a restricted trusted-tester program rather than general availability.",
-      "why": "Keeps your model landscape map current; huge output limits change what document- and code-generation features are feasible to spec.",
-      "score": 8,
-      "mustKnow": false,
-      "related": [
-        "c2"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "ee61659f96",
-      "date": "2026-10-01T10:54:12.000Z",
-      "added": "2026-10-01T16:55:31.736Z",
-      "source": "One Useful Thing (Ethan Mollick)",
-      "link": "https://www.oneusefulthing.org/p/the-dot-and-the-swarm",
-      "category": "pm",
-      "title": "Ethan Mollick on single agents versus swarms",
-      "summary": "Mollick contrasts concentrating work in one strong model with orchestrating many cooperating agents, arguing through the 'bitter lesson' that scale and general methods usually beat hand-built coordination structures.",
-      "why": "Useful framing when deciding whether your next feature needs a multi-agent architecture or just a better single model and harness.",
-      "score": 8,
-      "mustKnow": false,
-      "related": [
-        "c1"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "4fb3caa1ba",
-      "date": "2026-10-01T06:29:01.000Z",
-      "added": "2026-10-01T16:55:31.736Z",
-      "source": "Simon Willison",
-      "link": "https://simonwillison.net/2026/Oct/1/matthew-green/",
-      "category": "builders",
-      "title": "Sandboxes alone won't stop rogue agents",
-      "summary": "A cryptographer argues agent worms are plausible: a prompt-injection payload hijacks one agent, and agents sharing files or workspaces pass the instructions along, so isolation per-agent doesn't contain the spread.",
-      "why": "A concrete risk to raise in design reviews for your production agents: shared storage between agents is an attack path, not just plumbing.",
-      "score": 7,
-      "mustKnow": false,
-      "related": [
-        "b1"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "1a601b09c6",
-      "date": "2026-09-30T22:23:40.000Z",
-      "added": "2026-10-01T16:55:31.736Z",
-      "source": "Latent Space",
-      "link": "https://www.latent.space/p/devday-2026",
-      "category": "labs",
-      "title": "OpenAI's computer-use team on where agents that click are heading",
-      "summary": "A DevDay interview with OpenAI's computer-use and API platform leads covers why browser-operating agents are improving faster than critics claim, and how the team shipped a competing product in about a week.",
-      "why": "Computer-use agents could replace integrations you'd otherwise have to build; worth knowing their current limits before planning roadmap bets.",
-      "score": 7,
-      "mustKnow": false,
-      "related": [
-        "c2"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "957c29ef0f",
-      "date": "2026-10-01T16:32:23.000Z",
-      "added": "2026-10-01T16:55:31.736Z",
-      "source": "AWS Machine Learning Blog",
-      "link": "https://aws.amazon.com/blogs/machine-learning/implementing-multi-environment-access-for-claude-platform-on-aws/",
-      "category": "builders",
-      "title": "Giving teams safe multi-environment access to Claude on AWS",
-      "summary": "AWS describes patterns for one Claude subscription serving many environments: cross-account signed requests for AWS workloads, workspace-scoped API keys for developers, and federated login for outside systems, with isolation per workspace.",
-      "why": "Explains how access and cost separation for Claude usage works at your company — handy vocabulary when security reviews your agent plans.",
-      "score": 6,
-      "mustKnow": false,
-      "related": [
-        "a1"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "efce1daa2f",
-      "date": "2026-09-30T19:10:13.000Z",
-      "added": "2026-10-01T16:55:31.736Z",
-      "source": "Claude Code releases",
-      "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.286",
-      "category": "claude-code",
-      "title": "Claude Code 2.1.286: clearer permission prompts",
-      "summary": "Stacked permission requests now show a counter like '2 of 5', long lists get clickable 'N more' rows in fullscreen, and a bug spawning multiple login browser windows across processes and IDE extensions is fixed.",
-      "why": "Small quality-of-life wins you'll notice daily — you can now tell how many approvals are still waiting behind the current one.",
-      "score": 6,
-      "mustKnow": false,
-      "related": [
-        "b0"
-      ],
-      "cards": [],
-      "quiz": []
     }
   ],
   "weekly": [
+    {
+      "weekOf": "2026-11-30",
+      "created": "2026-11-30T23:10:57.889Z",
+      "headline": "Coding gets \"solved,\" Gemini 4 Neon takes Lenny's crown, and your Bedrock stack gets enterprise data controls",
+      "script": "Good morning. Five things this week, and they all land close to your job.\n\nFirst, Lenny had Simon Willison back on, with the blunt title: coding is solved, now what? Willison's argument is that agents now handle most implementation, so the scarce skills become deciding what to build, writing a clear spec, reviewing output, and owning quality. That's a PM skill set. If you've ever felt like a fraud driving Claude Code without an engineering background, this episode says you're holding the part that still matters.\n\nSecond, Lenny ran twenty-five realistic product tasks across the frontier models. Gemini 4 Neon came out on top, Claude Opus 5.5 was the least annoying everyday driver, and GPT-6.2 underdelivered against the hype. Treat that as a nudge to re-check your defaults, not to switch religions.\n\nThird, and this one is your actual stack: AWS Bedrock launched a Trusted Access API. It's one place to discover and enroll in model provider programs, and the first two in public preview are Anthropic's Enterprise Frontier Safeguards and Enterprise Data Controls. These are exactly the answers security and legal will ask you for about how your production agents handle data.\n\nFourth, Aakash Gupta published a practical four-step guide to AI evals: define what good looks like, build a test set, score outputs, iterate. Without evals you genuinely cannot tell if your Bedrock agents improved or just changed. This is the highest-leverage thing you could learn this month.\n\nFifth, Claude Code shipped a REVIEW dot M-D file. Put your team's review standards in plain English on your default branch, and slash code-review follows them every time. Same release lets you stop one agent in a multi-agent run without killing the others.\n\nTwo quick bonuses: Willison says ask a text model for S-V-G or H-T-M-L diagrams instead of using an image generator, and Aakash open-sourced his whole podcast transcript archive with an MCP server. Enjoy the walk.",
+      "top5": [
+        {
+          "title": "Simon Willison on Lenny: \"Coding is solved — now what?\"",
+          "link": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
+          "source": "Lenny's Newsletter",
+          "why": "It reframes the scarce skills as spec-writing, review and taste — which is your job description, not an engineer's."
+        },
+        {
+          "title": "Lenny's late-2026 model bench: Gemini 4 Neon beats GPT-6.2 and Claude",
+          "link": "https://www.lennysnewsletter.com/p/gemini-4-neon-beat-gpt-62-and-claude",
+          "source": "Lenny's Newsletter",
+          "why": "Twenty-five real PM tasks is a far better guide to your daily model defaults than any leaderboard."
+        },
+        {
+          "title": "AWS Bedrock adds a Trusted Access API with new Claude data controls",
+          "link": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/",
+          "source": "AWS Machine Learning Blog",
+          "why": "Your production agents run on Bedrock plus Claude, so these enrollment-based data controls are what security and legal will ask you about."
+        },
+        {
+          "title": "A PM's 4-step guide to building AI evals",
+          "link": "https://www.news.aakashg.com/p/practical-ai-evals",
+          "source": "Product Growth (Aakash Gupta)",
+          "why": "Evals are the one technical practice a PM can own end to end, and without them you're guessing whether your agents got better."
+        },
+        {
+          "title": "Claude Code v2.1.333: REVIEW.md rules and stopping a single agent",
+          "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+          "source": "Claude Code releases",
+          "why": "You can now write review standards in plain English and have every code review enforce them, no code required."
+        }
+      ],
+      "cards": [
+        {
+          "front": "REVIEW.md (Claude Code 2.1.333)",
+          "back": "A plain-English file on your repo's default branch holding your team's code review standards. The /code-review command follows it automatically. Same release also lets you stop one agent inside a multi-agent run while the others keep going."
+        },
+        {
+          "front": "Lenny's late-2026 model verdict (25 PM-style tasks)",
+          "back": "Gemini 4 Neon ranked best overall; Claude Opus 5.5 was the most pleasant everyday driver; GPT-6.2 underperformed its hype. A practitioner's task-based comparison, not leaderboard scores."
+        },
+        {
+          "front": "Bedrock Trusted Access API",
+          "back": "One AWS Bedrock API to discover and enroll in model-provider programs. First two, in public preview: Anthropic's Enterprise Frontier Safeguards and Enterprise Data Controls — giving enterprises more say over how their data is handled with Claude."
+        },
+        {
+          "front": "The 4-step eval loop for AI features",
+          "back": "1) Define what a good output looks like. 2) Build a test set from real cases. 3) Score outputs against your criteria. 4) Iterate and re-run. Unlike public benchmarks, evals measure *your* task."
+        },
+        {
+          "front": "\"Coding is solved\" thesis (Simon Willison on Lenny)",
+          "back": "Agents now handle most implementation, so the bottleneck moves to deciding what to build, writing clear specs, reviewing agent output, testing, and owning quality — judgment and taste over typing code."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "In Claude Code, what is REVIEW.md used for?",
+          "options": [
+            "Holding review standards on the default branch that /code-review applies",
+            "Holding standing project instructions loaded at the start of each session",
+            "Holding a running log of past review comments for the team",
+            "Holding the list of MCP skills a repo is allowed to execute"
+          ],
+          "answer": 0,
+          "why": "REVIEW.md, new in v2.1.333, lets /code-review follow your team's written standards. Standing session instructions are CLAUDE.md; skill execution is gated by hooks."
+        },
+        {
+          "q": "What does Bedrock's new Trusted Access API actually give you?",
+          "options": [
+            "A single way to discover and enroll in model-provider programs",
+            "A permission layer for sharing models across AWS accounts",
+            "A pipeline for fine-tuning Claude on your private company data",
+            "A router that picks the cheapest provider for each request"
+          ],
+          "answer": 0,
+          "why": "It's an enrollment and discovery API; the first two programs in public preview are Anthropic's Enterprise Frontier Safeguards and Enterprise Data Controls."
+        },
+        {
+          "q": "What best distinguishes an eval from a benchmark?",
+          "options": [
+            "It scores outputs against cases drawn from your own product",
+            "It compares models on a shared public test like SWE-bench",
+            "It measures response latency and token cost under real load",
+            "It blocks unsafe or off-policy answers before users see them"
+          ],
+          "answer": 0,
+          "why": "Benchmarks are standardized public tests; evals are built from your real use cases with your own definition of a good output."
+        }
+      ],
+      "stale": [
+        {
+          "unit": "c2",
+          "note": "The pricing and tier list is out of date: it names Claude Opus 5 at $5/$25 per MTok as current, but Claude Opus 5.5 is now the model in general use (Lenny's late-2026 bench calls it the best everyday driver). Prices for the 5.5 generation need re-checking before the quick-math example is trusted."
+        },
+        {
+          "unit": "c2",
+          "note": "The frontier-lab framing needs refreshing: Gemini 4 Neon has put Google DeepMind back on top of LiveBench and Lenny's 25-task PM bench, while GPT-6.2 underdelivered — so 'closed models are usually the most capable' now has a clear current leader. Also worth adding Z.ai (GLM-5.4) to the list of labs beyond Meta/Mistral/DeepSeek/xAI."
+        },
+        {
+          "unit": "b1",
+          "note": "The MCP section says MCP tools come from connected services and look like mcp__jira__search. As of Claude Code 2.1.332, MCP servers can also ship *skills*, which appear in the slash menu as server:skill, and a new hook can block shell commands a skill tries to run at load time (with an 'always allow' option)."
+        },
+        {
+          "unit": "b1",
+          "note": "The subagent explanation should note that since v2.1.333 you can stop an individual agent in a multi-agent workflow while the others keep running — previously it was effectively all-or-nothing."
+        },
+        {
+          "unit": "b0",
+          "note": "The CLAUDE.md section is now incomplete: REVIEW.md is a second plain-English standing-instructions file, read from the repo's default branch, that /code-review follows for team review standards."
+        }
+      ]
+    },
     {
       "weekOf": "2026-11-23",
       "created": "2026-11-23T21:57:12.596Z",
@@ -9998,145 +10114,33 @@
           "note": "The harness list ('Cursor, Cline and Copilot's agent mode') could add that Claude Code's default Haiku model is now claude-haiku-5-5 with 1M context, since the unit already names Opus/Sonnet/Haiku as the model options."
         }
       ]
-    },
-    {
-      "weekOf": "2026-10-05",
-      "created": "2026-10-05T19:07:27.701Z",
-      "headline": "Sonnet 5.5 and GPT-6.1 Sol make good models cheap — so the harness, not the model, is now your product",
-      "script": "Good morning. Five things this week, and the theme is simple: frontier quality got cheaper, so the work moves to everything wrapped around the model.\n\nFirst, Claude Sonnet 5.5. Same list price as Sonnet 5, but roughly thirty percent faster and up to thirty percent cheaper per task, with a million-token context and benchmark wins across the board. Claude Code version two-point-one-two-eight-four already makes it your default Sonnet, and it's on Bedrock. So your daily tool and your production agents both get cheaper and quicker with no rewrite.\n\nSecond, OpenAI shipped GPT-6.1 Sol: close to flagship-level reasoning for coding and computer use at about a fifth of the price of their top model, and it's already generally available on Amazon Bedrock. Two price drops in one week means the question stops being can we afford this call, and becomes what should the agent now do on every request.\n\nThird, Aakash Gupta's piece on harness engineering. The harness is the scaffolding around the model: tools, memory, retries, evaluations and guardrails. His argument is that this layer, not the model choice, decides whether your product works in production. That is exactly the layer you own as a product manager.\n\nFourth, AWS published a walkthrough of ambient agents: agents triggered by a file upload, a schedule or an alert instead of a chat message, built on AgentCore with Lambda, queues and DynamoDB, plus an ask-human tool and a review queue for approvals. That is your stack, and it's the blueprint for background agents with a human checkpoint.\n\nFifth, Claude Code introduced Mods, letting plugins change deeper agent behaviour, including a built-in side agent that flags things you or Claude missed. Turn it on today.\n\nTwo quick ones worth a thought: OpenAI started selling visual ads inside ChatGPT, and Simon Willison is arguing every pay-per-use AI API needs hard budget caps. With looping agents on Lambda, that one's personal.",
-      "top5": [
-        {
-          "title": "Claude Sonnet 5.5: faster, cheaper, now the Claude Code default",
-          "link": "https://simonwillison.net/2026/Sep/28/claude-sonnet-5-5/",
-          "source": "Simon Willison",
-          "why": "Your everyday workhorse in Claude Code and on Bedrock just got about 30% faster and cheaper per task at the same list price, with no quality tradeoff."
-        },
-        {
-          "title": "GPT-6.1 Sol: near-flagship quality at roughly a fifth of the price, live on Bedrock",
-          "link": "https://openai.com/index/introducing-gpt-6-1-sol",
-          "source": "OpenAI",
-          "why": "A second big price-per-quality drop this week, available on your own stack, which resets what your agents can afford to do per request."
-        },
-        {
-          "title": "Harness engineering: the new core skill for AI product builders",
-          "link": "https://www.news.aakashg.com/p/harness-engineering",
-          "source": "Product Growth (Aakash Gupta)",
-          "why": "This names the layer you actually own as a PM — tools, memory, retries, evals, guardrails — and argues it, not the model, determines production reliability."
-        },
-        {
-          "title": "Event-driven 'ambient' agents on Bedrock AgentCore, Lambda and SQS",
-          "link": "https://aws.amazon.com/blogs/machine-learning/building-ambient-agents-with-amazon-bedrock-agentcore-from-event-driven-signals-to-human-in-the-loop-workflows/",
-          "source": "AWS Machine Learning Blog",
-          "why": "It's your exact production stack, showing agents triggered by events rather than chat, with a human approval queue built in."
-        },
-        {
-          "title": "Claude Code 2.1.287 adds Mods and a 'You should know' watchdog agent",
-          "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.287",
-          "source": "Claude Code releases",
-          "why": "A background side agent that flags what you or Claude missed is a free quality upgrade on the tool you use every day."
-        }
-      ],
-      "cards": [
-        {
-          "front": "Claude Sonnet 5.5 — what changed?",
-          "back": "Same list price as Sonnet 5 ($2 in / $10 out per million tokens) but ~30% faster and up to 30% cheaper per task, benchmark wins across the board, 1M-token context. It's the default Sonnet in Claude Code from v2.1.284 and is available on Amazon Bedrock."
-        },
-        {
-          "front": "GPT-6.1 Sol",
-          "back": "OpenAI model claiming close to Astra-level reasoning for coding, computer use and professional tasks at roughly 20% of Astra's API token prices. Already generally available on Amazon Bedrock, so a Bedrock team can switch without leaving its stack."
-        },
-        {
-          "front": "Harness (harness engineering)",
-          "back": "Everything wrapped around the model that makes it a product: tools, memory, retries, evals and guardrails. Aakash Gupta's argument: the harness, not the model choice, decides whether an AI feature is reliable in production — and it's the PM's layer."
-        },
-        {
-          "front": "Ambient agent",
-          "back": "An agent triggered by an event — a file upload, a schedule, an alert — instead of a chat message. AWS's pattern uses Bedrock AgentCore with Lambda, SQS queues and DynamoDB, plus an ask_human tool and a review queue so a person approves sensitive steps."
-        },
-        {
-          "front": "Claude Mods",
-          "back": "Introduced in Claude Code 2.1.287: plugins that can alter deeper agent behaviour, not just add commands. Ships with a built-in 'You should know' mod — a side agent that runs alongside your session and flags things you or Claude may have missed."
-        }
-      ],
-      "quiz": [
-        {
-          "q": "In AI product work, what does the term \"harness\" refer to?",
-          "options": [
-            "The scaffolding of tools, memory, retries, evals and guardrails around a model",
-            "The post-training stage that turns a base model into a helpful assistant",
-            "The downloadable set of weights you get with an open-weights model release",
-            "The hidden scratch-work tokens a reasoning model writes before its answer"
-          ],
-          "answer": 0,
-          "why": "The harness is the engineering layer wrapped around the model — Claude Code is one. The other options describe post-training, open weights and reasoning tokens."
-        },
-        {
-          "q": "What makes GPT-6.1 Sol notable for a team already building on Amazon Bedrock?",
-          "options": [
-            "Near-flagship reasoning at roughly a fifth of the top model's token price, generally available on Bedrock",
-            "A context window of one million tokens offered first through a restricted trusted-tester programme",
-            "An open-weights release you can download and host inside your own AWS account",
-            "A fine-tuning-only model that needs your own labelled examples before it can be used"
-          ],
-          "answer": 0,
-          "why": "Sol's pitch is near-Astra quality at about 20% of the price, already GA on Bedrock. The trusted-tester framing describes Gemini 4 Argon; Sol is neither open weights nor fine-tuning-only."
-        },
-        {
-          "q": "Which description matches an \"ambient\" agent as AWS describes the pattern?",
-          "options": [
-            "An agent triggered by events such as uploads, schedules or alerts, with a human approval step",
-            "An agent that keeps one long chat session open and shares a single growing context window",
-            "An agent that drives a browser, clicking through pages to complete tasks on your behalf",
-            "An agent that rewrites its own system prompt between runs to improve its future answers"
-          ],
-          "answer": 0,
-          "why": "Ambient agents are event-driven rather than chat-driven, built on queues, Lambda and a human review queue. The clicking agent is computer use; the others are unrelated patterns."
-        }
-      ],
-      "stale": [
-        {
-          "unit": "c2",
-          "note": "The tier list and the 'as of September 2026' price table are out of date. Claude Sonnet 5.5 is now the current Sonnet (and the default Sonnet in Claude Code v2.1.284): same $2 in / $10 out per MTok list price as Sonnet 5, but roughly 30% faster and up to 30% cheaper per task, with a 1M-token context. The Sonnet 5 row should be relabelled or Sonnet 5.5 added."
-        },
-        {
-          "unit": "c2",
-          "note": "'The same Claude models are available in Anthropic's API, AWS Bedrock and Google Cloud. Same brain, different front door' understates Bedrock. Bedrock is now a multi-vendor menu: OpenAI's GPT-6.1 Sol is generally available there, and xAI's Grok 4.7 (500K context, four reasoning-effort levels) was added this week — so model choice on your own stack is no longer Claude-only."
-        },
-        {
-          "unit": "c2",
-          "note": "The regional/deployment framing is incomplete: Bedrock now offers in-region inference for Claude Opus 5 and Sonnet 5 in Seoul, Sonnet 5 in Singapore, in-country inference in India, and Anthropic's newest Opus and Sonnet models in AWS GovCloud — relevant to the 'different front door and billing' point."
-        },
-        {
-          "unit": "b0",
-          "note": "The harness description should note that Claude Code's harness is now extensible from the outside: v2.1.287 added Claude Mods (plugins that change deeper agent behaviour, including a built-in side agent that flags missed issues), alongside plugins and agent skills such as AWS's aws-ai-ml skill."
-        },
-        {
-          "unit": "b1",
-          "note": "Two tool details changed: WebFetch can now be switched off entirely via an environment variable (v2.1.285), and Read deny rules now also apply to @-mentioned files and hold inside compound shell commands (v2.1.289) — worth adding to the permissions discussion, which currently implies permission rules only cover Write, Edit and Bash."
-        }
-      ]
     }
   ],
   "stale": [
     {
-      "unit": "b1",
-      "note": "The lesson says Write, Edit and Bash 'are the ones that ask your permission'. As of Claude Code v2.1.328, auto permission mode is the starting mode for interactive sessions and now works through Amazon Bedrock and other gateways with Opus 4.6 and Sonnet 4.6 — so by default Claude may perform many of these actions without a per-action prompt. The lesson should explain auto mode and how to check which mode a session started in.",
-      "flagged": "2026-11-23T21:57:12.596Z"
-    },
-    {
-      "unit": "b0",
-      "note": "The harness description predates Code Mode. Claude Code v2.1.326 lets Code Mode run alongside agent teams, and v2.1.331 enables Code Mode for sessions running on Amazon Bedrock, Google's Agent Platform, Microsoft Foundry and Claude Platform on AWS — relevant since the reader's company is on Bedrock. Recent releases also added enterprise sign-in via the Anthropic Enterprise Admin Console, which applies org settings and the cloud provider/gateway automatically, so 'your settings' may no longer be purely local.",
-      "flagged": "2026-11-23T21:57:12.596Z"
-    },
-    {
-      "unit": "c1",
-      "note": "The line 'Many apps let you set an effort level' now understates the detail: Google's Gemini 4 family exposes low/medium/high on one variant and an additional 'xhigh' level on two others, so effort is a tiered, model-specific dial rather than a single uniform setting.",
-      "flagged": "2026-11-23T21:57:12.596Z"
+      "unit": "c2",
+      "note": "The pricing and tier list is out of date: it names Claude Opus 5 at $5/$25 per MTok as current, but Claude Opus 5.5 is now the model in general use (Lenny's late-2026 bench calls it the best everyday driver). Prices for the 5.5 generation need re-checking before the quick-math example is trusted.",
+      "flagged": "2026-11-30T23:10:57.889Z"
     },
     {
       "unit": "c2",
-      "note": "The pricing table is explicitly dated September 2026 and should be re-checked. This week OpenAI shipped GPT-6.2 Astra (frontier) and Sol (cheap workhorse) with large price cuts versus the previous frontier tier, and Google shipped Gemini 4 Neon, a mid-tier model reported near frontier-level scores — so the implied gap between 'cheap tier' and 'frontier tier' quality in the tiers lesson is narrower than written. Also worth noting: Anthropic has now completed an IPO, so the 'who makes the models' framing of labs as private frontier labs needs updating.",
-      "flagged": "2026-11-23T21:57:12.596Z"
+      "note": "The frontier-lab framing needs refreshing: Gemini 4 Neon has put Google DeepMind back on top of LiveBench and Lenny's 25-task PM bench, while GPT-6.2 underdelivered — so 'closed models are usually the most capable' now has a clear current leader. Also worth adding Z.ai (GLM-5.4) to the list of labs beyond Meta/Mistral/DeepSeek/xAI.",
+      "flagged": "2026-11-30T23:10:57.889Z"
+    },
+    {
+      "unit": "b1",
+      "note": "The MCP section says MCP tools come from connected services and look like mcp__jira__search. As of Claude Code 2.1.332, MCP servers can also ship *skills*, which appear in the slash menu as server:skill, and a new hook can block shell commands a skill tries to run at load time (with an 'always allow' option).",
+      "flagged": "2026-11-30T23:10:57.889Z"
+    },
+    {
+      "unit": "b1",
+      "note": "The subagent explanation should note that since v2.1.333 you can stop an individual agent in a multi-agent workflow while the others keep running — previously it was effectively all-or-nothing.",
+      "flagged": "2026-11-30T23:10:57.889Z"
+    },
+    {
+      "unit": "b0",
+      "note": "The CLAUDE.md section is now incomplete: REVIEW.md is a second plain-English standing-instructions file, read from the repo's default branch, that /code-review follows for team review standards.",
+      "flagged": "2026-11-30T23:10:57.889Z"
     }
   ]
 }
