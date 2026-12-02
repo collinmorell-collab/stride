@@ -1,6 +1,158 @@
 {
-  "updated": "2026-11-30T23:10:57.894Z",
+  "updated": "2026-12-02T07:36:34.693Z",
   "items": [
+    {
+      "id": "efd89cc739",
+      "date": "2026-12-01T14:03:50.000Z",
+      "added": "2026-12-02T07:36:34.688Z",
+      "source": "Lenny's Newsletter",
+      "link": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
+      "category": "pm",
+      "title": "Lenny: How to talk to executives — be brief, brilliant, and gone",
+      "summary": "Lenny's newsletter on high-stakes executive communication: lead with the decision you need, cut the backstory, keep it short, and leave before you over-explain.",
+      "why": "You pitch AI agent work to leadership; this is a reusable script for getting decisions instead of discussion.",
+      "score": 9,
+      "mustKnow": false,
+      "related": [],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "876c240085",
+      "date": "2026-12-02T00:18:49.000Z",
+      "added": "2026-12-02T07:36:34.688Z",
+      "source": "Product Growth (Aakash Gupta)",
+      "link": "https://www.news.aakashg.com/p/evals-llm-judge",
+      "category": "pm",
+      "title": "Hims & Hers CPO on shipping a patient-facing AI agent using evals",
+      "summary": "Dheerja Kaur explains how her team put an AI agent in front of patients with doctors reviewing outputs, relying on evaluation suites to control quality, plus what she expects from AI PMs.",
+      "why": "A concrete playbook for evals and human-in-the-loop that maps directly onto your production agents on Lambda and Bedrock.",
+      "score": 9,
+      "mustKnow": true,
+      "related": [
+        "c1"
+      ],
+      "cards": [
+        {
+          "front": "What is an \"eval\" in AI product work?",
+          "back": "A repeatable test set that scores a model or agent's outputs against expected behaviour, so you can catch regressions before users do."
+        },
+        {
+          "front": "What does \"human in the loop\" mean for a patient-facing agent?",
+          "back": "A qualified person (here, a doctor) reviews or approves the agent's output before it affects the user, limiting the blast radius of mistakes."
+        },
+        {
+          "front": "What does an AI PM own that a classic PM doesn't?",
+          "back": "Defining quality criteria, building and maintaining the eval set, and deciding where humans must review — not just the feature spec."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Why do teams build eval suites before launching a customer-facing AI agent?",
+          "options": [
+            "To measure output quality repeatedly and catch regressions after prompt or model changes",
+            "To reduce the cost per token the model charges during normal production traffic",
+            "To let the model fine-tune itself automatically on new customer conversations",
+            "To speed up responses by caching common answers before the user asks them"
+          ],
+          "answer": 0,
+          "why": "Evals are scored test sets for quality and regression detection; they don't affect pricing, training or latency."
+        }
+      ]
+    },
+    {
+      "id": "b0bd07ea6e",
+      "date": "2026-12-02T00:02:51.000Z",
+      "added": "2026-12-02T07:36:34.688Z",
+      "source": "Latent Space",
+      "link": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+      "category": "labs",
+      "title": "Amazon releases Ergo, a frontier-class open-weights model",
+      "summary": "Amazon's Ergo (1.1T parameters, ~55B active via mixture-of-experts) is reported as the leading US open-weights model, putting Amazon unexpectedly near the frontier.",
+      "why": "Your stack runs on Bedrock — an Amazon frontier model likely lands there first and could change your model choices.",
+      "score": 8,
+      "mustKnow": true,
+      "related": [
+        "c2"
+      ],
+      "cards": [
+        {
+          "front": "What does \"open weights\" mean?",
+          "back": "The trained model parameters are downloadable, so anyone can run or host the model themselves — unlike API-only closed models."
+        },
+        {
+          "front": "Mixture of Experts (MoE), e.g. 1.1T-A55B",
+          "back": "The model has 1.1T total parameters but only activates ~55B per token, giving big-model quality at much lower compute cost per request."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A model is described as \"1.1T-A55B\". What does the A55B part tell you?",
+          "options": [
+            "Only about 55B parameters are activated to process each token",
+            "The model was trained on roughly 55 billion documents of text",
+            "It can hold about 55 billion tokens in its context window at once",
+            "It costs about 55 cents per billion tokens served to customers"
+          ],
+          "answer": 0,
+          "why": "In mixture-of-experts naming, the 'A' figure is active parameters per token, which drives inference cost."
+        }
+      ]
+    },
+    {
+      "id": "67731e5dc3",
+      "date": "2026-12-01T20:18:12.000Z",
+      "added": "2026-12-02T07:36:34.688Z",
+      "source": "Latent Space",
+      "link": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
+      "category": "labs",
+      "title": "Inside Gemini 4: how Google DeepMind got back to the frontier",
+      "summary": "DeepMind engineers describe how Gemini 4 was trained and evaluated for real software engineering tasks — long-running agentic work, tool use, and verification rather than chat benchmarks.",
+      "why": "Helps you compare Gemini against Claude when choosing models, and shows what \"agentic coding ability\" actually measures.",
+      "score": 7,
+      "mustKnow": false,
+      "related": [
+        "c2"
+      ],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "574d73863e",
+      "date": "2026-12-01T16:30:00.000Z",
+      "added": "2026-12-02T07:36:34.688Z",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/openai-aws-reinvent-2026",
+      "category": "builders",
+      "title": "OpenAI and AWS deepen their partnership at re:Invent",
+      "summary": "OpenAI and AWS expand their deal, aimed at enterprise production deployments and security use cases — another sign AWS wants to be neutral ground for every frontier model.",
+      "why": "Your company builds on AWS; more model choice inside the AWS perimeter affects procurement and architecture decisions.",
+      "score": 7,
+      "mustKnow": false,
+      "related": [
+        "c2"
+      ],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "33cf1593c0",
+      "date": "2026-12-01T22:12:28.000Z",
+      "added": "2026-12-02T07:36:34.688Z",
+      "source": "Claude Code releases",
+      "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+      "category": "claude-code",
+      "title": "Claude Code 2.1.334 adds search to the model picker",
+      "summary": "The /model command now shows a search box when more than 25 models are listed, matching both display names and model IDs, with keyboard shortcuts for quick selection.",
+      "why": "Small but real: switching models mid-session gets faster now that the list has grown long.",
+      "score": 6,
+      "mustKnow": false,
+      "related": [
+        "b0"
+      ],
+      "cards": [],
+      "quiz": []
+    },
     {
       "id": "c14e84e29b",
       "date": "2026-11-29T23:58:09.000Z",
@@ -8969,198 +9121,6 @@
       "related": [
         "b1",
         "a3"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "287cb9c642",
-      "date": "2026-10-01T18:43:19.000Z",
-      "added": "2026-10-02T16:08:24.831Z",
-      "source": "Claude Code releases",
-      "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.287",
-      "category": "claude-code",
-      "title": "Claude Code 2.1.287: plugins can now change Claude's behavior, plus a 'You should know' watchdog",
-      "summary": "New release introduces Claude Mods, letting plugins alter deeper agent behavior, and ships a built-in mod that runs a side agent flagging things you or Claude may have missed. Also adds a new session filter.",
-      "why": "You use Claude Code daily; a background agent that catches your blind spots is a direct quality upgrade worth enabling today.",
-      "score": 9,
-      "mustKnow": true,
-      "related": [
-        "b0",
-        "b1"
-      ],
-      "cards": [
-        {
-          "front": "Claude Mods",
-          "back": "A Claude Code plugin capability that lets plugins modify deeper agent behavior, not just add commands or context."
-        },
-        {
-          "front": "'You should know' mod",
-          "back": "Built-in Claude Code plugin where a side agent watches your session and flags risks or omissions. Enable via /plugin enable cc-plugin-you-should-know@builtin."
-        },
-        {
-          "front": "What is a side agent?",
-          "back": "A second AI process running alongside your main session with its own job — here, reviewing work rather than doing it."
-        }
-      ],
-      "quiz": [
-        {
-          "q": "What is new about 'Claude Mods' compared with earlier Claude Code plugins?",
-          "options": [
-            "Plugins can modify deeper agent behavior, not only add commands",
-            "Plugins can be installed without restarting the session",
-            "Plugins can run on a remote server instead of locally",
-            "Plugins can be written in any programming language"
-          ],
-          "answer": 0,
-          "why": "Mods extend plugins from adding surface features to changing how the agent itself behaves."
-        }
-      ]
-    },
-    {
-      "id": "60dd895033",
-      "date": "2026-10-02T15:46:05.000Z",
-      "added": "2026-10-02T16:08:24.831Z",
-      "source": "AWS Machine Learning Blog",
-      "link": "https://aws.amazon.com/blogs/machine-learning/add-secure-web-search-to-claude-desktop-with-amazon-bedrock-agentcore/",
-      "category": "builders",
-      "title": "Giving a Bedrock-hosted Claude live web search via AgentCore Gateway",
-      "summary": "AWS walks through wiring Claude Desktop on Bedrock to a web search tool through Bedrock AgentCore Gateway, with token-based login handled by IAM Identity Center and Cognito so access is authenticated per user.",
-      "why": "Your production agents run on Bedrock; this is the standard pattern for adding tools to an agent with real enterprise auth.",
-      "score": 8,
-      "mustKnow": true,
-      "related": [
-        "b1",
-        "a1"
-      ],
-      "cards": [
-        {
-          "front": "Knowledge cutoff",
-          "back": "The date after which a model has no training data. Without a search or retrieval tool, it can't know newer facts."
-        },
-        {
-          "front": "Bedrock AgentCore Gateway",
-          "back": "AWS service that exposes tools/APIs to an agent through a managed, authenticated endpoint instead of each app wiring tools itself."
-        },
-        {
-          "front": "JWT auth (in one line)",
-          "back": "A signed token proving who the caller is, passed with each request so the gateway can allow or deny the tool call."
-        }
-      ],
-      "quiz": [
-        {
-          "q": "Why does an agent need a search tool rather than just a bigger model?",
-          "options": [
-            "The model cannot know events after its training cutoff",
-            "Larger models use more tokens than tool calls do",
-            "Tool calls are always cheaper than model inference",
-            "Search results are stored in the model's context window permanently"
-          ],
-          "answer": 0,
-          "why": "Tools exist to fetch facts the model was never trained on; size doesn't fix a cutoff date."
-        }
-      ]
-    },
-    {
-      "id": "d81483cb0d",
-      "date": "2026-10-02T14:04:49.000Z",
-      "added": "2026-10-02T16:08:24.831Z",
-      "source": "Latent Space",
-      "link": "https://www.latent.space/p/airbnb",
-      "category": "pm",
-      "title": "Airbnb's AI rebuild, led by Meta's former Llama chief",
-      "summary": "Ahmad Al-Dahle, previously head of Meta's Llama models, discusses applying AI at Airbnb both internally — how teams build products — and externally in the guest experience.",
-      "why": "A rare look at how a consumer product org actually restructures PM and engineering workflows around AI, not just ships AI features.",
-      "score": 8,
-      "mustKnow": false,
-      "related": [
-        "c2"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "443df385e8",
-      "date": "2026-10-01T17:34:56.000Z",
-      "added": "2026-10-02T16:08:24.831Z",
-      "source": "AWS Machine Learning Blog",
-      "link": "https://aws.amazon.com/blogs/machine-learning/build-agent-memory-with-nvidia-nemo-agent-toolkit-and-amazon-s3-vectors/",
-      "category": "builders",
-      "title": "How agent memory actually works, using S3 Vectors as the store",
-      "summary": "Walkthrough of a memory subsystem for multi-agent apps: storing embeddings in Amazon S3 Vectors as a persistent memory provider so agents recall prior context, demonstrated on an investment research workflow.",
-      "why": "Memory is the piece most PMs underestimate when scoping agents; this shows concretely what 'the agent remembers' means in infrastructure terms.",
-      "score": 7,
-      "mustKnow": false,
-      "related": [
-        "c1"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "1122627a66",
-      "date": "2026-10-02T15:00:00.000Z",
-      "added": "2026-10-02T16:08:24.831Z",
-      "source": "Google AI",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-september-2026/",
-      "category": "labs",
-      "title": "Google's September 2026 AI roundup",
-      "summary": "A consolidated recap of everything Google shipped across its AI products and models last month — a fast way to catch up on one major lab's direction in a single read.",
-      "why": "Cheap way to keep your mental model of the competitive landscape current without tracking every launch separately.",
-      "score": 7,
-      "mustKnow": false,
-      "related": [
-        "c2"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "7e67b43cf9",
-      "date": "2026-10-01T17:00:00.000Z",
-      "added": "2026-10-02T16:08:24.831Z",
-      "source": "OpenAI",
-      "link": "https://openai.com/index/the-eternal-complement",
-      "category": "pm",
-      "title": "OpenAI essay: the bottleneck is execution, not ideas",
-      "summary": "An argument that AI's biggest economic effect may come from compressing the routine execution work surrounding breakthroughs, making follow-through — not ideation — the scarce input that sets the pace of progress.",
-      "why": "Reframes where to point AI in your roadmap: automate the grinding execution layer rather than chasing idea-generation features.",
-      "score": 7,
-      "mustKnow": false,
-      "related": [],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "b9de1bc88d",
-      "date": "2026-10-01T22:06:14.000Z",
-      "added": "2026-10-02T16:08:24.831Z",
-      "source": "AWS Machine Learning Blog",
-      "link": "https://aws.amazon.com/blogs/machine-learning/scaling-cloud-migrations-with-agentic-ai-on-amazon-bedrock-agentcore/",
-      "category": "builders",
-      "title": "A multi-agent system for enterprise cloud migrations on Bedrock AgentCore",
-      "summary": "AWS Professional Services describes splitting a migration into specialist agents — discovery, infrastructure code generation, governance, post-migration ops — claiming infrastructure code work dropped from weeks to minutes.",
-      "why": "A clear template for decomposing a messy enterprise process into narrow agents, on the same Bedrock stack your team ships on.",
-      "score": 6,
-      "mustKnow": false,
-      "related": [],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "22b95dcb28",
-      "date": "2026-10-02T06:40:53.000Z",
-      "added": "2026-10-02T16:08:24.831Z",
-      "source": "Latent Space",
-      "link": "https://www.latent.space/p/ainews-pi-10-pi-durable-and-aie-nyc",
-      "category": "builders",
-      "title": "Pi 1.0: the minimalist agent harness goes stable",
-      "summary": "Newsletter covering the 1.0 release of Pi, a deliberately stripped-down agent harness now with TypeScript support, plus notes from the AI Engineer NYC event on where agent scaffolding is heading.",
-      "why": "'Harness' is the layer Claude Code sits in; watching minimal harnesses helps you judge what your tools actually add.",
-      "score": 6,
-      "mustKnow": false,
-      "related": [
-        "b0"
       ],
       "cards": [],
       "quiz": []
