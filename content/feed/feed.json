@@ -1,6 +1,171 @@
 {
-  "updated": "2026-12-02T07:36:34.693Z",
+  "updated": "2026-12-03T12:20:17.383Z",
   "items": [
+    {
+      "id": "708d098abf",
+      "date": "2026-12-03T00:17:36.000Z",
+      "added": "2026-12-03T12:20:17.377Z",
+      "source": "Claude Code releases",
+      "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+      "category": "claude-code",
+      "title": "Claude Code 2.1.335: one-command remote MCP setup and Tab completion for slash commands",
+      "summary": "New release lets you register a remote MCP server as a claude.ai connector straight from the terminal (paid plans), and adds Tab autocomplete for arguments in /model, /effort, /mcp, /advisor, /tui, /color and plugin/config menus.",
+      "why": "You live in Claude Code; connectors and slash-command arguments get faster to set up and less error-prone to type.",
+      "score": 8,
+      "mustKnow": true,
+      "related": [
+        "b0",
+        "a3"
+      ],
+      "cards": [
+        {
+          "front": "What is an MCP server?",
+          "back": "A small service that exposes tools or data (e.g. Jira, docs, a database) to an AI client like Claude Code through the Model Context Protocol."
+        },
+        {
+          "front": "What does `claude mcp add --web` do?",
+          "back": "Registers a remote MCP server as a claude.ai connector from your terminal, so the same tool is available beyond your local session (paid plans)."
+        },
+        {
+          "front": "What does Tab do in Claude Code slash commands now?",
+          "back": "Autocompletes arguments for /model, /effort, /mcp, /advisor, /tui, /color and entries in plugin/config menus."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "In Claude Code, what does adding an MCP server actually give you?",
+          "options": [
+            "Access to external tools and data sources the model can call",
+            "A larger context window for the current conversation",
+            "A cheaper pricing tier for long coding sessions",
+            "Automatic commits and pushes to your Bitbucket repo"
+          ],
+          "answer": 0,
+          "why": "MCP is a standard way to connect a client like Claude Code to external tools/data; it doesn't change context size, pricing, or Git behaviour by itself."
+        }
+      ]
+    },
+    {
+      "id": "97eeb16efc",
+      "date": "2026-12-02T08:00:00.000Z",
+      "added": "2026-12-03T12:20:17.377Z",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "category": "labs",
+      "title": "Amazon, Anthropic, OpenAI and others issue urgent call to move to post-quantum encryption",
+      "summary": "Eight major tech and AI companies jointly back a U.S. push to adopt NIST's post-quantum cryptography standards quickly. Commentary suggests the urgency stems from private AI-related disclosures, not just future quantum computers.",
+      "why": "Your production agents on AWS run on encrypted traffic; expect security-review questions and roadmap asks about post-quantum readiness soon.",
+      "score": 8,
+      "mustKnow": true,
+      "related": [
+        "a1"
+      ],
+      "cards": [
+        {
+          "front": "Post-quantum cryptography (PQC)",
+          "back": "Encryption algorithms designed to stay secure even against attackers with quantum computers; NIST has standardised the first set."
+        },
+        {
+          "front": "Why the urgency now, per the advisory?",
+          "back": "\"Harvest now, decrypt later\" risk plus AI-driven cryptanalysis concerns — encrypted data stolen today could be read once attacks improve."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What problem is post-quantum cryptography meant to solve?",
+          "options": [
+            "Today's public-key encryption could be broken by future attacks",
+            "Encrypted traffic is too slow for high-volume AI services",
+            "Model weights can be extracted from a hosted API endpoint",
+            "Passwords are reused across unrelated web services"
+          ],
+          "answer": 0,
+          "why": "PQC replaces public-key algorithms like RSA/ECC that future quantum (or improved) attacks could break, including data captured today and decrypted later."
+        }
+      ]
+    },
+    {
+      "id": "f1aac8320c",
+      "date": "2026-12-03T00:32:32.000Z",
+      "added": "2026-12-03T12:20:17.377Z",
+      "source": "Product Growth (Aakash Gupta)",
+      "link": "https://www.news.aakashg.com/p/build-chatgpt-plugin",
+      "category": "pm",
+      "title": "How a ChatGPT plugin became a $500K ARR channel in a week",
+      "summary": "MagicPath founder Pietro Schirano walks through getting a ChatGPT plugin built, featured by OpenAI, and sustaining growth afterwards — effectively a playbook for treating assistant app stores as a distribution channel.",
+      "why": "Assistant plugin stores are becoming a real acquisition channel; useful framing if you ever pitch an AI surface for your product.",
+      "score": 8,
+      "mustKnow": false,
+      "related": [],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "472e764eb8",
+      "date": "2026-12-02T00:00:00.000Z",
+      "added": "2026-12-03T12:20:17.377Z",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "category": "pm",
+      "title": "OpenAI's proactive \"dots\" assistants go worldwide for ChatGPT Plus",
+      "summary": "Dots — assistants that act on their own across your connected apps rather than waiting for prompts — are now available to all ChatGPT Plus users globally, pushing proactive agents into mainstream consumer use.",
+      "why": "Proactive, always-on agents set new user expectations; worth testing to see what your own agent UX will be compared against.",
+      "score": 7,
+      "mustKnow": false,
+      "related": [],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "a7ba952ed8",
+      "date": "2026-12-02T01:05:00.000Z",
+      "added": "2026-12-03T12:20:17.377Z",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "category": "pm",
+      "title": "Salesforce workflows come to ChatGPT and dots",
+      "summary": "An expanded OpenAI–Salesforce partnership pipes sales, marketing and revenue-ops workflows into ChatGPT and dots via an updated plugin, letting users run CRM actions from the assistant instead of the app.",
+      "why": "Shows the shift from \"AI inside your product\" to \"your product inside the assistant\" — a strategic question for your roadmap.",
+      "score": 7,
+      "mustKnow": false,
+      "related": [],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "f2921a4160",
+      "date": "2026-12-02T20:00:00.000Z",
+      "added": "2026-12-03T12:20:17.377Z",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "category": "pm",
+      "title": "OpenAI data on who actually uses frontier reasoning models at work",
+      "summary": "OpenAI's economic research tracks growth in business use of top-end reasoning models and breaks down how adoption differs by job role and by the capabilities people need.",
+      "why": "Useful benchmark data for arguing where expensive reasoning models earn their cost in your product and team.",
+      "score": 7,
+      "mustKnow": false,
+      "related": [
+        "c2"
+      ],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "f9f78bf750",
+      "date": "2026-12-02T00:00:00.000Z",
+      "added": "2026-12-03T12:20:17.377Z",
+      "source": "OpenAI",
+      "link": "https://openai.com/business/customer-stories/momentic",
+      "category": "builders",
+      "title": "Momentic's agents keep software tests alive as products change",
+      "summary": "Momentic uses frontier models to run agents that execute workflow tests, bug-bash apps and diagnose failures, auto-adapting tests when the UI shifts instead of breaking on every change.",
+      "why": "A concrete example of a production agent with a clear job and feedback loop — a pattern to copy when scoping your own agents.",
+      "score": 6,
+      "mustKnow": false,
+      "related": [],
+      "cards": [],
+      "quiz": []
+    },
     {
       "id": "efd89cc739",
       "date": "2026-12-01T14:03:50.000Z",
@@ -9042,85 +9207,6 @@
       "related": [
         "b1",
         "b0"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "8e206c4d9e",
-      "date": "2026-10-02T16:15:00.000Z",
-      "added": "2026-10-03T14:35:27.680Z",
-      "source": "OpenAI",
-      "link": "https://openai.com/index/practical-guide-building-gpt-6",
-      "category": "labs",
-      "title": "OpenAI publishes a practical guide to picking GPT-6 models",
-      "summary": "OpenAI released guidance for teams choosing among the GPT-6 family: how to match model size to task, dial reasoning effort up or down, write better prompts and skills, orchestrate tool calls, and harden workflows for production.",
-      "why": "You pick models for agents at work; this gives you a vocabulary for cost-vs-reasoning tradeoffs you can reuse on Bedrock too.",
-      "score": 8,
-      "mustKnow": true,
-      "related": [
-        "c2",
-        "c1"
-      ],
-      "cards": [
-        {
-          "front": "Reasoning effort (as a model setting)",
-          "back": "A dial that controls how much internal thinking a model does before answering. Higher = better on hard tasks, but slower and more expensive."
-        },
-        {
-          "front": "Why not always use the biggest model?",
-          "back": "Latency and cost scale with model size and reasoning effort. Most production steps (routing, extraction, formatting) run fine on smaller models."
-        },
-        {
-          "front": "What is a 'skill' in a model guide?",
-          "back": "A packaged instruction set / procedure the model can load for a recurring task, rather than re-explaining it in every prompt."
-        }
-      ],
-      "quiz": [
-        {
-          "q": "A product step just extracts dates from short emails, thousands of times a day. What's the usual right call?",
-          "options": [
-            "Use a small model with low reasoning effort to keep cost and latency down",
-            "Use the largest model with high reasoning effort for maximum accuracy",
-            "Use the largest model but shorten the prompt to control spend",
-            "Use a small model with maximum reasoning effort to compensate for its size"
-          ],
-          "answer": 0,
-          "why": "High-volume, low-complexity tasks don't benefit from extra reasoning; the gain is noise while cost and latency rise sharply."
-        }
-      ]
-    },
-    {
-      "id": "9f2dde650f",
-      "date": "2026-10-02T23:01:00.000Z",
-      "added": "2026-10-03T14:35:27.680Z",
-      "source": "Anthropic",
-      "link": "https://www.anthropic.com/news/claude-frontier-academy",
-      "category": "labs",
-      "title": "Anthropic commits $100M to train 10,000 'deployed engineers'",
-      "summary": "Anthropic announced Claude Frontier Academy, a $100M program to train 10,000 people by end of 2027 as Frontier Deployed Engineers — practitioners who embed with customers to ship real Claude deployments to Anthropic's internal standard.",
-      "why": "Signals that the scarce skill is deploying agents well, not building models — a credible career lane for a technically-curious PM.",
-      "score": 7,
-      "mustKnow": false,
-      "related": [],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "21904a5fc0",
-      "date": "2026-10-02T20:19:57.000Z",
-      "added": "2026-10-03T14:35:27.680Z",
-      "source": "Claude Code releases",
-      "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.288",
-      "category": "claude-code",
-      "title": "Claude Code 2.1.288: cloud sessions get GitHub CLI, selection API for mods",
-      "summary": "This release adds a built-in gh api command for cloud sessions whose image lacks the GitHub CLI, fixes stray control characters leaking into the terminal from filenames and errors, and exposes the last text you selected to mods.",
-      "why": "Mostly plumbing, but the cleaner terminal output and cloud-session GitHub access affect you if you run Claude Code sessions remotely.",
-      "score": 6,
-      "mustKnow": false,
-      "related": [
-        "b1",
-        "a3"
       ],
       "cards": [],
       "quiz": []

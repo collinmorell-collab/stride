@@ -11326,5 +11326,69 @@
   "67731e5dc3": {
     "source": "latent-space",
     "at": "2026-12-02T07:36:01.779Z"
+  },
+  "f1aac8320c": {
+    "source": "product-growth",
+    "at": "2026-12-03T12:19:32.857Z"
+  },
+  "276e5717ea": {
+    "source": "anthropic",
+    "at": "2026-12-03T12:19:33.058Z"
+  },
+  "f2921a4160": {
+    "source": "openai",
+    "at": "2026-12-03T12:19:33.311Z"
+  },
+  "94e1925493": {
+    "source": "openai",
+    "at": "2026-12-03T12:19:33.311Z"
+  },
+  "a7ba952ed8": {
+    "source": "openai",
+    "at": "2026-12-03T12:19:33.311Z"
+  },
+  "97eeb16efc": {
+    "source": "openai",
+    "at": "2026-12-03T12:19:33.311Z"
+  },
+  "257bab04e1": {
+    "source": "openai",
+    "at": "2026-12-03T12:19:33.311Z"
+  },
+  "f9f78bf750": {
+    "source": "openai",
+    "at": "2026-12-03T12:19:33.311Z"
+  },
+  "472e764eb8": {
+    "source": "openai",
+    "at": "2026-12-03T12:19:33.311Z"
+  },
+  "10efd2d033": {
+    "source": "deepmind",
+    "at": "2026-12-03T12:19:33.966Z"
+  },
+  "708d098abf": {
+    "source": "claude-code",
+    "at": "2026-12-03T12:19:34.623Z"
+  },
+  "f1e3b90038": {
+    "source": "simon-willison",
+    "at": "2026-12-03T12:19:35.105Z"
+  },
+  "e8a2dcab46": {
+    "source": "simon-willison",
+    "at": "2026-12-03T12:19:35.105Z"
+  },
+  "0f0397f300": {
+    "source": "simon-willison",
+    "at": "2026-12-03T12:19:35.105Z"
+  },
+  "7a83223e0e": {
+    "source": "latent-space",
+    "at": "2026-12-03T12:19:35.382Z"
+  },
+  "79bc851ddd": {
+    "source": "latent-space",
+    "at": "2026-12-03T12:19:35.382Z"
   }
 }
