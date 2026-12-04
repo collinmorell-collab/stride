@@ -1,6 +1,182 @@
 {
-  "updated": "2026-12-03T12:20:17.383Z",
+  "updated": "2026-12-04T18:47:25.569Z",
   "items": [
+    {
+      "id": "54a098889b",
+      "date": "2026-12-04T18:24:42.000Z",
+      "added": "2026-12-04T18:47:25.565Z",
+      "source": "Latent Space",
+      "link": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+      "category": "pm",
+      "title": "How the Artificial Analysis leaderboard was rebuilt (v5)",
+      "summary": "The founders of the independent model-benchmarking site explain their v5 rewrite: how they score models on intelligence, speed and price, and why single-number rankings keep breaking as agentic use cases grow.",
+      "why": "You pick models for agents. Understanding how public leaderboards are built tells you when to trust them and when to run your own evals.",
+      "score": 8,
+      "mustKnow": true,
+      "related": [
+        "c2",
+        "c1"
+      ],
+      "cards": [
+        {
+          "front": "Artificial Analysis",
+          "back": "An independent site that benchmarks AI models on quality, speed (tokens/sec), latency and price, so you can compare models across providers."
+        },
+        {
+          "front": "Why not trust a leaderboard blindly?",
+          "back": "Benchmarks are averages over generic tasks; your product's prompts, tools and latency budget differ. Use leaderboards to shortlist, then run your own evals."
+        },
+        {
+          "front": "Three axes of model comparison",
+          "back": "Intelligence (benchmark quality), speed/latency, and cost per million tokens — most model choices are a tradeoff among these."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What is the main limitation of ranking models by a single leaderboard score?",
+          "options": [
+            "It averages generic tasks and can hide poor performance on your specific workload",
+            "It only measures how fast a model generates tokens, not its output quality",
+            "It is calculated by the model vendors themselves rather than an outside party",
+            "It compares open-weight models only and excludes commercial hosted APIs"
+          ],
+          "answer": 0,
+          "why": "Public benchmarks aggregate general tasks; your prompts, tools and constraints differ, so shortlist with leaderboards and confirm with your own evals."
+        }
+      ]
+    },
+    {
+      "id": "cc1f9018dd",
+      "date": "2026-12-03T18:00:00.000Z",
+      "added": "2026-12-04T18:47:25.565Z",
+      "source": "Google AI",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "category": "builders",
+      "title": "Gemini API lets you change system instructions and tools mid-conversation",
+      "summary": "Google added the ability to swap an agent's system prompt and available tools partway through a conversation without losing the prompt cache, enabling phase-based agents that change rules and capabilities as a task progresses.",
+      "why": "This is how real agents stay cheap and focused: fewer tools per phase, changing instructions, and caching that keeps token costs down.",
+      "score": 8,
+      "mustKnow": true,
+      "related": [
+        "c1",
+        "b0"
+      ],
+      "cards": [
+        {
+          "front": "System instruction",
+          "back": "The persistent instructions given to a model that set its role, rules and constraints, separate from the user's message."
+        },
+        {
+          "front": "Prompt caching",
+          "back": "Reusing the already-processed beginning of a long prompt across calls so repeat requests are cheaper and faster. Changing early text normally invalidates it."
+        },
+        {
+          "front": "Why limit tools per phase?",
+          "back": "Too many tool options confuse the model and add tokens; swapping in only the relevant tools improves accuracy and cost."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Why is it valuable to change an agent's system instructions mid-conversation without breaking prompt caching?",
+          "options": [
+            "The agent can switch phases and tools while reused prompt tokens stay cheap",
+            "The model can keep answering after it reaches its context window limit",
+            "The conversation history is deleted, so sensitive user data is not retained",
+            "The provider automatically upgrades the request to a larger, smarter model"
+          ],
+          "answer": 0,
+          "why": "Caching reuses already-processed prompt prefixes; editing them usually invalidates the cache, so preserving it lets agents change behaviour mid-task without a cost spike."
+        }
+      ]
+    },
+    {
+      "id": "06a27c97fa",
+      "date": "2026-12-04T04:47:10.000Z",
+      "added": "2026-12-04T18:47:25.565Z",
+      "source": "Latent Space",
+      "link": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+      "category": "pm",
+      "title": "Coding agents keep raising huge rounds: Cognition at $78B, Baseten at $30B",
+      "summary": "A news roundup on the latest funding wave: Devin-maker Cognition reportedly valued around $78B and inference provider Baseten at $30B, signalling that capital is piling into autonomous coding agents and the infrastructure serving them.",
+      "why": "Valuations show where the agent market is heading — autonomous coding plus inference infrastructure — useful context for your own tooling and roadmap bets.",
+      "score": 7,
+      "mustKnow": false,
+      "related": [
+        "c2"
+      ],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "df6f05af3d",
+      "date": "2026-12-04T04:16:07.000Z",
+      "added": "2026-12-04T18:47:25.565Z",
+      "source": "Latent Space",
+      "link": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
+      "category": "builders",
+      "title": "Building an internal knowledge bot that onboards new hires",
+      "summary": "A conversation about wiring a chat agent into a company's internal knowledge bases so a new joiner could self-serve answers instead of pinging their manager — a practical pattern for retrieval-backed internal agents.",
+      "why": "A concrete, copyable internal-agent use case you could pitch or prototype: connect docs, scope permissions, measure questions deflected.",
+      "score": 7,
+      "mustKnow": false,
+      "related": [],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "ec02305e0a",
+      "date": "2026-12-03T12:00:00.000Z",
+      "added": "2026-12-04T18:47:25.565Z",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/how-we-measure-alignment",
+      "category": "labs",
+      "title": "OpenAI explains how it measures model alignment",
+      "summary": "OpenAI outlines three evaluation layers: static benchmark evals, monitoring during training and live deployment, and adversarial red-teaming — plus where each method is blind and why no single measure is sufficient.",
+      "why": "Same evaluation logic applies to your agents: offline tests, production monitoring, and deliberate attempts to break it. Good vocabulary for safety reviews.",
+      "score": 7,
+      "mustKnow": false,
+      "related": [
+        "c1"
+      ],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "507ce3c342",
+      "date": "2026-12-03T20:16:11.000Z",
+      "added": "2026-12-04T18:47:25.565Z",
+      "source": "Claude Code releases",
+      "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+      "category": "claude-code",
+      "title": "Claude Code 2.1.336: enterprise-managed settings and Bedrock base URLs",
+      "summary": "Organizations can now push hooks and a custom status line to Claude Code from Anthropic's Enterprise Admin Console, and admins can set custom base URLs for Amazon Bedrock and other cloud model connections.",
+      "why": "Your company runs on Bedrock — these admin controls may change how your team's Claude Code is configured and routed.",
+      "score": 6,
+      "mustKnow": false,
+      "related": [
+        "b0"
+      ],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "37e2b0d2c2",
+      "date": "2026-12-03T17:00:00.000Z",
+      "added": "2026-12-04T18:47:25.565Z",
+      "source": "Google AI",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "category": "labs",
+      "title": "Google's November 2026 AI announcements in one place",
+      "summary": "A monthly recap of Google's AI releases and updates across Gemini models, developer APIs and consumer products — a fast way to catch anything you missed without reading each launch post.",
+      "why": "A cheap catch-up on the model landscape's fastest-moving competitor, in one scan rather than a dozen separate announcements.",
+      "score": 6,
+      "mustKnow": false,
+      "related": [
+        "c2"
+      ],
+      "cards": [],
+      "quiz": []
+    },
     {
       "id": "708d098abf",
       "date": "2026-12-03T00:17:36.000Z",
@@ -9094,119 +9270,6 @@
       "mustKnow": false,
       "related": [
         "a0"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "11bbfc6002",
-      "date": "2026-10-04T12:32:47.000Z",
-      "added": "2026-10-04T15:10:52.862Z",
-      "source": "Lenny's Newsletter",
-      "link": "https://www.lennysnewsletter.com/p/openais-head-of-chatgpt-were-entering",
-      "category": "pm",
-      "title": "OpenAI's Head of ChatGPT on the agent era and what builders get wrong",
-      "summary": "Tibo Sottiaux discusses OpenAI's bet on Dots, his prediction that autonomous agents will make up most internet traffic, and the mistakes teams repeatedly make when designing agentic products.",
-      "why": "Direct signal from inside OpenAI on where agent products are heading — shapes how you plan your own agent roadmap.",
-      "score": 9,
-      "mustKnow": true,
-      "related": [
-        "c2"
-      ],
-      "cards": [
-        {
-          "front": "What does it mean that \"agents will dominate internet traffic\"?",
-          "back": "Most web requests would come from AI programs acting on a user's behalf (browsing, buying, calling APIs) rather than humans clicking in browsers — which changes how sites, auth and pricing are designed."
-        },
-        {
-          "front": "Common builder mistake with agents",
-          "back": "Treating the agent as a chatbot wrapper instead of designing the task, tools, permissions and evaluation around a real end-to-end job."
-        }
-      ],
-      "quiz": [
-        {
-          "q": "If agents become the dominant source of web traffic, what changes most for product teams?",
-          "options": [
-            "Interfaces and APIs must be designed for machine consumers, not only human visitors",
-            "Websites will need faster image loading to keep human bounce rates low",
-            "Products will need more onboarding tooltips because users read less text",
-            "Teams will rely more on A/B testing colour and copy variations for clicks"
-          ],
-          "answer": 0,
-          "why": "Agent traffic means the 'user' is software: structured access, clear tool/API surfaces, auth and rate limits matter more than visual UI tweaks."
-        }
-      ]
-    },
-    {
-      "id": "3e3437293d",
-      "date": "2026-10-03T17:00:49.000Z",
-      "added": "2026-10-04T15:10:52.862Z",
-      "source": "Lenny's Newsletter",
-      "link": "https://www.lennysnewsletter.com/p/community-wisdom-getting-value-from",
-      "category": "pm",
-      "title": "Community wisdom: personal AI agents without giving up your inbox",
-      "summary": "Reader-sourced advice on extracting value from personal AI agents while limiting data access, the ego hit of moving from IC to manager, and unusual perks worth negotiating in an offer.",
-      "why": "Practical patterns for safely delegating work to agents — plus career framing you can reuse in your own PM growth conversations.",
-      "score": 7,
-      "mustKnow": false,
-      "related": [],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "5a3f1f4a82",
-      "date": "2026-10-03T23:34:02.000Z",
-      "added": "2026-10-04T15:10:52.862Z",
-      "source": "Simon Willison",
-      "link": "https://simonwillison.net/2026/Oct/3/default-hard-budget-caps/",
-      "category": "builders",
-      "title": "Why usage-based AI services need hard budget caps",
-      "summary": "Simon Willison argues pay-per-use AI APIs should ship default hard spending limits that cut off service, not soft warning emails, because runaway agent loops can rack up huge bills before anyone reacts.",
-      "why": "Your Lambda + Bedrock agents bill per token and per invocation; a looping agent can burn real money overnight without caps.",
-      "score": 8,
-      "mustKnow": true,
-      "related": [
-        "c1"
-      ],
-      "cards": [
-        {
-          "front": "Hard cap vs soft cap on API spend",
-          "back": "A hard cap stops the service and returns errors once a limit is hit; a soft cap only sends a warning, so spending keeps growing while you sleep."
-        },
-        {
-          "front": "Why do AI agents create unusual billing risk?",
-          "back": "Agents loop autonomously and call paid models/tools many times per task, so a bug or retry storm multiplies cost with no human in the loop."
-        }
-      ],
-      "quiz": [
-        {
-          "q": "Why does Willison argue soft spending limits are insufficient for AI APIs?",
-          "options": [
-            "They only notify you, so an unattended agent keeps spending after the limit",
-            "They apply per account rather than per project, hiding real usage",
-            "They reset monthly, so overruns carry into the next billing period",
-            "They measure requests instead of tokens, so costs are underestimated"
-          ],
-          "answer": 0,
-          "why": "The core point is enforcement: a warning doesn't stop the spend, and runaway agents run unattended."
-        }
-      ]
-    },
-    {
-      "id": "811b330a28",
-      "date": "2026-10-03T23:07:17.000Z",
-      "added": "2026-10-04T15:10:52.862Z",
-      "source": "Claude Code releases",
-      "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.289",
-      "category": "claude-code",
-      "title": "Claude Code v2.1.289: permission and stability fixes",
-      "summary": "Bug-fix release: deny/ask rules now hold correctly inside compound shell commands on managed machines, Read deny rules apply to @-mentioned files, and the terminal no longer freezes on certain messy code blocks.",
-      "why": "If your team restricts which files Claude Code may read, those rules now actually apply to @-mentioned files too.",
-      "score": 6,
-      "mustKnow": false,
-      "related": [
-        "b1",
-        "b0"
       ],
       "cards": [],
       "quiz": []
