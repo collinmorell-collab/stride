@@ -1,6 +1,152 @@
 {
-  "updated": "2026-12-04T18:47:25.569Z",
+  "updated": "2026-12-05T18:39:32.733Z",
   "items": [
+    {
+      "id": "3fb5e55cf4",
+      "date": "2026-12-05T17:02:08.000Z",
+      "added": "2026-12-05T18:39:32.729Z",
+      "source": "Lenny's Newsletter",
+      "link": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
+      "category": "pm",
+      "title": "Lenny's Community Wisdom: joy of building, career vs. stability, AI cartoons for kids",
+      "summary": "A reader Q&A roundup covering how PMs regain hands-on building joy, weighing career growth against financial security, making AI-generated cartoons with your kids, and how finance specialists can partner effectively with product teams.",
+      "why": "Short, practical peer advice from the community you already follow — useful framing for your own career and hands-on building habits.",
+      "score": 8,
+      "mustKnow": false,
+      "related": [],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "819f28e69b",
+      "date": "2026-12-05T09:00:00.000Z",
+      "added": "2026-12-05T18:39:32.729Z",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "category": "labs",
+      "title": "OpenAI and Anthropic say unreleased models found real cryptography weaknesses",
+      "summary": "Both labs independently report that pre-release models surfaced mathematical weaknesses in some cryptography protecting internet traffic. The flaws always existed; NIST's post-quantum standards are unaffected, and both labs urge faster migration to them.",
+      "why": "First major sign frontier models can find real-world security flaws — a capability milestone that will shape AI risk conversations in your org.",
+      "score": 8,
+      "mustKnow": true,
+      "related": [
+        "c2"
+      ],
+      "cards": [
+        {
+          "front": "What did OpenAI and Anthropic jointly announce in Dec 2026?",
+          "back": "Their unreleased models independently found pre-existing mathematical weaknesses in some cryptography used on the internet."
+        },
+        {
+          "front": "Were NIST post-quantum standards affected?",
+          "back": "No — the labs say those standards are unaffected and recommend adopting them faster."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What did the joint OpenAI–Anthropic statement actually claim?",
+          "options": [
+            "Their models uncovered long-standing mathematical weaknesses in some internet cryptography",
+            "Their models broke NIST's post-quantum encryption standards in testing",
+            "A quantum computer was used to decrypt live internet traffic",
+            "Attackers used their public models to compromise encrypted systems"
+          ],
+          "answer": 0,
+          "why": "The flaws are in underlying math and pre-existed; NIST's post-quantum standards were explicitly unaffected, and no real-world attack was described."
+        }
+      ]
+    },
+    {
+      "id": "0efb5d25a0",
+      "date": "2026-12-04T19:25:32.000Z",
+      "added": "2026-12-05T18:39:32.729Z",
+      "source": "Claude Code releases",
+      "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "category": "claude-code",
+      "title": "Claude Code v2.1.337: install plugins straight from a Git address",
+      "summary": "New release lets you run /plugin install with a git@, https:// or owner/repo address to add plugins without manual setup, plus UI polish for mods: scrollable panes, progress spinners and clickable file paths in Markdown output.",
+      "why": "You can now add team or community plugins to Claude Code in one command — including from your own repos — no engineer required.",
+      "score": 8,
+      "mustKnow": true,
+      "related": [
+        "b0",
+        "a5"
+      ],
+      "cards": [
+        {
+          "front": "/plugin install owner/repo",
+          "back": "Claude Code command that installs a plugin directly from a Git repository address (git@, https:// or owner/repo shorthand)."
+        },
+        {
+          "front": "What's a Claude Code plugin?",
+          "back": "A packaged bundle of commands, agents or tools that extends Claude Code; now installable from a repo URL."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "In Claude Code v2.1.337, what can you pass to /plugin install?",
+          "options": [
+            "A Git repository address such as owner/repo or an https:// URL",
+            "A plain-English description of the plugin you want built",
+            "A local JSON config file listing approved tool permissions",
+            "An API key that unlocks plugins from the Anthropic console"
+          ],
+          "answer": 0,
+          "why": "The release added installing plugins by typing or pasting a git@, https:// or owner/repo address."
+        }
+      ]
+    },
+    {
+      "id": "dd93532d58",
+      "date": "2026-12-04T19:48:56.000Z",
+      "added": "2026-12-05T18:39:32.729Z",
+      "source": "Latent Space",
+      "link": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+      "category": "builders",
+      "title": "Anthropic's $1.5B AI services bet: how Ode picks projects and prices work",
+      "summary": "Ode's founders discuss what happens when writing code becomes cheap: how they select client projects, keep delivery teams deliberately small, and price outcomes rather than hours in an AI-first services business.",
+      "why": "Directly relevant to how you scope, staff and value AI projects when the bottleneck shifts from coding to judgment and problem selection.",
+      "score": 8,
+      "mustKnow": false,
+      "related": [],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "e8a2a43419",
+      "date": "2026-12-05T00:36:24.000Z",
+      "added": "2026-12-05T18:39:32.729Z",
+      "source": "Product Growth (Aakash Gupta)",
+      "link": "https://www.news.aakashg.com/p/pm-job-book-2026-edition",
+      "category": "pm",
+      "title": "A rewritten 2026 PM job playbook: AI PM interviews and current pay data",
+      "summary": "Aakash Gupta's updated 20-chapter guide to PM hiring covers new AI-PM interview formats, using agents to automate the job search, leadership interview loops, and 2026 compensation benchmarks.",
+      "why": "Shows what hiring managers now expect from AI-literate PMs — a useful mirror for the skills you're building.",
+      "score": 7,
+      "mustKnow": false,
+      "related": [],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "9b3b06ec47",
+      "date": "2026-12-05T02:53:58.000Z",
+      "added": "2026-12-05T18:39:32.730Z",
+      "source": "Latent Space",
+      "link": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+      "category": "labs",
+      "title": "Anthropic publishes its pretraining loss curve, joining OpenAI and Microsoft AI",
+      "summary": "Anthropic released its pretraining scaling curve, following similar disclosures from OpenAI and Microsoft AI. The unusual transparency lets outsiders compare how each lab's models improve as compute and data scale up.",
+      "why": "Background for the 'is scaling dead?' debate — context for predicting how fast the models behind your agents will improve.",
+      "score": 7,
+      "mustKnow": false,
+      "related": [
+        "c1",
+        "c2"
+      ],
+      "cards": [],
+      "quiz": []
+    },
     {
       "id": "54a098889b",
       "date": "2026-12-04T18:24:42.000Z",
@@ -8924,352 +9070,6 @@
       "mustKnow": false,
       "related": [
         "a1"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "b69035289d",
-      "date": "2026-10-05T22:35:16.000Z",
-      "added": "2026-10-06T16:32:46.507Z",
-      "source": "Product Growth (Aakash Gupta)",
-      "link": "https://www.news.aakashg.com/p/n8n-vs-claude-code",
-      "category": "pm",
-      "title": "n8n's CEO on building AI products and hiring AI PMs",
-      "summary": "The automation platform's CEO argues workflow tools still matter in an agent-heavy world, explains how they build AI features that survive model upgrades, and describes the traits he screens for in AI product managers.",
-      "why": "You're an AI PM without an engineering background; this gives you a vocabulary and hiring bar for what good AI product work looks like.",
-      "score": 9,
-      "mustKnow": true,
-      "related": [
-        "b0"
-      ],
-      "cards": [
-        {
-          "front": "Why do workflow/automation tools still matter when agents can plan themselves?",
-          "back": "Agents are probabilistic; deterministic workflow steps give reliability, auditability and cost control around the fuzzy parts."
-        },
-        {
-          "front": "What is commonly screened for in an AI PM?",
-          "back": "Hands-on tool use, evaluation thinking (how you measure quality), and judgment about where to use a model vs. deterministic logic."
-        }
-      ],
-      "quiz": [
-        {
-          "q": "In an AI product, what is usually the strongest argument for keeping deterministic workflow steps around an LLM?",
-          "options": [
-            "They make outputs predictable, auditable and cheaper to run",
-            "They let the model access more training data at runtime",
-            "They increase the model's context window automatically",
-            "They remove the need to write any evaluation tests"
-          ],
-          "answer": 0,
-          "why": "Deterministic steps constrain where randomness can occur, which improves reliability, cost and auditability; they don't change model capacity or replace evals."
-        }
-      ]
-    },
-    {
-      "id": "cc69483039",
-      "date": "2026-10-05T23:25:17.000Z",
-      "added": "2026-10-06T16:32:46.507Z",
-      "source": "AWS Machine Learning Blog",
-      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-3-on-amazon-bedrock/",
-      "category": "labs",
-      "title": "GLM 5.3 lands on Amazon Bedrock as a coding/agent model",
-      "summary": "Z.ai's 753B mixture-of-experts model, tuned for coding and long-running agent tasks, is now callable on Bedrock through OpenAI-compatible APIs, with prompt caching highlighted as the lever for cutting latency and cost.",
-      "why": "Your production agents run on Bedrock, so a new agentic model plus prompt caching is a concrete cost and capability option to raise with your team.",
-      "score": 8,
-      "mustKnow": true,
-      "related": [
-        "c2",
-        "c1"
-      ],
-      "cards": [
-        {
-          "front": "Mixture-of-experts (MoE) model",
-          "back": "A model where only a subset of its parameters (\"experts\") activate per token, so a huge model can run at a fraction of the compute cost."
-        },
-        {
-          "front": "Prompt caching",
-          "back": "Reusing the processed form of a repeated prompt prefix (system prompt, docs) across calls to cut latency and token cost."
-        }
-      ],
-      "quiz": [
-        {
-          "q": "Why can a 753B-parameter mixture-of-experts model be cheaper to serve than its size suggests?",
-          "options": [
-            "Only a small share of its parameters activate per token",
-            "Its weights are compressed into the prompt cache each call",
-            "It skips tokenization and reads raw text directly",
-            "It shares one set of parameters across all requests"
-          ],
-          "answer": 0,
-          "why": "MoE routes each token to a few experts, so active compute is far below total parameter count; the other options describe things that don't exist."
-        }
-      ]
-    },
-    {
-      "id": "34010b5d6c",
-      "date": "2026-10-06T15:45:42.000Z",
-      "added": "2026-10-06T16:32:46.507Z",
-      "source": "AWS Machine Learning Blog",
-      "link": "https://aws.amazon.com/blogs/machine-learning/build-a-voice-travel-concierge-with-amazon-bedrock-agentcore-managed-knowledge-base-and-nova-sonic/",
-      "category": "builders",
-      "title": "A voice agent built on Bedrock AgentCore, speech models and MCP tools",
-      "summary": "AWS walks through an airline voice concierge: real-time speech in and out, a knowledge base for policy answers, backend access via MCP tools, and an explicit confirmation step before any action that changes data.",
-      "why": "It's a readable reference architecture on your exact stack, and the confirm-before-write pattern is a product decision you'll have to make.",
-      "score": 7,
-      "mustKnow": false,
-      "related": [
-        "b1"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "31ce016c93",
-      "date": "2026-10-06T03:55:19.000Z",
-      "added": "2026-10-06T16:32:46.507Z",
-      "source": "Claude Code releases",
-      "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.291",
-      "category": "claude-code",
-      "title": "Claude Code 2.1.291 fixes lost messages and dropped permission answers",
-      "summary": "A patch release repairing two recent regressions: sessions could lose their final messages when you quit, and cloud sessions sometimes ignored your answers to permission prompts.",
-      "why": "If you're on 2.1.288–2.1.290 you may be silently losing work or approvals; update before your next session.",
-      "score": 7,
-      "mustKnow": false,
-      "related": [
-        "b0"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "16140ec435",
-      "date": "2026-10-05T23:56:47.000Z",
-      "added": "2026-10-06T16:32:46.507Z",
-      "source": "Simon Willison",
-      "link": "https://simonwillison.net/2026/Oct/5/felix-rieseberg/",
-      "category": "labs",
-      "title": "Why Anthropic shipped Cowork with a sandboxed VM on your machine",
-      "summary": "An Anthropic engineer explains the design: inference happens in the cloud while tool calls execute inside a provided virtual machine on your computer, with only the data you explicitly add mapped into the session.",
-      "why": "A clear mental model of where agent code actually runs and how data access is scoped, which is the core safety question for any agent you ship.",
-      "score": 7,
-      "mustKnow": false,
-      "related": [
-        "b1",
-        "a0"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "75046b1c8f",
-      "date": "2026-10-06T06:28:43.000Z",
-      "added": "2026-10-06T16:32:46.508Z",
-      "source": "Latent Space",
-      "link": "https://www.latent.space/p/ainews-reflection-beam-501b-a23b",
-      "category": "labs",
-      "title": "A new large US open-weights model arrives",
-      "summary": "Reflection releases Beam, a 501B mixture-of-experts model with 23B active parameters, positioned as a competitive American open-weights option against the Chinese labs that have dominated open releases.",
-      "why": "Open-weight models shape your build-vs-buy and hosting options; useful context for where the model landscape is heading.",
-      "score": 6,
-      "mustKnow": false,
-      "related": [
-        "c2"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "de695e4010",
-      "date": "2026-10-06T15:53:28.000Z",
-      "added": "2026-10-06T16:32:46.508Z",
-      "source": "AWS Machine Learning Blog",
-      "link": "https://aws.amazon.com/blogs/machine-learning/responsible-ai-governance-how-aws-positions-customers-to-align-with-iso-iec-420052025/",
-      "category": "pm",
-      "title": "AI impact assessments and the new ISO/IEC 42005 standard",
-      "summary": "AWS outlines what an AI system impact assessment covers, how it feeds enterprise risk management, and how the 2025 ISO standard formalises documenting intended use, affected people and potential harms.",
-      "why": "Governance paperwork increasingly gates AI launches; knowing the standard's structure helps you write it once rather than being blocked late.",
-      "score": 6,
-      "mustKnow": false,
-      "related": [],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "49838babf0",
-      "date": "2026-10-05T12:04:54.000Z",
-      "added": "2026-10-05T19:06:25.690Z",
-      "source": "Lenny's Newsletter",
-      "link": "https://www.lennysnewsletter.com/p/how-openai-uses-chatgpt-sites-live",
-      "category": "pm",
-      "title": "OpenAI's Kath Korevec demos ChatGPT Sites for internal tools",
-      "summary": "A live DevDay demo of ChatGPT Sites: stitching Slack, Notion and calendar data into lightweight internal apps that personalize per teammate, without a developer writing the glue code.",
-      "why": "A preview of PMs shipping internal tools themselves — directly relevant to how you could prototype team tooling without engineers.",
-      "score": 9,
-      "mustKnow": false,
-      "related": [],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "126d97f78f",
-      "date": "2026-10-05T15:03:24.000Z",
-      "added": "2026-10-05T19:06:25.690Z",
-      "source": "Lenny's Newsletter",
-      "link": "https://www.lennysnewsletter.com/p/how-i-ai-8-real-jev-use-cases-how",
-      "category": "pm",
-      "title": "How I AI roundup: eight real AI workflows plus a DevDay recap",
-      "summary": "Lenny's network newsletter bundles eight concrete AI use cases from practitioner Jev, the ChatGPT Sites session, and Claire's summary of what OpenAI announced at DevDay.",
-      "why": "Dense, practitioner-level AI workflows plus a DevDay digest — efficient catch-up for your walk from a source you already trust.",
-      "score": 8,
-      "mustKnow": false,
-      "related": [],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "17a8be9486",
-      "date": "2026-10-05T17:25:20.000Z",
-      "added": "2026-10-05T19:06:25.690Z",
-      "source": "AWS Machine Learning Blog",
-      "link": "https://aws.amazon.com/blogs/machine-learning/supercharge-regulated-workloads-with-claude-code-and-amazon-bedrock/",
-      "category": "claude-code",
-      "title": "Claude Code running on Bedrock, now in AWS GovCloud",
-      "summary": "Anthropic's newest Opus and Sonnet models are available via Amazon Bedrock in GovCloud regions, letting teams point Claude Code at Bedrock endpoints so code and prompts stay inside compliance-controlled AWS boundaries.",
-      "why": "Your stack is exactly Claude Code plus Bedrock; this shows how model access is governed and where your prompts actually run.",
-      "score": 9,
-      "mustKnow": true,
-      "related": [
-        "b0",
-        "c2"
-      ],
-      "cards": [
-        {
-          "front": "What does it mean to run Claude Code \"on Bedrock\"?",
-          "back": "Claude Code sends requests to Anthropic models hosted inside your AWS account via Amazon Bedrock, instead of Anthropic's own API — so data stays in your AWS region and billing/compliance follow AWS."
-        },
-        {
-          "front": "Why do regulated teams care which region a model runs in?",
-          "back": "Rules like ITAR and government compliance restrict where data may be processed; region-bound endpoints (e.g. GovCloud) keep prompts and code inside an approved boundary."
-        }
-      ],
-      "quiz": [
-        {
-          "q": "What mainly changes when a team uses Claude Code through Amazon Bedrock instead of Anthropic's API?",
-          "options": [
-            "Requests are served inside the company's AWS account and region",
-            "The model is retrained on the company's private codebase",
-            "Claude Code switches from agentic editing to read-only review",
-            "Responses are generated locally on the developer's laptop"
-          ],
-          "answer": 0,
-          "why": "Bedrock is a hosting/routing layer: same models, but access, data residency and billing run through AWS. It doesn't retrain the model or change Claude Code's capabilities."
-        }
-      ]
-    },
-    {
-      "id": "3cbec84de8",
-      "date": "2026-10-05T10:00:00.000Z",
-      "added": "2026-10-05T19:06:25.690Z",
-      "source": "OpenAI",
-      "link": "https://openai.com/index/new-chatgpt-ads-format-and-measurement",
-      "category": "pm",
-      "title": "OpenAI starts selling visual ads inside ChatGPT",
-      "summary": "OpenAI introduces a visual advertising format in ChatGPT along with measurement tooling, attribution partnerships and brand-suitability controls — the first real step toward monetizing assistant traffic with advertisers.",
-      "why": "Assistants becoming an ad channel reshapes distribution and discovery for any product you ship; worth tracking as a strategic shift.",
-      "score": 8,
-      "mustKnow": true,
-      "related": [],
-      "cards": [
-        {
-          "front": "Why is advertising in ChatGPT a big deal for product teams?",
-          "back": "If users discover products inside an assistant, traditional SEO and app-store distribution lose weight, and a new paid-placement channel (with its own attribution rules) appears."
-        },
-        {
-          "front": "What is \"brand suitability\" in ad products?",
-          "back": "Controls that prevent an advertiser's ad from appearing next to content or conversations the brand considers inappropriate — distinct from measuring whether the ad worked."
-        }
-      ],
-      "quiz": [
-        {
-          "q": "In OpenAI's new ad offering, what does \"attribution\" refer to?",
-          "options": [
-            "Linking a user action, like a purchase, back to an ad they saw",
-            "Labeling which parts of an answer came from an advertiser",
-            "Crediting the publisher whose content the model cited",
-            "Disclosing that a response was generated by an AI model"
-          ],
-          "answer": 0,
-          "why": "Attribution is advertising measurement: connecting downstream conversions to ad exposure. The other options describe citation, provenance labeling or AI disclosure."
-        }
-      ]
-    },
-    {
-      "id": "a764a26c5c",
-      "date": "2026-10-05T15:53:56.000Z",
-      "added": "2026-10-05T19:06:25.690Z",
-      "source": "AWS Machine Learning Blog",
-      "link": "https://aws.amazon.com/blogs/machine-learning/agentic-retrieval-with-langchain-and-amazon-bedrock-knowledge-bases/",
-      "category": "builders",
-      "title": "Agentic retrieval vs. plain RAG on Bedrock Knowledge Bases",
-      "summary": "A walkthrough comparing single-shot retrieval with an agent that plans multiple searches, run on Bedrock Knowledge Bases with LangChain, including trace events and the cost difference between the two approaches.",
-      "why": "Agentic retrieval is the standard fix for multi-part questions; this uses your exact stack and shows the accuracy-versus-cost tradeoff.",
-      "score": 8,
-      "mustKnow": false,
-      "related": [],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "e07a3dc2ab",
-      "date": "2026-10-05T15:50:01.000Z",
-      "added": "2026-10-05T19:06:25.690Z",
-      "source": "AWS Machine Learning Blog",
-      "link": "https://aws.amazon.com/blogs/machine-learning/evaluating-multi-agent-systems-for-explainability-and-helpfulness-with-amazon-bedrock-agentcore/",
-      "category": "builders",
-      "title": "Evaluating multi-agent systems for helpfulness and explainability",
-      "summary": "Bedrock AgentCore Evaluations is used to score a multi-agent supply-chain system on tool choice, constraint adherence and whether it can explain decisions, using built-in, custom and explainability evaluators.",
-      "why": "Evals are the PM's lever on agent quality; this shows what to measure beyond \"the answer sounded fine\".",
-      "score": 7,
-      "mustKnow": false,
-      "related": [],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "875cbdf4f6",
-      "date": "2026-10-05T17:23:19.000Z",
-      "added": "2026-10-05T19:06:25.690Z",
-      "source": "AWS Machine Learning Blog",
-      "link": "https://aws.amazon.com/blogs/machine-learning/new-agent-skill-amazon-sagemaker-optimized-generative-ai-inference-for-your-coding-agent/",
-      "category": "claude-code",
-      "title": "AWS ships an \"agent skill\" that teaches coding agents about inference tuning",
-      "summary": "The aws-ai-ml skill plugs into Claude Code, Kiro and Codex, giving the agent packaged AWS expertise so it can generate SageMaker code to benchmark and compare model deployment options from a plain description.",
-      "why": "Shows how \"skills\" extend Claude Code with domain knowledge — a pattern your team could reuse for your own AWS conventions.",
-      "score": 6,
-      "mustKnow": false,
-      "related": [
-        "b0",
-        "b1"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "b9ec7ad0ea",
-      "date": "2026-10-05T15:56:28.000Z",
-      "added": "2026-10-05T19:06:25.690Z",
-      "source": "AWS Machine Learning Blog",
-      "link": "https://aws.amazon.com/blogs/machine-learning/making-amazon-quick-enterprise-ready-automated-auditable-cross-account-resource-promotion/",
-      "category": "builders",
-      "title": "Automating dev-to-prod promotion of AI agents on AWS",
-      "summary": "AWS describes replacing manual copying of agents, knowledge bases and connectors between development and production accounts with an auditable, idempotent MCP server running on Bedrock AgentCore.",
-      "why": "Introduces environments, idempotency and auditability — the unglamorous plumbing that separates a demo agent from a production one.",
-      "score": 6,
-      "mustKnow": false,
-      "related": [
-        "a0"
       ],
       "cards": [],
       "quiz": []

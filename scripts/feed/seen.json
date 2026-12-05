@@ -11446,5 +11446,57 @@
   "df6f05af3d": {
     "source": "latent-space",
     "at": "2026-12-04T18:46:42.348Z"
+  },
+  "3fb5e55cf4": {
+    "source": "lenny-newsletter",
+    "at": "2026-12-05T18:38:56.730Z"
+  },
+  "e8a2a43419": {
+    "source": "product-growth",
+    "at": "2026-12-05T18:38:57.193Z"
+  },
+  "e60e38ec0b": {
+    "source": "anthropic",
+    "at": "2026-12-05T18:38:57.581Z"
+  },
+  "819f28e69b": {
+    "source": "openai",
+    "at": "2026-12-05T18:38:57.919Z"
+  },
+  "6c7d117aaa": {
+    "source": "openai",
+    "at": "2026-12-05T18:38:57.919Z"
+  },
+  "0efb5d25a0": {
+    "source": "claude-code",
+    "at": "2026-12-05T18:38:58.523Z"
+  },
+  "eae8be8904": {
+    "source": "simon-willison",
+    "at": "2026-12-05T18:38:58.795Z"
+  },
+  "eb725a4158": {
+    "source": "simon-willison",
+    "at": "2026-12-05T18:38:58.795Z"
+  },
+  "94ed6855d6": {
+    "source": "simon-willison",
+    "at": "2026-12-05T18:38:58.795Z"
+  },
+  "3d3fa7c7b0": {
+    "source": "simon-willison",
+    "at": "2026-12-05T18:38:58.795Z"
+  },
+  "14801dcea6": {
+    "source": "simon-willison",
+    "at": "2026-12-05T18:38:58.795Z"
+  },
+  "9b3b06ec47": {
+    "source": "latent-space",
+    "at": "2026-12-05T18:38:59.045Z"
+  },
+  "dd93532d58": {
+    "source": "latent-space",
+    "at": "2026-12-05T18:38:59.045Z"
   }
 }
