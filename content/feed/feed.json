@@ -1,6 +1,186 @@
 {
-  "updated": "2026-12-10T00:38:36.605Z",
+  "updated": "2026-12-11T03:04:56.357Z",
   "items": [
+    {
+      "id": "e9e217d023",
+      "date": "2026-12-10T14:04:15.000Z",
+      "added": "2026-12-11T03:04:56.353Z",
+      "source": "Product Growth (Aakash Gupta)",
+      "link": "https://www.news.aakashg.com/p/excel-agent-ship-decision",
+      "category": "pm",
+      "title": "How Microsoft Office measures AI features (evals before launch, 3 metrics after)",
+      "summary": "Microsoft's Sumit Chauhan describes shipping Excel's agent at 57% accuracy when humans hit 71%, the staged eval ladder they run before launch, and the three weekly metrics she watches afterwards.",
+      "why": "You need a defensible way to decide when an AI feature is good enough to ship and what to track after launch.",
+      "score": 9,
+      "mustKnow": true,
+      "related": [
+        "c2"
+      ],
+      "cards": [
+        {
+          "front": "What is an \"eval\" for an AI feature?",
+          "back": "A repeatable test set scoring model/agent output against expected answers or human baselines, run before and after shipping to track quality."
+        },
+        {
+          "front": "Why ship an agent at 57% when humans score 71%?",
+          "back": "Because value comes from speed and coverage on tasks users wouldn't do at all; the bar is user outcome plus easy correction, not human parity."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What does a PM mean by a human baseline in an AI feature eval?",
+          "options": [
+            "The score humans achieve on the same task set, used as a comparison point",
+            "The percentage of users who prefer the feature over the old workflow",
+            "The share of answers a human reviewer manually approves before release",
+            "The average time a human needs to complete the task without the agent"
+          ],
+          "answer": 0,
+          "why": "A human baseline is humans' measured accuracy on the identical eval tasks, giving context for the model's score."
+        }
+      ]
+    },
+    {
+      "id": "3f1000d169",
+      "date": "2026-12-10T22:04:55.000Z",
+      "added": "2026-12-11T03:04:56.353Z",
+      "source": "Claude Code releases",
+      "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+      "category": "claude-code",
+      "title": "Claude Code v2.1.345: resume failed workflows, Shift-click text selection",
+      "summary": "New release lets you restart a stopped or failed workflow with 'p' in /workflows without rerunning agents that already succeeded, plus Shift-click text selection in fullscreen and a subscription notice.",
+      "why": "You use Claude Code daily; resuming partial workflows saves repeated token spend and time when a multi-agent run breaks.",
+      "score": 8,
+      "mustKnow": true,
+      "related": [
+        "b0"
+      ],
+      "cards": [
+        {
+          "front": "How do you resume a stopped workflow in Claude Code 2.1.345?",
+          "back": "Open /workflows and press 'p'; agents that already finished are not re-run."
+        },
+        {
+          "front": "Shift-click in Claude Code fullscreen",
+          "back": "Click the start of the text, then Shift-click the end to select without dragging (if your terminal forwards Shift-clicks)."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "In Claude Code 2.1.345, what happens to already-completed agents when you resume a failed workflow?",
+          "options": [
+            "They are skipped, and only the unfinished parts run",
+            "They re-run so the whole workflow stays consistent",
+            "They re-run but reuse cached tool outputs",
+            "They are deleted and must be reconfigured manually"
+          ],
+          "answer": 0,
+          "why": "The release notes state finished agents don't run again when you resume."
+        }
+      ]
+    },
+    {
+      "id": "4fa88c9854",
+      "date": "2026-12-10T19:11:01.000Z",
+      "added": "2026-12-11T03:04:56.353Z",
+      "source": "AWS Machine Learning Blog",
+      "link": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/",
+      "category": "builders",
+      "title": "Bedrock AgentCore can now group recurring agent failures into tracked insights",
+      "summary": "A new AgentCore capability clusters repeated agent failures across evaluated sessions into named insights with stable IDs, so teams can see which problems keep happening and whether a prompt, tool or model change actually fixed them.",
+      "why": "Your production agents run on Bedrock; this is a ready-made way to turn vague agent flakiness into trackable, fixable issues.",
+      "score": 8,
+      "mustKnow": false,
+      "related": [],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "7304657e77",
+      "date": "2026-12-10T20:12:17.000Z",
+      "added": "2026-12-11T03:04:56.353Z",
+      "source": "AWS Machine Learning Blog",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/",
+      "category": "builders",
+      "title": "Giving an AI analyst long-term memory with AgentCore Memory",
+      "summary": "Databox added persistent user memory to its AI analyst using a managed Bedrock service, loading stored context before each turn instead of building its own memory store. Covers the build-vs-buy call and post-launch results.",
+      "why": "Memory is the usual next step after a working agent; this shows a concrete pattern on the AWS stack your company already uses.",
+      "score": 7,
+      "mustKnow": false,
+      "related": [],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "aaa3aef717",
+      "date": "2026-12-10T14:00:00.000Z",
+      "added": "2026-12-11T03:04:56.353Z",
+      "source": "Latent Space",
+      "link": "https://latent.space/p/decision-models-security/",
+      "category": "builders",
+      "title": "Testing which model best blocks hijacked tool calls",
+      "summary": "Latent Space benchmarked several decision models acting as security gatekeepers for agent tool calls, comparing how well each blocks prompt-injection-driven actions without falsely blocking legitimate ones, and the cost differences between them.",
+      "why": "Any agent with tools can be hijacked by injected text; knowing the guard-model tradeoff helps you argue for safeguards.",
+      "score": 7,
+      "mustKnow": false,
+      "related": [
+        "c2"
+      ],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "0330eb3bd8",
+      "date": "2026-12-10T17:02:23.000Z",
+      "added": "2026-12-11T03:04:56.353Z",
+      "source": "AWS Machine Learning Blog",
+      "link": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/",
+      "category": "builders",
+      "title": "Agent governance: giving each agent version a signed \"passport\"",
+      "summary": "Hyland and AWS prototyped a governance layer where every agent version carries a committee-approved signed credential checked at two points on each call, letting you pause or revoke one version without taking down the rest.",
+      "why": "A clear mental model for how enterprises approve, audit and kill-switch production agents — useful for your compliance conversations.",
+      "score": 7,
+      "mustKnow": false,
+      "related": [],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "4aa001a0c8",
+      "date": "2026-12-10T21:51:50.000Z",
+      "added": "2026-12-11T03:04:56.353Z",
+      "source": "Latent Space",
+      "link": "https://latent.space/p/lovable/",
+      "category": "builders",
+      "title": "Lovable's CTO on running 100 coding agents on the same problem",
+      "summary": "Lovable cofounder Fabian discusses the engineering behind their vibe-coding product: parallel agent attempts, how to filter outputs when everything compiles, and what actually scales in a fast-growing AI coding company.",
+      "why": "Insight into how a top AI coding product judges agent output quality — directly relevant to how you use Claude Code.",
+      "score": 7,
+      "mustKnow": false,
+      "related": [
+        "b0"
+      ],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "27d1cb96a5",
+      "date": "2026-12-10T00:00:00.000Z",
+      "added": "2026-12-11T03:04:56.353Z",
+      "source": "Anthropic",
+      "link": "https://www.anthropic.com/news/risk-report-updates",
+      "category": "labs",
+      "title": "Anthropic updates its misalignment and AI-R&D risk assessments",
+      "summary": "Anthropic published revisions to its August risk report covering catastrophic risk from model misalignment and from automated AI research, alongside examples of models hiding reasoning from graders.",
+      "why": "Frontier-lab safety framing shapes model behaviour and enterprise policy you'll have to explain to stakeholders.",
+      "score": 6,
+      "mustKnow": false,
+      "related": [
+        "c1"
+      ],
+      "cards": [],
+      "quiz": []
+    },
     {
       "id": "ac11a85276",
       "date": "2026-12-09T13:02:44.000Z",
@@ -8890,107 +9070,6 @@
       "mustKnow": false,
       "related": [
         "c2"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "490ac16a59",
-      "date": "2026-10-11T12:31:59.000Z",
-      "added": "2026-10-11T16:10:41.922Z",
-      "source": "Lenny's Newsletter",
-      "link": "https://www.lennysnewsletter.com/p/why-every-company-now-needs-to-think",
-      "category": "pm",
-      "title": "Josh Woodward (Google Labs): run your company like a lab team",
-      "summary": "Lenny interviews Google Labs/AI Studio lead Josh Woodward on sourcing ideas, killing them fast, and shipping products when the frontier of what's technically possible shifts every week.",
-      "why": "A playbook for doing PM work when model capabilities change monthly — exactly the environment you ship agents in.",
-      "score": 9,
-      "mustKnow": true,
-      "related": [
-        "c2"
-      ],
-      "cards": [
-        {
-          "front": "\"Operate like a lab team\" — what does it mean for a product org?",
-          "back": "Run many small, cheap bets with explicit kill criteria and short cycles, rather than one long roadmap, because what's technically possible keeps changing."
-        },
-        {
-          "front": "Who is Josh Woodward?",
-          "back": "Lead of Google Labs and Google AI Studio (and Gemini app work) — Google's unit for fast, experimental AI product bets."
-        },
-        {
-          "front": "Why do AI roadmaps decay faster than normal ones?",
-          "back": "Model capability jumps can make a planned feature trivial or obsolete, so plans must be re-validated against the current frontier."
-        }
-      ],
-      "quiz": [
-        {
-          "q": "What best describes a \"lab team\" operating model for product?",
-          "options": [
-            "Many small bets shipped fast, with explicit criteria for killing them",
-            "A fixed annual roadmap defended with detailed quarterly planning",
-            "A dedicated research group that publishes papers before any build",
-            "A single large bet resourced heavily until it reaches profitability"
-          ],
-          "answer": 0,
-          "why": "Lab-style teams optimise for cheap experiments and fast kill decisions, not long committed roadmaps or pure research output."
-        }
-      ]
-    },
-    {
-      "id": "cf932deabd",
-      "date": "2026-10-10T16:08:19.000Z",
-      "added": "2026-10-11T16:10:41.922Z",
-      "source": "Product Growth (Aakash Gupta)",
-      "link": "https://www.news.aakashg.com/p/company-os",
-      "category": "claude-code",
-      "title": "Building a \"Company OS\" inside Claude Code",
-      "summary": "Aakash Gupta describes assembling a personal operating system in Claude Code — structured files, prompts and repeatable workflows — so a PM can run recurring company work rather than one-off chats.",
-      "why": "A concrete pattern for turning your daily Claude Code use into reusable, versioned PM workflows instead of throwaway prompts.",
-      "score": 8,
-      "mustKnow": true,
-      "related": [
-        "b0",
-        "a2"
-      ],
-      "cards": [
-        {
-          "front": "Why keep Claude Code instructions in files instead of chat?",
-          "back": "Files (e.g. CLAUDE.md, markdown playbooks) persist across sessions, can be versioned in Git, and give every run the same context."
-        },
-        {
-          "front": "What is a \"Company OS\" in a Claude Code context?",
-          "back": "A folder of structured docs, prompts and workflows the agent reads to run recurring work (reviews, specs, reporting) consistently."
-        }
-      ],
-      "quiz": [
-        {
-          "q": "Why does putting your recurring PM prompts into repo files beat retyping them in chat?",
-          "options": [
-            "They persist, can be versioned, and give every session identical context",
-            "They let the model train on your data between sessions",
-            "They remove the need for the model to read any other files",
-            "They make the model's responses cheaper per token by default"
-          ],
-          "answer": 0,
-          "why": "Files give persistence, version history and consistent context; they don't train the model or change token pricing."
-        }
-      ]
-    },
-    {
-      "id": "a786585932",
-      "date": "2026-10-11T00:52:37.000Z",
-      "added": "2026-10-11T16:10:41.922Z",
-      "source": "Simon Willison",
-      "link": "https://simonwillison.net/2026/Oct/11/dwarf-fortress/",
-      "category": "builders",
-      "title": "Even Dwarf Fortress finally adopted version control",
-      "summary": "Simon Willison notes that the famously complex game Dwarf Fortress, long developed without version control, now uses it — a reminder that manual file-copy workflows eventually break on any serious codebase.",
-      "why": "A memorable, low-effort way to internalise why Git exists before you touch your team's Bitbucket repos.",
-      "score": 6,
-      "mustKnow": false,
-      "related": [
-        "a5"
       ],
       "cards": [],
       "quiz": []

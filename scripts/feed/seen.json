@@ -11774,5 +11774,129 @@
   "3390ad6b82": {
     "source": "latent-space",
     "at": "2026-12-10T00:38:06.802Z"
+  },
+  "e9e217d023": {
+    "source": "product-growth",
+    "at": "2026-12-11T03:04:15.801Z"
+  },
+  "27d1cb96a5": {
+    "source": "anthropic",
+    "at": "2026-12-11T03:04:15.979Z"
+  },
+  "6038bf24f1": {
+    "source": "openai",
+    "at": "2026-12-11T03:04:16.251Z"
+  },
+  "26704865ba": {
+    "source": "openai",
+    "at": "2026-12-11T03:04:16.251Z"
+  },
+  "869e6acd58": {
+    "source": "openai",
+    "at": "2026-12-11T03:04:16.251Z"
+  },
+  "f21ee4ef23": {
+    "source": "openai",
+    "at": "2026-12-11T03:04:16.251Z"
+  },
+  "d6611e3edd": {
+    "source": "google-ai",
+    "at": "2026-12-11T03:04:16.486Z"
+  },
+  "6f49eb95de": {
+    "source": "google-ai",
+    "at": "2026-12-11T03:04:16.486Z"
+  },
+  "e3583bb034": {
+    "source": "google-ai",
+    "at": "2026-12-11T03:04:16.486Z"
+  },
+  "3f30a6934e": {
+    "source": "google-ai",
+    "at": "2026-12-11T03:04:16.486Z"
+  },
+  "1bfd07aab8": {
+    "source": "deepmind",
+    "at": "2026-12-11T03:04:16.624Z"
+  },
+  "59e896b56e": {
+    "source": "deepmind",
+    "at": "2026-12-11T03:04:16.624Z"
+  },
+  "3f1000d169": {
+    "source": "claude-code",
+    "at": "2026-12-11T03:04:17.339Z"
+  },
+  "2153fe773f": {
+    "source": "aws-ml",
+    "at": "2026-12-11T03:04:17.544Z"
+  },
+  "77cc7d58d5": {
+    "source": "aws-ml",
+    "at": "2026-12-11T03:04:17.544Z"
+  },
+  "7304657e77": {
+    "source": "aws-ml",
+    "at": "2026-12-11T03:04:17.544Z"
+  },
+  "4fa88c9854": {
+    "source": "aws-ml",
+    "at": "2026-12-11T03:04:17.544Z"
+  },
+  "0eef751d11": {
+    "source": "aws-ml",
+    "at": "2026-12-11T03:04:17.544Z"
+  },
+  "93c05b8cd2": {
+    "source": "aws-ml",
+    "at": "2026-12-11T03:04:17.544Z"
+  },
+  "0330eb3bd8": {
+    "source": "aws-ml",
+    "at": "2026-12-11T03:04:17.544Z"
+  },
+  "1c96249141": {
+    "source": "aws-ml",
+    "at": "2026-12-11T03:04:17.544Z"
+  },
+  "64dd570942": {
+    "source": "simon-willison",
+    "at": "2026-12-11T03:04:17.642Z"
+  },
+  "20a923da5f": {
+    "source": "simon-willison",
+    "at": "2026-12-11T03:04:17.642Z"
+  },
+  "9577030bda": {
+    "source": "simon-willison",
+    "at": "2026-12-11T03:04:17.642Z"
+  },
+  "71ed6a6ef6": {
+    "source": "simon-willison",
+    "at": "2026-12-11T03:04:17.642Z"
+  },
+  "117679e4d1": {
+    "source": "simon-willison",
+    "at": "2026-12-11T03:04:17.642Z"
+  },
+  "3db18b2656": {
+    "source": "simon-willison",
+    "at": "2026-12-11T03:04:17.642Z"
+  },
+  "799ed3b92b": {
+    "source": "simon-willison",
+    "at": "2026-12-11T03:04:17.642Z"
+  },
+  "4aa001a0c8": {
+    "source": "latent-space",
+    "at": "2026-12-11T03:04:17.952Z"
+  },
+  "aaa3aef717": {
+    "source": "latent-space",
+    "at": "2026-12-11T03:04:17.952Z"
+  },
+  "313abc6b99": {
+    "source": "latent-space",
+    "at": "2026-12-11T03:04:17.952Z"
   }
 }
