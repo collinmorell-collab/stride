@@ -1,6 +1,184 @@
 {
-  "updated": "2026-12-11T03:04:56.357Z",
+  "updated": "2026-12-12T03:04:30.022Z",
   "items": [
+    {
+      "id": "72623e6516",
+      "date": "2026-12-11T19:15:38.000Z",
+      "added": "2026-12-12T03:04:30.018Z",
+      "source": "Lenny's Newsletter",
+      "link": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
+      "category": "pm",
+      "title": "Lenny's hands-on review: GPT-6.3 Astra won him back",
+      "summary": "Lenny tests OpenAI's new flagship after disliking the previous release: Codex persistent mode, dozens of subagents running overnight to delete ~250k lines of dead code, and code-generated Blender animations.",
+      "why": "A trusted, PM-level take on whether to shift any of your daily agent work away from Claude Code.",
+      "score": 9,
+      "mustKnow": false,
+      "related": [
+        "c2",
+        "b0"
+      ],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "cdb713280c",
+      "date": "2026-12-11T22:30:41.000Z",
+      "added": "2026-12-12T03:04:30.018Z",
+      "source": "Simon Willison",
+      "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "category": "labs",
+      "title": "GPT-6.3 Astra lands: top Terminal-Bench scores at a fraction of rivals' cost",
+      "summary": "OpenAI's likely final 2026 flagship reportedly beats Gemini 4 Neon and Claude Fable 5.2 on agentic terminal benchmarks while costing roughly a tenth per task, per self-reported numbers Simon Willison flags as strong.",
+      "why": "Cost-per-task, not just quality, now decides which model your team's agents run on. Watch this one.",
+      "score": 9,
+      "mustKnow": true,
+      "related": [
+        "c2",
+        "c1"
+      ],
+      "cards": [
+        {
+          "front": "Terminal-Bench",
+          "back": "A benchmark measuring how well a model completes real multi-step tasks in a command-line environment — a proxy for coding-agent ability."
+        },
+        {
+          "front": "Why is 'cost per task' better than 'cost per token'?",
+          "back": "Agents loop many times per task; a cheaper-per-token model that needs more attempts can cost more overall. Cost per task captures the whole loop."
+        },
+        {
+          "front": "Self-reported benchmark",
+          "back": "Scores published by the lab that built the model. Useful directionally, but worth confirming with independent evaluations before switching stacks."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Why do agentic benchmarks like Terminal-Bench say more about a coding agent than a knowledge quiz does?",
+          "options": [
+            "They measure multi-step task completion in a real command-line environment",
+            "They measure how many facts the model memorised during pretraining",
+            "They measure how fast the model returns its first token to the user",
+            "They measure how large the model's context window is in tokens"
+          ],
+          "answer": 0,
+          "why": "Coding agents succeed by chaining many tool calls and recovering from errors, which is exactly what terminal-style benchmarks test; recall, latency and context size are separate properties."
+        }
+      ]
+    },
+    {
+      "id": "3a577c7284",
+      "date": "2026-12-11T16:12:47.000Z",
+      "added": "2026-12-12T03:04:30.018Z",
+      "source": "AWS Machine Learning Blog",
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+      "category": "builders",
+      "title": "AWS previews Claude Managed Agents for Bedrock",
+      "summary": "Anthropic's agent loop now runs as an AWS service: model calls execute under an IAM role in your account, tools run in an environment you control, and private systems are reached via AgentCore Gateway.",
+      "why": "Your production agents run on Lambda + Bedrock — this could replace hand-rolled orchestration code with a managed loop.",
+      "score": 9,
+      "mustKnow": true,
+      "related": [
+        "b1",
+        "c2"
+      ],
+      "cards": [
+        {
+          "front": "Agent loop",
+          "back": "The repeating cycle of: model decides → calls a tool → reads the result → decides again, until the task is done. Managed services run this loop for you."
+        },
+        {
+          "front": "IAM role (AWS)",
+          "back": "An identity with specific permissions. Running the agent under a role means it can only touch the AWS resources you explicitly allow."
+        },
+        {
+          "front": "AgentCore Gateway",
+          "back": "AWS's controlled doorway letting a Bedrock agent reach private internal systems and APIs without exposing them publicly."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What is the main engineering change when you move to a managed agent loop on Bedrock?",
+          "options": [
+            "AWS runs the decide-call-tool-observe cycle instead of your own code",
+            "Your tools now execute on Anthropic's servers rather than in AWS",
+            "The model's weights are copied into your account for local inference",
+            "Prompts are no longer needed because routing is handled automatically"
+          ],
+          "answer": 0,
+          "why": "'Managed' means the orchestration loop becomes an AWS service; tools still run in your controlled environment, weights stay with the provider, and prompts still matter."
+        }
+      ]
+    },
+    {
+      "id": "53ea7966c3",
+      "date": "2026-12-11T19:54:56.000Z",
+      "added": "2026-12-12T03:04:30.018Z",
+      "source": "Claude Code releases",
+      "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+      "category": "claude-code",
+      "title": "Claude Code v2.1.346: sandboxed commands can now create repos",
+      "summary": "A new macOS setting, sandbox.allowNewRepositories, lets sandboxed commands clone or create git repos inside your project. Uninstalling a plugin now warns you that saved options or secrets may linger, with cleanup steps.",
+      "why": "If you work sandboxed, cloning repos stops failing; and plugin secrets may outlive uninstall, worth checking.",
+      "score": 7,
+      "mustKnow": false,
+      "related": [
+        "b0",
+        "a5"
+      ],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "e9e709dd79",
+      "date": "2026-12-11T00:00:00.000Z",
+      "added": "2026-12-12T03:04:30.018Z",
+      "source": "OpenAI",
+      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "category": "builders",
+      "title": "Mozilla found 146 Firefox bugs in three weeks using an OpenAI model",
+      "summary": "Mozilla ran GPT-6 Cyber against Firefox and surfaced 146 bugs in roughly three weeks, with human browser engineers triaging findings and reviewing every fix before shipping to users.",
+      "why": "A concrete template for AI-assisted QA: let the model find candidates, keep humans as the gate before production.",
+      "score": 7,
+      "mustKnow": false,
+      "related": [],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "d455134b35",
+      "date": "2026-12-12T01:57:00.000Z",
+      "added": "2026-12-12T03:04:30.018Z",
+      "source": "Latent Space",
+      "link": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+      "category": "pm",
+      "title": "TRACE Act would track downloads of open-weight models",
+      "summary": "Proposed US legislation sets separate obligations for whoever publishes open model weights and whoever downloads them, adding compliance questions for teams using openly available models.",
+      "why": "If your roadmap ever considers open-weight models, regulation may add paperwork your team hasn't budgeted for.",
+      "score": 6,
+      "mustKnow": false,
+      "related": [
+        "c2"
+      ],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "6e30fdad95",
+      "date": "2026-12-11T08:30:19.000Z",
+      "added": "2026-12-12T03:04:30.018Z",
+      "source": "Simon Willison",
+      "link": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "category": "builders",
+      "title": "Critical unpatched flaws in a popular JSON library",
+      "summary": "Trail of Bits found critical vulnerabilities in orjson, a fast JSON parser widely used in Python services, and couldn't get a fix released. Risky anywhere it parses data from untrusted sources.",
+      "why": "A plain example of supply-chain risk: your agents' dependencies can be as dangerous as your own code.",
+      "score": 6,
+      "mustKnow": false,
+      "related": [
+        "a2"
+      ],
+      "cards": [],
+      "quiz": []
+    },
     {
       "id": "e9e217d023",
       "date": "2026-12-10T14:04:15.000Z",
@@ -8956,117 +9134,6 @@
       "summary": "AI News reports Meta Superintelligence Labs released Muse Wonder and Wonder Full, models positioned in the same capability tier as top Claude releases — marking Meta's arrival as a genuine frontier competitor.",
       "why": "Another serious player in the model landscape you choose from; useful context for vendor and pricing conversations.",
       "score": 6,
-      "mustKnow": false,
-      "related": [
-        "c2"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "2d01a1ff8e",
-      "date": "2026-10-12T12:03:55.000Z",
-      "added": "2026-10-12T19:39:52.292Z",
-      "source": "Lenny's Newsletter",
-      "link": "https://www.lennysnewsletter.com/p/how-meta-designed-muse-an-ai-agent",
-      "category": "pm",
-      "title": "Designing Muse: Meta's AI agent that both your mom and an engineer can use",
-      "summary": "Lenny's Podcast interviews Meta design director Alex Cornell on building Muse, a conversational AI agent with one interface for all skill levels, plus demos: a shopping-catalog view, golf recaps, and turning a blog into a podcast.",
-      "why": "A rare deep look at AI agent UX decisions — directly useful when you spec agent interfaces for mixed-skill users.",
-      "score": 9,
-      "mustKnow": true,
-      "related": [],
-      "cards": [
-        {
-          "front": "Muse (Meta)",
-          "back": "Meta's conversational AI agent, designed so a non-technical user and an engineer get value from the same single interface."
-        },
-        {
-          "front": "Key UX idea from the Muse episode",
-          "back": "Instead of separate modes for novices and experts, the agent adapts its output format (catalog, recap, audio) to the request."
-        }
-      ],
-      "quiz": [
-        {
-          "q": "What design approach does Meta's Muse team describe for serving both novice and expert users?",
-          "options": [
-            "One shared interface whose output format adapts to the request",
-            "Separate beginner and pro modes users pick at signup",
-            "A settings panel exposing model and prompt parameters",
-            "A wizard that walks every user through guided steps"
-          ],
-          "answer": 0,
-          "why": "The episode's core idea is a single conversational surface that changes how it responds, rather than splitting users into modes."
-        }
-      ]
-    },
-    {
-      "id": "728a22683c",
-      "date": "2026-10-12T18:18:17.000Z",
-      "added": "2026-10-12T19:39:52.292Z",
-      "source": "Latent Space",
-      "link": "https://www.latent.space/p/claude-dynamic-workflows",
-      "category": "builders",
-      "title": "Anthropic's 'dynamic workflows' for coordinating multiple Claude agents",
-      "summary": "At AI Engineer NY, Anthropic explained borrowing Unix/Linux ideas — small composable pieces, piping work between them — so agents can handle larger projects without flooding the human with context or review burden.",
-      "why": "This is the architecture pattern behind multi-agent Claude work; it shapes how you scope agent tasks in production.",
-      "score": 9,
-      "mustKnow": true,
-      "related": [
-        "b0",
-        "b1"
-      ],
-      "cards": [
-        {
-          "front": "Dynamic workflow (agents)",
-          "back": "Breaking a big job into small agent steps that are composed and routed at runtime, rather than one giant prompt or a fixed script."
-        },
-        {
-          "front": "Why Unix is the analogy for agent design",
-          "back": "Unix tools are small, do one thing, and pipe output into each other — the same composability keeps agent systems debuggable and scalable."
-        }
-      ],
-      "quiz": [
-        {
-          "q": "What problem do Anthropic's dynamic workflows mainly address?",
-          "options": [
-            "Large projects overwhelming both the agent's context and the human reviewer",
-            "Model weights being too large to run on a single machine",
-            "Tokenization errors when agents read source code files",
-            "Rate limits when many users call the same API key"
-          ],
-          "answer": 0,
-          "why": "The talk frames composition of small agent steps as the way to scale up project size without overloading context or human oversight."
-        }
-      ]
-    },
-    {
-      "id": "35483b1348",
-      "date": "2026-10-12T15:00:38.000Z",
-      "added": "2026-10-12T19:39:52.292Z",
-      "source": "Lenny's Newsletter",
-      "link": "https://www.lennysnewsletter.com/p/how-i-ai-how-meta-designed-muse-with",
-      "category": "pm",
-      "title": "How I AI weekly roundup: Meta's Muse and other AI build sessions",
-      "summary": "Lenny's Podcast Network roundup of this week's How I AI episodes, headlined by the Meta Muse design conversation, with short practical demos of AI workflows.",
-      "why": "Quick scan to pick which AI-workflow demos are worth your walk time this week.",
-      "score": 7,
-      "mustKnow": false,
-      "related": [],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "5b65685336",
-      "date": "2026-10-12T17:52:22.000Z",
-      "added": "2026-10-12T19:39:52.292Z",
-      "source": "AWS Machine Learning Blog",
-      "link": "https://aws.amazon.com/blogs/machine-learning/accessing-openai-gpt-models-on-amazon-bedrock-with-global-cross-region-inference-in-thailand-malaysia-singapore-indonesia-and-taiwan/",
-      "category": "builders",
-      "title": "OpenAI GPT models on Bedrock now reachable from more Asia-Pacific regions",
-      "summary": "AWS details running OpenAI models on Bedrock via global cross-Region inference from Singapore, Jakarta, Thailand, Malaysia and Taipei, covering the Converse and OpenAI-compatible APIs, IAM/SCP permissions, quota sizing and monitoring.",
-      "why": "Your agents run on Bedrock — cross-Region inference and the OpenAI-compatible API affect model choice, quotas and latency.",
-      "score": 7,
       "mustKnow": false,
       "related": [
         "c2"
