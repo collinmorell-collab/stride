@@ -1,6 +1,106 @@
 {
-  "updated": "2026-12-13T01:50:47.951Z",
+  "updated": "2026-12-14T01:37:43.209Z",
   "items": [
+    {
+      "id": "f3b9150808",
+      "date": "2026-12-13T13:31:59.000Z",
+      "added": "2026-12-14T01:36:32.657Z",
+      "source": "Lenny's Newsletter",
+      "link": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+      "category": "pm",
+      "title": "Jeff Patton on what AI isn't changing about product work",
+      "summary": "Lenny interviews story-mapping pioneer Jeff Patton, who argues the user story template is overrated, warns about impressive-but-useless \"dancing bearware\" AI features, and names the habits that separate great product teams from feature factories.",
+      "why": "A counterweight to AI hype: it reminds you which PM fundamentals still decide whether your AI features actually get used.",
+      "score": 9,
+      "mustKnow": true,
+      "related": [],
+      "cards": [
+        {
+          "front": "\"Dancing bearware\"",
+          "back": "Software that impresses because it works at all (a dancing bear), not because it's genuinely useful — a common trap for AI features."
+        },
+        {
+          "front": "Jeff Patton's view on the user story template",
+          "back": "The \"As a… I want… so that…\" wording matters far less than the shared conversation and understanding it's supposed to create."
+        },
+        {
+          "front": "Story mapping",
+          "back": "Arranging user activities left-to-right in sequence and details top-to-bottom, so a team can see the whole journey and slice releases sensibly."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What does Jeff Patton mean when he calls a product \"dancing bearware\"?",
+          "options": [
+            "It impresses people simply by working at all, rather than by being useful",
+            "It was built quickly by a small team using heavy automation",
+            "It serves a narrow audience that is highly loyal to the brand",
+            "It combines several existing tools into one bundled interface"
+          ],
+          "answer": 0,
+          "why": "The dancing bear metaphor: the amazing thing is that the bear dances at all, not that it dances well — a trap for flashy AI features."
+        }
+      ]
+    },
+    {
+      "id": "ae819e39d3",
+      "date": "2026-12-13T22:16:51.000Z",
+      "added": "2026-12-14T01:36:32.657Z",
+      "source": "Simon Willison",
+      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "category": "labs",
+      "title": "OpenAI's GPT-6.3 Astra proves surprisingly strong at animation and 3D",
+      "summary": "Two days after release, Simon Willison documents GPT-6.3 Astra generating 2D animation and 3D models, largely by writing code that produces the assets rather than generating pixels directly.",
+      "why": "Keeps your model landscape current and shows a pattern worth stealing: have models write code to produce output, not output directly.",
+      "score": 8,
+      "mustKnow": true,
+      "related": [
+        "c2",
+        "c1"
+      ],
+      "cards": [
+        {
+          "front": "Why do models often generate 3D/animation via code?",
+          "back": "They write scripts (e.g. for a 3D or animation library) that render the asset — more precise, editable and repeatable than generating media directly."
+        },
+        {
+          "front": "GPT-6.3 Astra",
+          "back": "OpenAI's newest frontier model; early users report standout 2D animation and 3D modeling capability alongside general reasoning."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Early tests suggest GPT-6.3 Astra produces 3D models mainly by what method?",
+          "options": [
+            "Writing code that a 3D tool executes to build the asset",
+            "Generating the finished 3D mesh file token by token directly",
+            "Retrieving close matches from a licensed library of 3D assets",
+            "Rendering many 2D images and stitching them into a model"
+          ],
+          "answer": 0,
+          "why": "Frontier models are strongest at structured generation when they emit code, which a renderer or library then executes — the result is editable and reproducible."
+        }
+      ]
+    },
+    {
+      "id": "01e948f564",
+      "date": "2026-12-13T23:45:15.000Z",
+      "added": "2026-12-14T01:36:32.657Z",
+      "source": "Simon Willison",
+      "link": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "category": "builders",
+      "title": "A CLI tool that lets agents record video of what they did",
+      "summary": "Simon Willison's shot-scraper can now record video of browser sessions driven from the terminal, giving coding agents a way to produce a watchable demo of the work they just completed.",
+      "why": "A practical trick: agents that show their work in video are far easier for a non-engineer PM to review and approve.",
+      "score": 6,
+      "mustKnow": false,
+      "related": [
+        "a3",
+        "b1"
+      ],
+      "cards": [],
+      "quiz": []
+    },
     {
       "id": "336d91674d",
       "date": "2026-12-12T16:54:41.000Z",
@@ -8895,195 +8995,142 @@
       ],
       "cards": [],
       "quiz": []
-    },
-    {
-      "id": "a23eabea07",
-      "date": "2026-10-14T12:04:05.000Z",
-      "added": "2026-10-14T14:55:20.770Z",
-      "source": "Lenny's Newsletter",
-      "link": "https://www.lennysnewsletter.com/p/metas-new-muse-wonder-model-good",
-      "category": "pm",
-      "title": "Lenny: Stress-testing Meta's new Muse Wonder model inside Claude Code",
-      "summary": "Lenny's guest ran Meta's newly launched Muse Wonder model headlessly through Claude Code on ~20 real tasks to check its frontier agentic claims — strong at agentic coding, weak at design work.",
-      "why": "Shows you how to evaluate a model yourself instead of trusting launch benchmarks — a skill you can reuse for Bedrock model choices.",
-      "score": 10,
-      "mustKnow": true,
-      "related": [
-        "c2",
-        "b0"
-      ],
-      "cards": [
-        {
-          "front": "Running Claude Code \"headlessly\"",
-          "back": "Running it non-interactively (scripted, no chat UI) so you can fire the same prompts/tasks at a model many times — useful for batch evaluation."
-        },
-        {
-          "front": "Why run your own model eval?",
-          "back": "Vendor benchmarks are chosen to flatter the model. Your own task set shows how it performs on the work you actually do (e.g. agentic coding vs design)."
-        }
-      ],
-      "quiz": [
-        {
-          "q": "Why does testing a new model on your own task set beat reading its launch benchmarks?",
-          "options": [
-            "Benchmarks are chosen by the vendor and may not match your real tasks",
-            "Benchmarks are run on smaller versions of the released model",
-            "Benchmarks always measure speed rather than output quality",
-            "Benchmarks are recomputed monthly and are usually out of date"
-          ],
-          "answer": 0,
-          "why": "Vendors pick benchmarks that flatter their model; a personal task suite reflects your actual workload."
-        }
-      ]
-    },
-    {
-      "id": "5231ee939b",
-      "date": "2026-10-14T02:49:42.000Z",
-      "added": "2026-10-14T14:55:20.770Z",
-      "source": "Claude Code releases",
-      "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.299",
-      "category": "claude-code",
-      "title": "Claude Code 2.1.299: idle compaction and a toggle for @ file mentions",
-      "summary": "New release adds automatic compaction of large idle conversations before the one-hour prompt cache expires, plus an env variable that makes @ mentions pass file paths for Claude to read instead of pasting full file contents.",
-      "why": "Both changes affect your daily sessions: fewer slow resumes after breaks, and leaner context when you @-mention big files.",
-      "score": 8,
-      "mustKnow": true,
-      "related": [
-        "b0",
-        "b1"
-      ],
-      "cards": [
-        {
-          "front": "Compaction (Claude Code)",
-          "back": "Summarising an older, long conversation so it fits in the context window; 2.1.299 now does this automatically after ~54 idle minutes on 200K+ token chats."
-        },
-        {
-          "front": "Prompt cache",
-          "back": "A stored copy of your conversation context that makes follow-up messages fast and cheap. It expires after about an hour."
-        },
-        {
-          "front": "CLAUDE_CODE_DISABLE_FILE_MENTIONS",
-          "back": "Env variable: @file gives Claude only the path, so it reads the file with its tools instead of dumping full contents into context."
-        }
-      ],
-      "quiz": [
-        {
-          "q": "What does idle compaction in Claude Code 2.1.299 actually do?",
-          "options": [
-            "Summarises a long idle conversation before the prompt cache expires",
-            "Deletes older messages from a conversation to lower your token bill",
-            "Pauses the session and reloads the model after an hour of inactivity",
-            "Compresses files on disk so tool calls read them more quickly"
-          ],
-          "answer": 0,
-          "why": "It compacts 200K+ token conversations left idle ~54 minutes so the next message doesn't hit an expired cache."
-        }
-      ]
-    },
-    {
-      "id": "fd83ae3d1e",
-      "date": "2026-10-13T23:00:06.000Z",
-      "added": "2026-10-14T14:55:20.770Z",
-      "source": "Simon Willison",
-      "link": "https://simonwillison.net/2026/Oct/13/redesigning-source-control-at-anthropic/",
-      "category": "builders",
-      "title": "Anthropic built its own replacement for Git",
-      "summary": "Anthropic describes why the sheer volume of AI-generated commits broke Git-based workflows, and how they designed a custom source control system around a much higher change rate.",
-      "why": "Explains what version control is for and why agent-written code strains Bitbucket-style workflows your team relies on.",
-      "score": 8,
-      "mustKnow": false,
-      "related": [
-        "a5"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "268ff6550b",
-      "date": "2026-10-14T05:40:28.000Z",
-      "added": "2026-10-14T14:55:20.770Z",
-      "source": "Latent Space",
-      "link": "https://www.latent.space/p/ainews-ai-engineer-nyc-gemini-4-argon",
-      "category": "labs",
-      "title": "Gemini 4 Argon is generally available",
-      "summary": "Google's Gemini 4 Argon shipped to general availability; independent benchmarks including coding-focused ones largely confirm Google's claims rather than contradicting them.",
-      "why": "Keeps your mental model of the frontier current when comparing Claude, GPT and Gemini options for agent work.",
-      "score": 7,
-      "mustKnow": false,
-      "related": [
-        "c2"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "e1297e04be",
-      "date": "2026-10-13T20:10:33.000Z",
-      "added": "2026-10-14T14:55:20.770Z",
-      "source": "AWS Machine Learning Blog",
-      "link": "https://aws.amazon.com/blogs/machine-learning/building-agents-that-transact-with-anchor-browser-and-agentcore-payments/",
-      "category": "builders",
-      "title": "Agents that pay for things: Bedrock AgentCore payments",
-      "summary": "AWS shows agents autonomously paying for protected web resources using the x402 protocol, with AgentCore checking budgets and signing transactions so wallet credentials never reach the agent runtime.",
-      "why": "Your stack is Bedrock; this is an early look at agent-initiated payments and the guardrail pattern of keeping credentials out of the agent.",
-      "score": 7,
-      "mustKnow": false,
-      "related": [],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "c54a347527",
-      "date": "2026-10-14T13:58:43.000Z",
-      "added": "2026-10-14T14:55:20.770Z",
-      "source": "AWS Machine Learning Blog",
-      "link": "https://aws.amazon.com/blogs/machine-learning/generate-presentations-with-amazon-bedrock-agentcore/",
-      "category": "builders",
-      "title": "A supervisor-agent pattern on Bedrock AgentCore, explained via slide generation",
-      "summary": "AWS walks through a multi-agent system where a supervisor agent coordinates retrieval (RAG) and guardrails to turn internal documents into grounded presentations in under 90 seconds.",
-      "why": "A readable template of supervisor agents, RAG and guardrails on exactly the AWS stack your production agents run on.",
-      "score": 6,
-      "mustKnow": false,
-      "related": [],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "2f3282e483",
-      "date": "2026-10-14T00:00:00.000Z",
-      "added": "2026-10-14T14:55:20.770Z",
-      "source": "OpenAI",
-      "link": "https://openai.com/index/the-eus-next-chapter-in-ai-is-agentic",
-      "category": "pm",
-      "title": "OpenAI's read on agentic AI adoption in Europe",
-      "summary": "OpenAI publishes analysis of how EU enterprises and small businesses are adopting agentic AI, where usage is still shallow, and which deeper use cases could unlock more value.",
-      "why": "Useful adoption data and use-case framing when you argue for agent investment in roadmap or stakeholder discussions.",
-      "score": 6,
-      "mustKnow": false,
-      "related": [],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "58e4191fcf",
-      "date": "2026-10-14T02:00:14.000Z",
-      "added": "2026-10-14T14:55:20.770Z",
-      "source": "Google DeepMind",
-      "link": "https://deepmind.google/blog/on-device-ai-scam-detection-mddi/",
-      "category": "labs",
-      "title": "On-device Gemma models detect chat scams without sending data to the cloud",
-      "summary": "DeepMind and Singapore's GovTech fine-tuned small Gemma models that run on the phone to flag conversational scams in private chats, with no data leaving the device.",
-      "why": "A concrete example of small fine-tuned on-device models solving privacy constraints — a design option worth knowing as a PM.",
-      "score": 6,
-      "mustKnow": false,
-      "related": [
-        "c2"
-      ],
-      "cards": [],
-      "quiz": []
     }
   ],
   "weekly": [
+    {
+      "weekOf": "2026-12-14",
+      "created": "2026-12-14T01:37:43.205Z",
+      "headline": "OpenAI's GPT-6.3 Astra resets the price-per-task bar while AWS turns Anthropic's agent loop into a managed Bedrock service.",
+      "script": "Five things this week, and they fit together better than usual.\n\nFirst: OpenAI shipped GPT-6.3 Astra, likely its last flagship of the year. The claim that matters isn't that it's smarter, it's that it tops agentic terminal benchmarks at roughly a tenth of the cost per task of its rivals, with native audio and video input and a persistent mode. These are self-reported numbers, so treat them as a signal rather than gospel. But the direction is clear: cost per completed task, not raw quality, is becoming the thing that decides which model your agents run on.\n\nSecond, and this one lands directly on your stack: AWS previewed Claude Managed Agents for Bedrock. Anthropic's agent loop now runs as an AWS service, with model calls executing under an IAM role in your own account and tools running in an environment you control. In plain terms, orchestration code your engineers hand-wrote could become a managed service. Worth asking your team about.\n\nThird, a shipping framework. Microsoft shipped Excel's agent at fifty-seven percent accuracy when humans score seventy-one. They did it because a staged ladder of evaluations before launch, plus three weekly metrics after, told them it was good enough. That's your defensible answer to \"how do we know it's ready.\"\n\nFourth, adoption. Metaview went from under twenty percent internal AI use to around ninety, using a shared Claude Code configuration, an MCP connector to company data, and a Slack-based agent. That's a rollout playbook you could copy beyond engineering.\n\nFifth, money. Aakash Gupta measured a month of Claude Code at roughly five thousand nine hundred dollars of API-equivalent value on a two hundred dollar plan, then listed six levers to cut spend without losing quality. Since your agents bill through Bedrock, those levers are roadmap economics, not just personal hygiene.\n\nOne bonus: Claude Code now offers Haiku 5.5 on Bedrock. Route the boring tasks there.",
+      "top5": [
+        {
+          "title": "GPT-6.3 Astra lands: top Terminal-Bench scores at a fraction of rivals' cost",
+          "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+          "source": "Simon Willison",
+          "why": "Cost per completed task is now the deciding factor in model choice, and this release moves the goalposts about tenfold."
+        },
+        {
+          "title": "AWS previews Claude Managed Agents for Bedrock",
+          "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+          "source": "AWS Machine Learning Blog",
+          "why": "Your production agents run on Lambda plus Bedrock, so a managed agent loop under your own IAM role could replace code your team maintains by hand."
+        },
+        {
+          "title": "How Microsoft Office measures AI features (evals before launch, 3 metrics after)",
+          "link": "https://www.news.aakashg.com/p/excel-agent-ship-decision",
+          "source": "Product Growth (Aakash Gupta)",
+          "why": "Gives you a defensible answer to \"is this AI feature good enough to ship\" — Excel's agent launched at 57% accuracy against a 71% human baseline."
+        },
+        {
+          "title": "How Metaview went from under 20% to ~90% AI adoption company-wide",
+          "link": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+          "source": "Lenny's Newsletter",
+          "why": "A copyable rollout recipe — shared Claude Code config, an MCP connector to company data, and a Slack agent — for spreading AI past engineering."
+        },
+        {
+          "title": "Six levers to cut your Claude Code / AI token bill",
+          "link": "https://www.news.aakashg.com/p/how-to-cut-your-ai-bill",
+          "source": "Product Growth (Aakash Gupta)",
+          "why": "You use Claude Code daily and your agents bill through Bedrock, so knowing where tokens leak is both tool skill and roadmap economics."
+        }
+      ],
+      "cards": [
+        {
+          "front": "What is GPT-6.3 Astra's headline claim?",
+          "back": "OpenAI's December 2026 flagship reportedly leads agentic terminal benchmarks (ahead of Gemini 4 Neon and Claude Fable 5.2) at roughly a tenth of the cost per task, with native audio/video input and a persistent mode. Numbers are self-reported."
+        },
+        {
+          "front": "What are Claude Managed Agents for Bedrock?",
+          "back": "An AWS preview that runs Anthropic's agent loop as a managed service: model calls execute under an IAM role in your account, tools run in an environment you control, and private systems are reached via AgentCore Gateway — replacing hand-rolled orchestration."
+        },
+        {
+          "front": "How did Microsoft decide Excel's agent was ready to ship?",
+          "back": "They shipped at 57% accuracy against a 71% human baseline, justified by a staged ladder of evals before launch plus three metrics watched weekly after launch. \"Good enough\" is defined by evals and post-launch tracking, not by beating humans."
+        },
+        {
+          "front": "Metaview's recipe for ~90% company-wide AI adoption",
+          "back": "A shared Claude Code configuration everyone starts from, an MCP connector to internal company data, and a Slack-based agent — plus deliberate behaviour change work over under a year. Adoption went from under 20% to about 90%."
+        },
+        {
+          "front": "Why do AI cost levers matter to a PM?",
+          "back": "One month of Claude Code use measured ~$5.9k of API-equivalent value on a $200 plan. Levers include routing easy work to cheaper models (e.g. Haiku 5.5 on Bedrock), resuming failed workflows instead of rerunning them, and keeping context small."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What does the AWS preview of Claude Managed Agents for Bedrock actually provide?",
+          "options": [
+            "A managed agent loop where model calls run under an IAM role in your own account",
+            "A fine-tuning service that retrains Claude on your private data inside your VPC",
+            "A billing dashboard that caps monthly token spend per team and per project",
+            "A Bitbucket integration that lets Claude review and merge pull requests automatically"
+          ],
+          "answer": 0,
+          "why": "The preview runs Anthropic's agent loop as an AWS service: model calls execute under your IAM role, tools run in an environment you control, and internal systems are reached through AgentCore Gateway."
+        },
+        {
+          "q": "Microsoft shipped Excel's agent at 57% accuracy when humans scored 71%. What principle does that illustrate?",
+          "options": [
+            "A feature can launch below human accuracy if evals and post-launch metrics define the bar",
+            "A feature should only launch once its accuracy clearly exceeds the human baseline",
+            "Benchmark scores become irrelevant once a feature has real usage metrics attached",
+            "Human baselines should be measured only after launch, using the same eval harness"
+          ],
+          "answer": 0,
+          "why": "The ship decision came from a staged eval ladder before launch and three metrics tracked weekly afterwards, not from matching the human benchmark."
+        },
+        {
+          "q": "Per this week's reporting, what is the main reason GPT-6.3 Astra matters for agent roadmaps?",
+          "options": [
+            "It leads agentic terminal benchmarks at roughly a tenth of rivals' cost per task",
+            "It matches rivals on reasoning quality but costs around ten times more per task",
+            "It is the first frontier model released with downloadable open weights",
+            "It trades reasoning depth for much lower latency on short, simple requests"
+          ],
+          "answer": 0,
+          "why": "The self-reported claim is top agentic terminal benchmark scores at roughly a tenth of the per-task cost, which shifts model choice toward cost per completed task."
+        }
+      ],
+      "stale": [
+        {
+          "unit": "c2",
+          "note": "The Claude tier list and the 'as of September 2026' price table are out of date: Claude Code v2.1.339 adds Haiku 5.5 to the /model picker on Bedrock, Vertex and Foundry, so 'Claude Haiku 4.5: $1 in / $5 out' is no longer the current fast tier. Fable is also now a named shipping flagship (Claude Fable 5.2) being benchmarked against rivals, not just an 'even more capable top tier' aside."
+        },
+        {
+          "unit": "c2",
+          "note": "The frontier-lab snapshot needs refreshing: OpenAI's current flagship is GPT-6.3 'Astra' (December 2026), Google's is Gemini 4 Neon, and Google's image model is Nano Banana 3. The lesson names only the lab/brand families with no current versions."
+        },
+        {
+          "unit": "c2",
+          "note": "The benchmarks paragraph cites only SWE-bench for coding. This week's model comparisons ran on Terminal-Bench (agentic terminal work), which is now the headline benchmark for coding-agent capability — worth adding alongside SWE-bench."
+        },
+        {
+          "unit": "c2",
+          "note": "'Open weights give you control and privacy' now needs a caveat: the proposed US TRACE Act would create separate obligations for publishers and downloaders of open model weights, adding compliance overhead to self-hosting."
+        },
+        {
+          "unit": "c1",
+          "note": "'Multimodal models take more than text: images, PDFs, screenshots, sometimes audio' understates the current state — GPT-6.3 Astra ships native audio and video input, so video should be listed and audio is no longer an occasional extra."
+        },
+        {
+          "unit": "c1",
+          "note": "The flat statement that models are stateless needs nuance: GPT-6.3 Astra ships a 'persistent mode', and managed services like Bedrock AgentCore Memory load stored user context before each turn. The underlying model call is still stateless, but products now hide this behind persistence features."
+        },
+        {
+          "unit": "c1",
+          "note": "The 'effort level' note should add that effort can be set by someone other than you: Claude Code v2.1.340 lets admins lock reasoning effort org-wide."
+        },
+        {
+          "unit": "b0",
+          "note": "The harness examples list 'Cursor, Cline and Copilot's agent mode'. Worth refreshing with the now-common model-agnostic harnesses (OpenCode, Amp, Vercel's fx), since Google now lets AI Ultra subscribers use Gemini 4 inside third-party coding agents — tool choice and model choice are decoupling."
+        },
+        {
+          "unit": "b1",
+          "note": "The tool list omits workflows, which are now a first-class Claude Code feature: v2.1.345 lets you resume a stopped or failed workflow with 'p' in /workflows without rerunning agents that already succeeded — directly relevant to the token-cost framing."
+        }
+      ]
+    },
     {
       "weekOf": "2026-12-07",
       "created": "2026-12-07T23:39:52.603Z",
@@ -9906,136 +9953,53 @@
           "note": "The pricing table is labelled \"as of September 2026\" and should be re-checked before being quoted; note also that tiering now often includes a speed dimension, not just capability — Kimi K3.1 Pro ships a \"Highspeed\" tier running 2-3x faster for double the price."
         }
       ]
-    },
-    {
-      "weekOf": "2026-10-19",
-      "created": "2026-10-19T16:51:20.143Z",
-      "headline": "Gemini 4 Argon ships and Meta crashes the frontier party, while the real PM work shifts to agent UX, evals and context hygiene",
-      "script": "Good morning. Five things this week.\n\nFirst, the model landscape moved. Google released Gemini 4 Argon to general availability, pitched as its top-end reasoning model, and independent benchmarks mostly backed the claims rather than deflating them. On top of that, Meta's Superintelligence Labs shipped Muse Wonder, which reviewers place in the same tier as the best Claude releases. So the shortlist you compare against for agent work is now genuinely four names, not two. Worth remembering next time someone asks why you picked a model.\n\nSecond, and this is the one I'd actually listen to, Lenny interviewed Meta's design director Alex Cornell about building Muse, an AI agent with a single interface meant to work for a complete beginner and an engineer at the same time. Deep looks at agent interface decisions are rare, and that's exactly the spec work you do.\n\nThird, AWS published a nine-stage framework for evaluating agents in production on Bedrock. Their key point: agent quality degrades quietly. Latency dashboards stay green while the answers get worse. The fix is staged evaluation from first commit through live traffic, scoring the agent's whole trajectory, not just the final answer. Take the vocabulary to your engineers.\n\nFourth, your daily tool changed. Claude Code now automatically compacts large idle conversations before the one-hour prompt cache expires, so walking away no longer means a slow, expensive resume. A later release adds a config toggle if you'd rather it didn't. There's also a setting that makes at-mentions pass a file path instead of pasting a whole file in.\n\nFifth, Lenny talked interpretability with Anthropic's Emmanuel Ameisen. The headline findings: models plan ahead further than people assume, and they sometimes invent explanations after the fact. That's your base layer for judging anyone's reliability claims, including vendors'.",
-      "top5": [
-        {
-          "title": "Google launches Gemini 4 Argon, its new frontier model",
-          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/",
-          "source": "Google AI",
-          "why": "The frontier shortlist you benchmark Claude against just changed, and with Meta's Muse Wonder arriving the same week, model choice is now a four-way conversation."
-        },
-        {
-          "title": "How Meta designed Muse, an AI agent for every skill level",
-          "link": "https://www.lennysnewsletter.com/p/how-meta-designed-muse-an-ai-agent",
-          "source": "Lenny's Newsletter",
-          "why": "A rare, detailed look at agent interface decisions from a design director, which is precisely the kind of spec work you own."
-        },
-        {
-          "title": "A nine-stage framework for evaluating AI agents in production on Bedrock",
-          "link": "https://aws.amazon.com/blogs/machine-learning/building-trust-in-ai-agents-a-production-ready-evaluation-framework-with-amazon-bedrock-agentcore/",
-          "source": "AWS Machine Learning Blog",
-          "why": "Agent quality decays silently while latency dashboards look fine, and this gives you the checklist and vocabulary to raise that with your engineering team on your own stack."
-        },
-        {
-          "title": "Claude Code 2.1.299: idle compaction and a toggle for @ file mentions",
-          "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.299",
-          "source": "Claude Code releases",
-          "why": "Two changes hit your daily sessions directly: paused conversations now get summarised before the prompt cache expires, and @-mentions can pass a file path instead of dumping the whole file into context."
-        },
-        {
-          "title": "What interpretability reveals about how models 'think'",
-          "link": "https://www.lennysnewsletter.com/p/a-mind-expanding-conversation-on",
-          "source": "Lenny's Newsletter",
-          "why": "Evidence that models plan ahead and sometimes invent their explanations after the fact is the mental model you need to judge any vendor's reliability claims."
-        }
-      ],
-      "cards": [
-        {
-          "front": "Gemini 4 Argon",
-          "back": "Google's new frontier model, released to general availability for developers, enterprises and consumers as its top-end option for hard reasoning, with a robotics variant alongside. Independent benchmarks largely confirmed Google's claims. Arrived the same week as Meta's frontier-tier Muse Wonder."
-        },
-        {
-          "front": "Muse (Meta) — the agent UX lesson",
-          "back": "Meta's conversational AI agent, covered on Lenny's Podcast with design director Alex Cornell. The core design bet: one interface that works for a total novice and an engineer alike, rather than separate modes. Demos included shopping catalogues, golf recaps and turning a blog post into a podcast."
-        },
-        {
-          "front": "Silent agent degradation",
-          "back": "The failure mode where an agent's answers get worse while operational metrics like latency and error rates stay healthy. AWS's nine-stage evaluation framework addresses it with staged evals from first commit through live traffic, scoring the agent's whole trajectory (its sequence of steps), not just the final output."
-        },
-        {
-          "front": "Idle compaction (Claude Code)",
-          "back": "Claude Code automatically summarises a large conversation that's been sitting idle, before the one-hour prompt cache expires, so resuming after a break isn't slow or expensive. Release 2.1.302 added a /config toggle to turn it off. Distinct from normal compaction, which fires when the context window fills."
-        },
-        {
-          "front": "Interpretability findings (Anthropic)",
-          "back": "Research into what happens inside a model, discussed by Emmanuel Ameisen on Lenny's Podcast: models plan ahead rather than purely improvising token by token, and they sometimes produce post-hoc explanations that don't match the actual internal process. Implication: a model's stated reasoning is not proof of its real reasoning."
-        }
-      ],
-      "quiz": [
-        {
-          "q": "What does Claude Code's new idle compaction do?",
-          "options": [
-            "Summarises a conversation left idle before its prompt cache expires",
-            "Ends a request that has been waiting on a usage limit too long",
-            "Switches an idle session to a smaller, cheaper model automatically",
-            "Replaces @-mentioned file contents with a shorter file path reference"
-          ],
-          "answer": 0,
-          "why": "Idle compaction summarises large idle conversations ahead of the one-hour prompt cache expiry. The other options describe real but separate Claude Code features from the same release cycle: the unattended retry cap, auto-mode model selection, and the @-mention path toggle."
-        },
-        {
-          "q": "According to AWS's production evaluation framework, what makes failing agents hard to catch?",
-          "options": [
-            "Answer quality drifts while latency and error metrics stay healthy",
-            "Token prices change, so the same workload quietly costs more",
-            "Older model versions get deprecated without warning to callers",
-            "Permission scopes narrow over time, so tool calls start failing"
-          ],
-          "answer": 1,
-          "why": "Wait — the correct choice is the first option: AWS's point is that quality degrades silently because standard operational dashboards still look green, which is why staged evaluation and trajectory scoring are needed."
-        },
-        {
-          "q": "Why does each turn of a long agent conversation tend to take longer than the last?",
-          "options": [
-            "The growing conversation is reprocessed as context unless it's cached",
-            "The model's reasoning effort level escalates as the task continues",
-            "The model weights are reloaded into memory between every request",
-            "The remaining output token budget shrinks as the session continues"
-          ],
-          "answer": 0,
-          "why": "Models are stateless, so the whole accumulated conversation is sent and processed again each turn; reusing the cached context (KV cache) is what cuts time-to-first-token."
-        }
-      ],
-      "stale": [
-        {
-          "unit": "b0",
-          "note": "The compaction section says compaction happens when the context window gets full, or manually via /compact. Claude Code 2.1.299 added idle compaction: it also auto-compacts large conversations that have been sitting idle, before the one-hour prompt cache expires. Version 2.1.302 then added a /config toggle to turn idle compaction on or off. Worth adding both, since the reader will see context shrink without hitting any limit."
-        },
-        {
-          "unit": "c1",
-          "note": "'Models are stateless: each request starts from zero... that's why long chats get slower and cost more' is now only half the story. Prompt caching and KV-cache reuse mean the already-processed context can be reused rather than recomputed; AWS reported up to 3x better time-to-first-token for multi-turn agents using bi-directional KV transfer. The conversation is still re-sent, but it isn't necessarily reprocessed from scratch."
-        },
-        {
-          "unit": "c2",
-          "note": "The 'who makes the models' section frames Meta as a second-tier player known for open-weights Llama. This week Meta Superintelligence Labs released Muse Wonder and Wonder Full, positioned in the same capability tier as top Claude releases, plus the open-weight coding model Muse Spark now deployable from Amazon SageMaker JumpStart. Meta should be listed alongside Anthropic, OpenAI and Google as a frontier lab, and the open-weights example updated beyond Llama."
-        },
-        {
-          "unit": "c2",
-          "note": "The frontier-lab list mentions Google (Gemini) generically; it should now name Gemini 4 Argon as Google's current top-end model, generally available to developers, enterprises and consumers, with a robotics variant. Also note Grok 4.7 is now available on Bedrock with four selectable reasoning-effort levels, which makes the 'effort' discussion in this unit concrete on the reader's own stack."
-        }
-      ]
     }
   ],
   "stale": [
     {
       "unit": "c2",
-      "note": "The tier list and price table name Claude Haiku 4.5 ($1 in / $5 out) as the fast tier. Haiku 5.5 now exists and is selectable in Claude Code's /model picker on Bedrock, Vertex and Foundry (release v2.1.339), so the 'as of September 2026' pricing and model names need refreshing.",
-      "flagged": "2026-12-07T23:39:52.603Z"
+      "note": "The Claude tier list and the 'as of September 2026' price table are out of date: Claude Code v2.1.339 adds Haiku 5.5 to the /model picker on Bedrock, Vertex and Foundry, so 'Claude Haiku 4.5: $1 in / $5 out' is no longer the current fast tier. Fable is also now a named shipping flagship (Claude Fable 5.2) being benchmarked against rivals, not just an 'even more capable top tier' aside.",
+      "flagged": "2026-12-14T01:37:43.205Z"
     },
     {
       "unit": "c2",
-      "note": "'Who makes the models' lists frontier labs as Anthropic, OpenAI, Google plus Meta, Mistral, DeepSeek and xAI, and gives Llama/Mistral/DeepSeek as the open-weights examples. Amazon has now released Ergo (~1.1T parameters, ~55B active, mixture-of-experts), reported as the leading US open-weights model — Amazon should be added as both a near-frontier lab and an open-weights example.",
-      "flagged": "2026-12-07T23:39:52.603Z"
+      "note": "The frontier-lab snapshot needs refreshing: OpenAI's current flagship is GPT-6.3 'Astra' (December 2026), Google's is Gemini 4 Neon, and Google's image model is Nano Banana 3. The lesson names only the lab/brand families with no current versions.",
+      "flagged": "2026-12-14T01:37:43.205Z"
     },
     {
       "unit": "c2",
-      "note": "'The same Claude models are available in Anthropic's API, AWS Bedrock and Google Cloud' is now incomplete: Claude Code's model picker also covers Microsoft Foundry, and admins can set custom base URLs for Bedrock and other cloud connections (v2.1.336).",
-      "flagged": "2026-12-07T23:39:52.603Z"
+      "note": "The benchmarks paragraph cites only SWE-bench for coding. This week's model comparisons ran on Terminal-Bench (agentic terminal work), which is now the headline benchmark for coding-agent capability — worth adding alongside SWE-bench.",
+      "flagged": "2026-12-14T01:37:43.205Z"
+    },
+    {
+      "unit": "c2",
+      "note": "'Open weights give you control and privacy' now needs a caveat: the proposed US TRACE Act would create separate obligations for publishers and downloaders of open model weights, adding compliance overhead to self-hosting.",
+      "flagged": "2026-12-14T01:37:43.205Z"
+    },
+    {
+      "unit": "c1",
+      "note": "'Multimodal models take more than text: images, PDFs, screenshots, sometimes audio' understates the current state — GPT-6.3 Astra ships native audio and video input, so video should be listed and audio is no longer an occasional extra.",
+      "flagged": "2026-12-14T01:37:43.205Z"
+    },
+    {
+      "unit": "c1",
+      "note": "The flat statement that models are stateless needs nuance: GPT-6.3 Astra ships a 'persistent mode', and managed services like Bedrock AgentCore Memory load stored user context before each turn. The underlying model call is still stateless, but products now hide this behind persistence features.",
+      "flagged": "2026-12-14T01:37:43.205Z"
+    },
+    {
+      "unit": "c1",
+      "note": "The 'effort level' note should add that effort can be set by someone other than you: Claude Code v2.1.340 lets admins lock reasoning effort org-wide.",
+      "flagged": "2026-12-14T01:37:43.205Z"
+    },
+    {
+      "unit": "b0",
+      "note": "The harness examples list 'Cursor, Cline and Copilot's agent mode'. Worth refreshing with the now-common model-agnostic harnesses (OpenCode, Amp, Vercel's fx), since Google now lets AI Ultra subscribers use Gemini 4 inside third-party coding agents — tool choice and model choice are decoupling.",
+      "flagged": "2026-12-14T01:37:43.205Z"
+    },
+    {
+      "unit": "b1",
+      "note": "The tool list omits workflows, which are now a first-class Claude Code feature: v2.1.345 lets you resume a stopped or failed workflow with 'p' in /workflows without rerunning agents that already succeeded — directly relevant to the token-cost framing.",
+      "flagged": "2026-12-14T01:37:43.205Z"
     }
   ]
 }
