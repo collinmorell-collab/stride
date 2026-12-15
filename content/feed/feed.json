@@ -1,6 +1,159 @@
 {
-  "updated": "2026-12-14T01:37:43.209Z",
+  "updated": "2026-12-15T07:23:46.829Z",
   "items": [
+    {
+      "id": "ffa64231a9",
+      "date": "2026-12-14T16:01:57.000Z",
+      "added": "2026-12-15T07:23:46.824Z",
+      "source": "Lenny's Newsletter",
+      "link": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
+      "category": "pm",
+      "title": "How I AI: GPT-6.3 \"Astra\" review and Metaview's 90% company-wide AI adoption",
+      "summary": "Lenny's How I AI drops two episodes: a hands-on review of the new GPT-6.3 Astra model, and how Metaview drove AI usage to 90% of employees through internal enablement rather than mandates.",
+      "why": "Adoption playbooks from a real company plus a frontier-model review are exactly the two things you need as an AI-forward PM.",
+      "score": 9,
+      "mustKnow": false,
+      "related": [
+        "c2"
+      ],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "86f74d2703",
+      "date": "2026-12-14T18:44:07.000Z",
+      "added": "2026-12-15T07:23:46.824Z",
+      "source": "AWS Machine Learning Blog",
+      "link": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
+      "category": "builders",
+      "title": "AWS re:Invent 2026 recap: governing and costing agent fleets with Bedrock, AgentCore and Strands",
+      "summary": "AWS summarises its agent-related launches: cost controls for AI workloads, fleet-level governance of many agents, AgentCore runtime options, and Strands for building agents that act inside business systems.",
+      "why": "Your production agents run on Lambda + Bedrock; these launches directly change how your team should build, govern and budget them.",
+      "score": 9,
+      "mustKnow": true,
+      "related": [],
+      "cards": [
+        {
+          "front": "Amazon Bedrock AgentCore",
+          "back": "AWS managed runtime/services for deploying and operating AI agents (identity, memory, tools, observability) instead of hand-rolling them on Lambda."
+        },
+        {
+          "front": "Strands Agents",
+          "back": "AWS's open-source framework for defining agents in code — the model, its tools and its loop — that can run on AgentCore or elsewhere."
+        },
+        {
+          "front": "Why 'agent fleet governance'?",
+          "back": "Once many agents run in production you need shared controls: who they can act as, what tools they touch, and how much they're allowed to spend."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "In the AWS agent stack, what role does AgentCore play relative to Strands?",
+          "options": [
+            "AgentCore is the managed runtime that hosts agents; Strands is the framework for defining them",
+            "Strands is the managed runtime that hosts agents; AgentCore is the model provider",
+            "AgentCore is a foundation model family; Strands is its fine-tuning service",
+            "Strands is the billing dashboard; AgentCore is the prompt evaluation suite"
+          ],
+          "answer": 0,
+          "why": "Strands is the open-source build-time framework; AgentCore provides the managed run-time infrastructure and governance around agents."
+        }
+      ]
+    },
+    {
+      "id": "cdc4b52972",
+      "date": "2026-12-14T19:55:28.000Z",
+      "added": "2026-12-15T07:23:46.824Z",
+      "source": "Claude Code releases",
+      "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "category": "claude-code",
+      "title": "Claude Code v2.1.347: unblock auto-mode actions inline, plus /eval-builder for code review",
+      "summary": "New release lets you approve an action auto mode blocked without restarting — ctrl+x y to always allow a command. Also adds beta /eval-builder, which replays /code-review on your past pull requests to test REVIEW.md tweaks.",
+      "why": "You use Claude Code daily: fewer dead-end stops, and a way to prove your review rules actually improve PR feedback.",
+      "score": 8,
+      "mustKnow": true,
+      "related": [
+        "b0",
+        "b1"
+      ],
+      "cards": [
+        {
+          "front": "ctrl+x y in Claude Code",
+          "back": "When auto mode blocks a command, this permanently allows that command instead of making you re-run the request."
+        },
+        {
+          "front": "/eval-builder",
+          "back": "Beta command that replays /code-review against your past pull requests so you can see whether changes to REVIEW.md improve the review."
+        },
+        {
+          "front": "REVIEW.md",
+          "back": "A repo file holding your code-review instructions for Claude Code — the rules /code-review follows."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What does Claude Code's new /eval-builder command let you do?",
+          "options": [
+            "Test whether REVIEW.md changes improve /code-review on past pull requests",
+            "Generate a REVIEW.md automatically from your repo's commit history",
+            "Run your project's unit test suite and summarise the failures",
+            "Compare two Claude models on the same coding prompt side by side"
+          ],
+          "answer": 0,
+          "why": "It's an evaluation harness: replay code review over historical PRs to see if your review instructions help."
+        }
+      ]
+    },
+    {
+      "id": "250fe17bbc",
+      "date": "2026-12-14T18:00:00.000Z",
+      "added": "2026-12-15T07:23:46.824Z",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/meet-skydive",
+      "category": "labs",
+      "title": "OpenAI launches Skydive: ChatGPT that sees and drives your Mac live",
+      "summary": "Skydive gives ChatGPT real-time view and control of your Mac via typed or spoken instructions, with you able to intervene mid-task rather than handing over the whole job.",
+      "why": "Computer-use agents are moving from demo to desktop; expect PMs to be asked what workflows this unlocks or replaces.",
+      "score": 8,
+      "mustKnow": false,
+      "related": [
+        "c2"
+      ],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "4ce22417a0",
+      "date": "2026-12-15T07:03:53.000Z",
+      "added": "2026-12-15T07:23:46.824Z",
+      "source": "Latent Space",
+      "link": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+      "category": "labs",
+      "title": "Why Skydive's 10-26x speedup matters for computer-use agents",
+      "summary": "Analysis of OpenAI's Skydive: the big change is latency — screen-reading and acting fast enough for a human and the model to share one machine simultaneously, instead of watching a slow agent click.",
+      "why": "Latency, not intelligence, is what has blocked computer-use agents; useful framing when you evaluate agentic tools.",
+      "score": 7,
+      "mustKnow": false,
+      "related": [],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "763f7b94f1",
+      "date": "2026-12-14T12:00:00.000Z",
+      "added": "2026-12-15T07:23:46.824Z",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/preserving-human-understanding",
+      "category": "labs",
+      "title": "OpenAI says it won't pursue fully recursive self-improvement",
+      "summary": "OpenAI publishes its stance on keeping AI research under human direction, including a commitment to avoid fully automated recursive self-improvement and to preserve human understanding of its systems.",
+      "why": "Lab safety commitments shape future model capabilities and regulation — context for your long-term AI product bets.",
+      "score": 6,
+      "mustKnow": false,
+      "related": [],
+      "cards": [],
+      "quiz": []
+    },
     {
       "id": "f3b9150808",
       "date": "2026-12-13T13:31:59.000Z",
@@ -8818,180 +8971,6 @@
       "mustKnow": false,
       "related": [
         "c2"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "5f0e4286e5",
-      "date": "2026-10-14T21:40:52.000Z",
-      "added": "2026-10-15T14:43:12.564Z",
-      "source": "Latent Space",
-      "link": "https://www.latent.space/p/crossing-the-threshold",
-      "category": "builders",
-      "title": "How frontier labs draw the line on agent autonomy in finance",
-      "summary": "A conference session where OpenAI, Anthropic and financial firms discussed where agents should act alone versus pause for human approval, and the guardrail patterns used when a wrong action costs real money.",
-      "why": "Your production agents need the same autonomy boundaries; this gives you vocabulary and patterns to argue for them in design reviews.",
-      "score": 9,
-      "mustKnow": true,
-      "related": [
-        "b1"
-      ],
-      "cards": [
-        {
-          "front": "Human-in-the-loop (agent design)",
-          "back": "A checkpoint where an agent must get human approval before taking a consequential or irreversible action."
-        },
-        {
-          "front": "Why limit agent autonomy on irreversible actions?",
-          "back": "Because models are probabilistic: a wrong reversible step is cheap to undo, a wrong payment or deletion is not."
-        },
-        {
-          "front": "Typical guardrail stack for a production agent",
-          "back": "Scoped tool permissions, approval gates on high-impact actions, logging/audit trails, and spend or action limits."
-        }
-      ],
-      "quiz": [
-        {
-          "q": "Which agent action most clearly deserves a human approval gate rather than full autonomy?",
-          "options": [
-            "Transferring funds from a customer account to an external bank",
-            "Summarising the last ten transactions for a support reply",
-            "Looking up a currency exchange rate from an internal API",
-            "Drafting an internal note describing a flagged transaction"
-          ],
-          "answer": 0,
-          "why": "Approval gates are reserved for consequential, irreversible actions; the other three are read-only or easily reviewed drafts."
-        }
-      ]
-    },
-    {
-      "id": "36fb2fd61a",
-      "date": "2026-10-14T16:24:07.000Z",
-      "added": "2026-10-15T14:43:12.564Z",
-      "source": "AWS Machine Learning Blog",
-      "link": "https://aws.amazon.com/blogs/machine-learning/build-self-improving-document-processing-using-amazon-bedrock-agentcore/",
-      "category": "builders",
-      "title": "Self-improving document processing on Amazon Bedrock AgentCore",
-      "summary": "AWS walks through an agentic document pipeline that classifies, extracts and validates business documents, then learns from corrections so new document layouts work without someone hand-writing a template each time.",
-      "why": "It's your exact stack (Bedrock), and it shows a concrete pattern for agents that improve from feedback instead of hardcoded rules.",
-      "score": 9,
-      "mustKnow": true,
-      "related": [
-        "a2"
-      ],
-      "cards": [
-        {
-          "front": "Amazon Bedrock AgentCore",
-          "back": "AWS's managed runtime and building blocks for deploying agents (memory, tools, identity, observability) on top of Bedrock models."
-        },
-        {
-          "front": "IDP (intelligent document processing)",
-          "back": "Automated classification, extraction and validation of data from documents like invoices or forms, increasingly done by LLM agents instead of fixed templates."
-        },
-        {
-          "front": "What makes a document pipeline 'self-improving'?",
-          "back": "It stores human corrections and prior examples as memory/context, so later runs handle new formats without new template config."
-        }
-      ],
-      "quiz": [
-        {
-          "q": "What's the main advantage of an agent-based document pipeline over a template-based one?",
-          "options": [
-            "It can handle unseen document layouts without new per-format configuration",
-            "It removes the need to validate extracted fields before storing them",
-            "It processes each document at a lower, fixed cost per page",
-            "It guarantees extraction accuracy because the model is deterministic"
-          ],
-          "answer": 0,
-          "why": "The win is generalisation to new formats; validation is still needed, cost is token-based, and LLM output is not deterministic."
-        }
-      ]
-    },
-    {
-      "id": "5cf0b33a92",
-      "date": "2026-10-14T22:00:44.000Z",
-      "added": "2026-10-15T14:43:12.564Z",
-      "source": "Product Growth (Aakash Gupta)",
-      "link": "https://www.news.aakashg.com/p/how-the-best-pms-think-about-product-strategy",
-      "category": "pm",
-      "title": "Product strategy that actually helps you say no",
-      "summary": "Tim Herbig uses a fictional used-car marketplace to show how to write a strategy concrete enough to reject work, rather than a vision statement that justifies everything, with AI bets treated like any other bet.",
-      "why": "A usable template for turning 'we should add AI' requests into choices you can defend or decline.",
-      "score": 8,
-      "mustKnow": false,
-      "related": [],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "6702d1aaf0",
-      "date": "2026-10-15T13:04:03.000Z",
-      "added": "2026-10-15T14:43:12.564Z",
-      "source": "Simon Willison",
-      "link": "https://simonwillison.net/2026/Oct/15/anthropic-tells-investors/",
-      "category": "labs",
-      "title": "Anthropic's revenue jumps ~50% quarter over quarter ahead of IPO",
-      "summary": "An FT report, relayed by Simon Willison, on numbers Anthropic shared with investors: roughly $16.8bn quarterly revenue, up nearly half, alongside IPO preparation and details about how the business is composed.",
-      "why": "Your daily tool's vendor is becoming a public company; pricing, roadmap and enterprise priorities will follow that pressure.",
-      "score": 8,
-      "mustKnow": false,
-      "related": [
-        "c2"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "e181547094",
-      "date": "2026-10-14T07:00:00.000Z",
-      "added": "2026-10-15T14:43:12.564Z",
-      "source": "OpenAI",
-      "link": "https://openai.com/index/third-moment-research",
-      "category": "builders",
-      "title": "Running 10,000 agents for 36 hours straight",
-      "summary": "An AI lab describes orchestrating thousands of long-running agents on OpenAI's newest models, with agents that stay on task for days and get better as they accumulate experience from each run.",
-      "why": "Long-horizon, massively parallel agents are the current frontier; useful context for what your Lambda-based agents may need next.",
-      "score": 7,
-      "mustKnow": false,
-      "related": [
-        "c2"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "0c6f09c40e",
-      "date": "2026-10-15T10:08:08.000Z",
-      "added": "2026-10-15T14:43:12.564Z",
-      "source": "Latent Space",
-      "link": "https://www.latent.space/p/ainews-modals-1b-arr-16b-series-d",
-      "category": "builders",
-      "title": "Modal hits $1B ARR as agent sandboxes become infrastructure",
-      "summary": "Newsletter roundup on Modal's huge funding round and growth, driven by demand for secure sandboxes where AI agents can run code safely — a fast-growing layer of the agent infrastructure stack.",
-      "why": "Explains why 'sandbox' keeps appearing in agent architecture talk, and what alternatives exist beside your Lambda setup.",
-      "score": 7,
-      "mustKnow": false,
-      "related": [
-        "a0"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "bbc1e25e9e",
-      "date": "2026-10-14T21:23:01.000Z",
-      "added": "2026-10-15T14:43:12.564Z",
-      "source": "Simon Willison",
-      "link": "https://simonwillison.net/2026/Oct/14/tree-appreciator/",
-      "category": "claude-code",
-      "title": "Building a small 3D game from a phone prompt",
-      "summary": "Simon Willison prompted the Claude mobile app (plain chat, not Claude Code) to generate a playable three.js game, showing how far a single well-scoped prompt gets you without a development environment.",
-      "why": "A cheap way to see the gap between chat-mode generation and agentic Claude Code with real file and tool access.",
-      "score": 6,
-      "mustKnow": false,
-      "related": [
-        "b0"
       ],
       "cards": [],
       "quiz": []
