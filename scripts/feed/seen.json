@@ -12150,5 +12150,49 @@
   "ec5a269379": {
     "source": "latent-space",
     "at": "2026-12-16T04:39:54.180Z"
+  },
+  "d2b20bea8f": {
+    "source": "product-growth",
+    "at": "2026-12-16T19:47:56.261Z"
+  },
+  "03613f4dee": {
+    "source": "anthropic",
+    "at": "2026-12-16T19:47:56.416Z"
+  },
+  "bab42aca15": {
+    "source": "openai",
+    "at": "2026-12-16T19:47:56.783Z"
+  },
+  "4c652b4198": {
+    "source": "openai",
+    "at": "2026-12-16T19:47:56.783Z"
+  },
+  "49d14c1f92": {
+    "source": "google-ai",
+    "at": "2026-12-16T19:47:57.115Z"
+  },
+  "486cd75f8f": {
+    "source": "deepmind",
+    "at": "2026-12-16T19:47:57.401Z"
+  },
+  "e8c08f6225": {
+    "source": "claude-code",
+    "at": "2026-12-16T19:47:57.599Z"
+  },
+  "217ac3a9f5": {
+    "source": "claude-code",
+    "at": "2026-12-16T19:47:57.599Z"
+  },
+  "331406e07c": {
+    "source": "aws-ml",
+    "at": "2026-12-16T19:47:57.786Z"
+  },
+  "ab07df395b": {
+    "source": "simon-willison",
+    "at": "2026-12-16T19:47:57.983Z"
+  },
+  "511354e880": {
+    "source": "latent-space",
+    "at": "2026-12-16T19:47:58.368Z"
   }
 }
