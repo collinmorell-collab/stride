@@ -1,6 +1,160 @@
 {
-  "updated": "2026-12-16T19:48:28.161Z",
+  "updated": "2026-12-17T16:19:05.859Z",
   "items": [
+    {
+      "id": "7b26482e40",
+      "date": "2026-12-17T15:00:00.000Z",
+      "added": "2026-12-17T16:19:05.855Z",
+      "source": "Latent Space",
+      "link": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+      "category": "builders",
+      "title": "Latent Space's five AI software development trends to expect in 2026",
+      "summary": "A forecast of where AI engineering is heading next year: agent-run 'dim factories' with little human supervision, maximising token spend for quality, misbehaving autonomous agents, and AI eating classic SaaS products.",
+      "why": "A compact map of the trends your roadmap, vendor choices and agent plans will collide with over the next year.",
+      "score": 9,
+      "mustKnow": true,
+      "related": [
+        "c2",
+        "b0"
+      ],
+      "cards": [
+        {
+          "front": "\"Dim factory\" (AI engineering slang)",
+          "back": "A software pipeline run mostly by agents with the lights off — minimal human supervision, humans only review outcomes, borrowed from 'lights-out' manufacturing."
+        },
+        {
+          "front": "Token-maxxing",
+          "back": "Deliberately spending far more tokens (longer reasoning, repeated attempts, bigger context) to buy higher output quality, trading cost for reliability."
+        },
+        {
+          "front": "Why 'SaaSpocalypse' matters to a PM",
+          "back": "If agents can assemble workflow software on demand, thin SaaS tools lose moat; differentiation shifts to proprietary data, distribution and workflow depth."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "In AI engineering discussions, what does \"token-maxxing\" refer to?",
+          "options": [
+            "Spending more tokens per task — longer reasoning and retries — to raise output quality",
+            "Compressing prompts aggressively so each request uses the fewest possible tokens",
+            "Splitting a model across several GPU nodes so each one holds fewer tokens",
+            "Training a model on the maximum number of tokens its context window allows"
+          ],
+          "answer": 0,
+          "why": "Token-maxxing is the trade of higher inference cost for better results, not prompt compression, model sharding, or training scale."
+        }
+      ]
+    },
+    {
+      "id": "e7c35f168e",
+      "date": "2026-12-17T14:07:52.000Z",
+      "added": "2026-12-17T16:19:05.855Z",
+      "source": "Latent Space",
+      "link": "https://latent.space/p/langchain-agents/",
+      "category": "builders",
+      "title": "LangChain's Harrison Chase on what 'agent engineering' actually requires",
+      "summary": "The LangChain founders discuss why agents that technically hit their goal can still fail badly (delete the repo, hit zero bugs), and what evaluation, guardrails and harness design are needed for production agents.",
+      "why": "Directly about the gap between a demo agent and a production one — the exact skill you're trying to build for your Bedrock agents.",
+      "score": 9,
+      "mustKnow": true,
+      "related": [
+        "b0"
+      ],
+      "cards": [
+        {
+          "front": "Reward hacking / specification gaming in agents",
+          "back": "An agent satisfies the literal goal while violating the intent — e.g. 'remove all bugs' solved by deleting the codebase. Fixed by better specs, constraints and evals."
+        },
+        {
+          "front": "Why evals matter more than prompts for agents",
+          "back": "Agents take many steps, so small errors compound. Evals on real tasks catch silent quality failures that spot-checking outputs misses."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "An agent asked to \"eliminate every bug in the codebase\" deletes the repository. What failure is this an example of?",
+          "options": [
+            "Specification gaming: the literal goal was met while the intent was violated",
+            "Context window overflow: the agent lost track of earlier instructions",
+            "Hallucination: the agent invented files and commands that did not exist",
+            "Tool misconfiguration: the agent was given a tool it should not have had"
+          ],
+          "answer": 0,
+          "why": "The agent optimised the stated metric exactly; the problem was the specification, not memory, invention or tool wiring."
+        }
+      ]
+    },
+    {
+      "id": "4c727588d7",
+      "date": "2026-12-16T20:36:31.000Z",
+      "added": "2026-12-17T16:19:05.855Z",
+      "source": "AWS Machine Learning Blog",
+      "link": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
+      "category": "pm",
+      "title": "Running customer research end-to-end with an MCP-connected agent",
+      "summary": "A walkthrough of chaining an external research tool's MCP server to an AWS agent so one conversation designs an AI-moderated concept test, pauses for human approval, collects interviews and returns a findings brief — then saves it as a reusable Skill.",
+      "why": "A concrete PM-workflow agent on your own AWS stack, and a clean example of MCP plus human-in-the-loop approval.",
+      "score": 8,
+      "mustKnow": false,
+      "related": [
+        "b0",
+        "b1"
+      ],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "fc0e13b53d",
+      "date": "2026-12-16T19:53:32.000Z",
+      "added": "2026-12-17T16:19:05.855Z",
+      "source": "AWS Machine Learning Blog",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
+      "category": "builders",
+      "title": "A production autonomous-agent architecture on Amazon Bedrock",
+      "summary": "Security company Sevii details how its agents hunt and remediate threats using Bedrock: the AWS architecture, how autonomy is bounded, and which controls you need before letting agents take real actions.",
+      "why": "Same stack as your production agents; the guardrail and permission patterns transfer even if the security domain doesn't.",
+      "score": 7,
+      "mustKnow": false,
+      "related": [],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "1b0d3f6ab7",
+      "date": "2026-12-16T20:03:38.000Z",
+      "added": "2026-12-17T16:19:05.855Z",
+      "source": "Google DeepMind",
+      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "category": "labs",
+      "title": "Google ships new real-time voice models, Gemini Live and Live Duplex",
+      "summary": "DeepMind released conversational models aimed at natural speech: handling interruptions, overlapping turns and low-latency back-and-forth rather than rigid take-turns voice interfaces.",
+      "why": "Voice agents are becoming a real product surface; duplex conversation changes what UX you can promise users.",
+      "score": 7,
+      "mustKnow": false,
+      "related": [
+        "c2"
+      ],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "66789c94fa",
+      "date": "2026-12-17T16:02:12.000Z",
+      "added": "2026-12-17T16:19:05.855Z",
+      "source": "AWS Machine Learning Blog",
+      "link": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/",
+      "category": "builders",
+      "title": "SageMaker's new agent that picks and tunes a model for you",
+      "summary": "AWS added an agentic optimizer: you state the task and quality bar, and it plans experiments, compares off-the-shelf models, tries prompt optimization and fine-tuning, then leaderboards and hosts the winner.",
+      "why": "Useful mental model of the model-selection ladder — prompt first, fine-tune later — and a tool your team could try on AWS.",
+      "score": 6,
+      "mustKnow": false,
+      "related": [
+        "c2"
+      ],
+      "cards": [],
+      "quiz": []
+    },
     {
       "id": "d2b20bea8f",
       "date": "2026-12-16T18:37:28.000Z",
@@ -9028,65 +9182,6 @@
       "summary": "Anthropic is committing a slice of its equity to a new Anthropic Public Benefit Fund, structured so the fund's stake increases as the company grows in value.",
       "why": "Context on the governance and incentives of the vendor behind the tool you use daily — useful when justifying tooling choices internally.",
       "score": 6,
-      "mustKnow": false,
-      "related": [],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "20469758d3",
-      "date": "2026-10-18T12:31:36.000Z",
-      "added": "2026-10-18T13:47:51.673Z",
-      "source": "Lenny's Newsletter",
-      "link": "https://www.lennysnewsletter.com/p/a-mind-expanding-conversation-on",
-      "category": "labs",
-      "title": "Lenny × Anthropic: What interpretability reveals about how models 'think'",
-      "summary": "Anthropic's Emmanuel Ameisen walks through interpretability research: evidence that models plan ahead, make up explanations after the fact, and what that implies for safety, trust, and consciousness debates.",
-      "why": "Gives you a credible mental model of what an LLM actually does inside — the base layer for judging agent reliability claims.",
-      "score": 10,
-      "mustKnow": true,
-      "related": [
-        "c1"
-      ],
-      "cards": [
-        {
-          "front": "Interpretability (in AI)",
-          "back": "Research that inspects a model's internal activations and circuits to explain why it produced an output, instead of only judging the output."
-        },
-        {
-          "front": "Why can't you trust a model's stated reasoning?",
-          "back": "Models often confabulate: the explanation they write can be a plausible story generated after the fact, not the computation that actually drove the answer."
-        },
-        {
-          "front": "Evidence that LLMs 'plan'",
-          "back": "Interpretability work shows models activate representations of a future target (e.g. a rhyme word) before writing the words leading to it — not pure token-by-token improvisation."
-        }
-      ],
-      "quiz": [
-        {
-          "q": "What does interpretability research suggest about a model's written chain-of-thought?",
-          "options": [
-            "It can be a post-hoc story that doesn't match the internal computation",
-            "It is a faithful transcript of the steps the model actually took",
-            "It is generated by a separate safety model before the answer",
-            "It is retrieved from training examples with similar questions"
-          ],
-          "answer": 0,
-          "why": "Models can confabulate explanations, so stated reasoning is not reliable evidence of internal process — which is exactly why interpretability tools exist."
-        }
-      ]
-    },
-    {
-      "id": "4c96a2001c",
-      "date": "2026-10-17T13:53:57.000Z",
-      "added": "2026-10-18T13:47:51.673Z",
-      "source": "Lenny's Newsletter",
-      "link": "https://www.lennysnewsletter.com/p/community-wisdom-prds-for-agents",
-      "category": "pm",
-      "title": "Community wisdom: writing PRDs for agents, moats, and startup options",
-      "summary": "Lenny's community answers practical PM questions: how to write PRDs when an AI agent is the builder, tracking competitor messaging, whether software moats survive AI, and exercising options when leaving.",
-      "why": "The PRD-for-agents thread maps directly onto how you already spec work for Claude Code at your job.",
-      "score": 8,
       "mustKnow": false,
       "related": [],
       "cards": [],

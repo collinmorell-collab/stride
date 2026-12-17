@@ -12194,5 +12194,69 @@
   "511354e880": {
     "source": "latent-space",
     "at": "2026-12-16T19:47:58.368Z"
+  },
+  "3bf7f4bcff": {
+    "source": "openai",
+    "at": "2026-12-17T16:18:32.043Z"
+  },
+  "9536f9f14d": {
+    "source": "google-ai",
+    "at": "2026-12-17T16:18:32.350Z"
+  },
+  "1b0d3f6ab7": {
+    "source": "deepmind",
+    "at": "2026-12-17T16:18:32.516Z"
+  },
+  "c4b45c593d": {
+    "source": "claude-code",
+    "at": "2026-12-17T16:18:33.002Z"
+  },
+  "7f43eb2e29": {
+    "source": "aws-ml",
+    "at": "2026-12-17T16:18:33.218Z"
+  },
+  "d8d1c68478": {
+    "source": "aws-ml",
+    "at": "2026-12-17T16:18:33.218Z"
+  },
+  "66789c94fa": {
+    "source": "aws-ml",
+    "at": "2026-12-17T16:18:33.218Z"
+  },
+  "4c727588d7": {
+    "source": "aws-ml",
+    "at": "2026-12-17T16:18:33.218Z"
+  },
+  "fc0e13b53d": {
+    "source": "aws-ml",
+    "at": "2026-12-17T16:18:33.218Z"
+  },
+  "89b84e5283": {
+    "source": "simon-willison",
+    "at": "2026-12-17T16:18:33.374Z"
+  },
+  "bdb9f3aa8d": {
+    "source": "simon-willison",
+    "at": "2026-12-17T16:18:33.374Z"
+  },
+  "eb653478c1": {
+    "source": "simon-willison",
+    "at": "2026-12-17T16:18:33.374Z"
+  },
+  "7b26482e40": {
+    "source": "latent-space",
+    "at": "2026-12-17T16:18:33.776Z"
+  },
+  "e7c35f168e": {
+    "source": "latent-space",
+    "at": "2026-12-17T16:18:33.776Z"
+  },
+  "8627ee7b54": {
+    "source": "latent-space",
+    "at": "2026-12-17T16:18:33.776Z"
+  },
+  "39e3d5d604": {
+    "source": "latent-space",
+    "at": "2026-12-17T16:18:33.776Z"
   }
 }
