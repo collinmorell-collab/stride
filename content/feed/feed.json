@@ -1,6 +1,121 @@
 {
-  "updated": "2026-12-17T16:19:05.859Z",
+  "updated": "2026-12-18T16:05:29.501Z",
   "items": [
+    {
+      "id": "320a6dba16",
+      "date": "2026-12-17T18:35:15.000Z",
+      "added": "2026-12-18T16:05:29.496Z",
+      "source": "Claude Code releases",
+      "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+      "category": "claude-code",
+      "title": "Claude Code 2.1.352: stacked branch reviews and finer MCP permissions",
+      "summary": "New /code-review --stack reviews a branch plus everything it's stacked on in one pass, grouping findings per branch and posting comments to each branch's PR. Settings files can now allow, ask or deny individual MCP tool parameters.",
+      "why": "You review AI-written changes daily; stacked review and per-parameter MCP rules give you safer, tighter control over what agents may touch.",
+      "score": 8,
+      "mustKnow": true,
+      "related": [
+        "b0",
+        "a5"
+      ],
+      "cards": [
+        {
+          "front": "What does /code-review --stack do?",
+          "back": "Reviews your branch together with the branches it is stacked on, groups findings per branch, and with --comment posts each finding to that branch's own pull request."
+        },
+        {
+          "front": "Per-parameter MCP permission rule",
+          "back": "A settings entry like mcp__github__create_pull_request(repo:acme*) that lets you ask or deny an MCP tool only for certain argument values, instead of blocking the whole tool."
+        },
+        {
+          "front": "Stacked branches",
+          "back": "A chain of branches where each builds on the previous one, so a big change ships as several smaller reviewable pull requests."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What is new about MCP permissions in this Claude Code release?",
+          "options": [
+            "Rules can target a single parameter value of an MCP tool, not just the tool",
+            "Rules can only allow or deny an entire MCP server at a time",
+            "MCP tools now require approval on every call regardless of settings",
+            "MCP permissions moved from settings files to per-session prompts"
+          ],
+          "answer": 0,
+          "why": "The release adds deny and ask rules scoped to one parameter of an MCP tool, such as a repository name pattern."
+        }
+      ]
+    },
+    {
+      "id": "e66bf235e4",
+      "date": "2026-12-17T18:31:34.000Z",
+      "added": "2026-12-18T16:05:29.496Z",
+      "source": "AWS Machine Learning Blog",
+      "link": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
+      "category": "builders",
+      "title": "An agent built on Claude Code + Bedrock cut ML onboarding from a week to hours",
+      "summary": "GS Caltex standardised many ML projects onto one template and a single build pipeline, then put an agent built with Claude Code and Amazon Bedrock on top. Median onboarding for a new model fell from about a week to 4.3 hours.",
+      "why": "Your production agents run on Bedrock; this shows the real unlock is standardising the underlying workflow before adding an agent.",
+      "score": 8,
+      "mustKnow": true,
+      "related": [
+        "b0"
+      ],
+      "cards": [
+        {
+          "front": "Why did the agent deliver big speedups here?",
+          "back": "Because the team first collapsed many bespoke ML projects onto one standard template and one pipeline, giving the agent a predictable, repeatable surface to act on."
+        },
+        {
+          "front": "Amazon Bedrock",
+          "back": "AWS's managed service for calling foundation models (Claude and others) through one API, with your data and permissions staying inside your AWS account."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What made the agent effective at reducing onboarding time for new ML models?",
+          "options": [
+            "The work was first standardised onto one template and one pipeline",
+            "The agent was given a larger context window than usual",
+            "Models were retrained on the company's own internal documents",
+            "Each project kept its own custom pipeline for the agent to learn"
+          ],
+          "answer": 0,
+          "why": "Standardising the workflow gave the agent a repeatable surface; the agent amplified an already-consistent process rather than taming chaos."
+        }
+      ]
+    },
+    {
+      "id": "d9b1f9b087",
+      "date": "2026-12-18T08:03:51.000Z",
+      "added": "2026-12-18T16:05:29.496Z",
+      "source": "Simon Willison",
+      "link": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+      "category": "pm",
+      "title": "AI design tools start broad and complex — your job is scaling back down",
+      "summary": "A noted mindset shift: instead of growing from a lean MVP, AI design tools hand you a sprawling, feature-heavy first draft. The designer's or PM's work becomes subtraction — cutting back to a coherent minimum.",
+      "why": "Reframes your craft: with Claude Code you'll get too much too fast, so editing and deleting becomes the scarce PM skill.",
+      "score": 7,
+      "mustKnow": false,
+      "related": [],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "78dc2600cd",
+      "date": "2026-12-17T21:02:54.000Z",
+      "added": "2026-12-18T16:05:29.496Z",
+      "source": "AWS Machine Learning Blog",
+      "link": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/",
+      "category": "builders",
+      "title": "AWS Quick adds conversational dashboard building",
+      "summary": "AWS Quick now lets you build a full multi-sheet analysis by chatting, then publish it as a dashboard, with an editor docked alongside the chat and validation checks the author still owns.",
+      "why": "A concrete example of chat-first analytics in your company's AWS stack, and of keeping a human accountable for AI-generated output.",
+      "score": 6,
+      "mustKnow": false,
+      "related": [],
+      "cards": [],
+      "quiz": []
+    },
     {
       "id": "7b26482e40",
       "date": "2026-12-17T15:00:00.000Z",
