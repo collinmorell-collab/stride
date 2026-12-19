@@ -12314,5 +12314,101 @@
   "3ac0533e6d": {
     "source": "simon-willison",
     "at": "2026-12-18T16:04:44.874Z"
+  },
+  "898e02f3ce": {
+    "source": "product-growth",
+    "at": "2026-12-19T15:23:41.491Z"
+  },
+  "1e81f7a864": {
+    "source": "anthropic",
+    "at": "2026-12-19T15:23:41.691Z"
+  },
+  "7937d54a3b": {
+    "source": "openai",
+    "at": "2026-12-19T15:23:41.882Z"
+  },
+  "d7e1ba763c": {
+    "source": "openai",
+    "at": "2026-12-19T15:23:41.882Z"
+  },
+  "3aeade938f": {
+    "source": "openai",
+    "at": "2026-12-19T15:23:41.882Z"
+  },
+  "82e2ef08ec": {
+    "source": "openai",
+    "at": "2026-12-19T15:23:41.882Z"
+  },
+  "d0c14dbf5a": {
+    "source": "openai",
+    "at": "2026-12-19T15:23:41.882Z"
+  },
+  "73dd2a7b88": {
+    "source": "openai",
+    "at": "2026-12-19T15:23:41.882Z"
+  },
+  "d89c0cd582": {
+    "source": "openai",
+    "at": "2026-12-19T15:23:41.882Z"
+  },
+  "2311d667b1": {
+    "source": "google-ai",
+    "at": "2026-12-19T15:23:42.086Z"
+  },
+  "d0e0c3863b": {
+    "source": "deepmind",
+    "at": "2026-12-19T15:23:42.230Z"
+  },
+  "673d1ec282": {
+    "source": "claude-code",
+    "at": "2026-12-19T15:23:42.617Z"
+  },
+  "8ca9653b2f": {
+    "source": "aws-ml",
+    "at": "2026-12-19T15:23:42.710Z"
+  },
+  "f5ad7a2c1b": {
+    "source": "aws-ml",
+    "at": "2026-12-19T15:23:42.710Z"
+  },
+  "e1aff37a12": {
+    "source": "aws-ml",
+    "at": "2026-12-19T15:23:42.710Z"
+  },
+  "5ed14987e2": {
+    "source": "simon-willison",
+    "at": "2026-12-19T15:23:42.779Z"
+  },
+  "7331f45a06": {
+    "source": "simon-willison",
+    "at": "2026-12-19T15:23:42.779Z"
+  },
+  "24330fc6bb": {
+    "source": "simon-willison",
+    "at": "2026-12-19T15:23:42.779Z"
+  },
+  "7654c1a5d0": {
+    "source": "simon-willison",
+    "at": "2026-12-19T15:23:42.779Z"
+  },
+  "df503fdbfb": {
+    "source": "simon-willison",
+    "at": "2026-12-19T15:23:42.779Z"
+  },
+  "bea83766cc": {
+    "source": "latent-space",
+    "at": "2026-12-19T15:23:42.913Z"
+  },
+  "47133f1776": {
+    "source": "latent-space",
+    "at": "2026-12-19T15:23:42.913Z"
+  },
+  "929df29e52": {
+    "source": "latent-space",
+    "at": "2026-12-19T15:23:42.913Z"
+  },
+  "37ed2033fa": {
+    "source": "latent-space",
+    "at": "2026-12-19T15:23:42.913Z"
   }
 }

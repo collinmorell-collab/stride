@@ -1,6 +1,212 @@
 {
-  "updated": "2026-12-18T16:05:29.501Z",
+  "updated": "2026-12-19T15:24:19.369Z",
   "items": [
+    {
+      "id": "898e02f3ce",
+      "date": "2026-12-19T06:30:09.000Z",
+      "added": "2026-12-19T15:24:19.365Z",
+      "source": "Product Growth (Aakash Gupta)",
+      "link": "https://www.news.aakashg.com/p/sentry-software-factory",
+      "category": "pm",
+      "title": "Running a \"software factory\" as a PM with Claude Code",
+      "summary": "A playbook for PMs who ship with AI: set strategy, prioritize, prototype, then let Claude Code write and watch the code, with human review loops. Includes an example of a real bug the setup caught.",
+      "why": "This is your exact daily workflow, written as a repeatable system you can copy and adapt with your team this week.",
+      "score": 9,
+      "mustKnow": true,
+      "related": [
+        "b0",
+        "b1"
+      ],
+      "cards": [
+        {
+          "front": "What is a PM \"software factory\"?",
+          "back": "A repeatable pipeline where the PM owns strategy, prioritization and prototypes, and AI coding agents do implementation under review gates."
+        },
+        {
+          "front": "Why keep a human review gate on agent-written code?",
+          "back": "Agents produce plausible-looking code; review and tests catch bugs, scope drift and wrong assumptions before they reach production."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "In a PM-run AI coding workflow, what stays most firmly with the human?",
+          "options": [
+            "Deciding what to build and judging whether output is right",
+            "Typing out every function the feature needs by hand",
+            "Choosing which model weights the tool runs on",
+            "Managing the repository's branch merge internals"
+          ],
+          "answer": 0,
+          "why": "Agents can generate code; judgment about problem, priority and acceptance remains the PM's job."
+        }
+      ]
+    },
+    {
+      "id": "e1aff37a12",
+      "date": "2026-12-18T18:17:12.000Z",
+      "added": "2026-12-19T15:24:19.365Z",
+      "source": "AWS Machine Learning Blog",
+      "link": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+      "category": "builders",
+      "title": "Seeing what your Bedrock agents actually cost, per session",
+      "summary": "AWS explains agent cost visibility in Bedrock AgentCore Observability: attributing estimated spend to agents, sessions, traces and spans, setting CloudWatch cost alarms, and comparing cost against task success rate.",
+      "why": "Your production agents run on Bedrock; this gives you the vocabulary and metrics to discuss agent unit economics with your team.",
+      "score": 9,
+      "mustKnow": true,
+      "related": [],
+      "cards": [
+        {
+          "front": "Why are agent costs hard to predict?",
+          "back": "Agents decide their own path at runtime — number of tool calls, retries and tokens varies per request, unlike a fixed API call."
+        },
+        {
+          "front": "Trace vs. span",
+          "back": "A trace is the full record of one request/task through a system; a span is one step inside it (e.g. a single model or tool call)."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Why is per-session cost tracking especially important for AI agents?",
+          "options": [
+            "Agents pick their own execution path, so token use varies per run",
+            "Agents are billed monthly rather than per request",
+            "Agents always cost more than a single model call by a fixed factor",
+            "Agents cannot be measured by standard logging tools"
+          ],
+          "answer": 0,
+          "why": "Runtime-decided loops and tool calls make agent spend variable, so you need attribution per session/trace."
+        }
+      ]
+    },
+    {
+      "id": "673d1ec282",
+      "date": "2026-12-18T20:34:55.000Z",
+      "added": "2026-12-19T15:24:19.365Z",
+      "source": "Claude Code releases",
+      "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "category": "claude-code",
+      "title": "Claude Code 2.1.353: MCP skills go GA, faster deny shortcut",
+      "summary": "Skills served from MCP servers are now generally available, a new ctrl+x d shortcut denies a blocked command or site and moves on, JSON output gains earlier turn results, and the transcript view shows image thumbnails.",
+      "why": "MCP skills going GA means shareable, reusable capabilities for your team; the deny shortcut speeds up your permission prompts.",
+      "score": 8,
+      "mustKnow": false,
+      "related": [
+        "b0",
+        "b1"
+      ],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "3aeade938f",
+      "date": "2026-12-18T08:00:00.000Z",
+      "added": "2026-12-19T15:24:19.365Z",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2",
+      "category": "labs",
+      "title": "Real-time voice-and-video models arrive from OpenAI, Google and Thinking Machines",
+      "summary": "OpenAI shipped GPT-Live-1.2 with full-duplex video — it watches your screen or camera while listening and replying live. Google and Thinking Machines launched rival live-interaction models in the same week.",
+      "why": "Live multimodal interaction opens a new product surface (support, onboarding, co-pilots) you may be asked to scope soon.",
+      "score": 8,
+      "mustKnow": false,
+      "related": [
+        "c2"
+      ],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "bea83766cc",
+      "date": "2026-12-19T06:17:33.000Z",
+      "added": "2026-12-19T15:24:19.365Z",
+      "source": "Latent Space",
+      "link": "https://latent.space/p/ainews-gpt-live-1-2/",
+      "category": "labs",
+      "title": "Latent Space roundup: three live-interaction models in three days",
+      "summary": "A digest of the week's live/duplex AI launches from OpenAI, Google and Thinking Machines, with notes on cost per hour of interaction falling below minimum wage, plus an Atlassian CEO interview.",
+      "why": "A fast way to get the week's model landscape and the economics argument behind real-time AI assistants.",
+      "score": 7,
+      "mustKnow": false,
+      "related": [
+        "c2"
+      ],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "929df29e52",
+      "date": "2026-12-18T15:00:00.000Z",
+      "added": "2026-12-19T15:24:19.365Z",
+      "source": "Latent Space",
+      "link": "https://latent.space/p/atlassian/",
+      "category": "pm",
+      "title": "Atlassian's CEO on why \"dark factory\" software teams are nonsense",
+      "summary": "Mike Cannon-Brookes argues fully automated, human-free engineering orgs are a fantasy, and discusses how Atlassian scaled from $300M revenue while adapting its tools and teams to AI coding.",
+      "why": "You live in Atlassian tooling; this gives you a grounded counterweight to \"AI replaces engineers\" hype in roadmap debates.",
+      "score": 7,
+      "mustKnow": false,
+      "related": [
+        "a5"
+      ],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "1e81f7a864",
+      "date": "2026-12-18T00:00:00.000Z",
+      "added": "2026-12-19T15:24:19.365Z",
+      "source": "Anthropic",
+      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "category": "labs",
+      "title": "Anthropic will deliberately slow Claude's AI-research abilities",
+      "summary": "Anthropic's Responsible Scaling Officer says the company will block pretraining research on its next Opus model and limit how fast Claude improves at LLM research and development, as a safety measure.",
+      "why": "Your main vendor is publicly trading capability for safety — useful context for roadmap risk and stakeholder trust conversations.",
+      "score": 7,
+      "mustKnow": false,
+      "related": [
+        "c1",
+        "c2"
+      ],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "8ca9653b2f",
+      "date": "2026-12-18T19:10:24.000Z",
+      "added": "2026-12-19T15:24:19.365Z",
+      "source": "AWS Machine Learning Blog",
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+      "category": "builders",
+      "title": "GLM 5.4 now available on Amazon Bedrock",
+      "summary": "Z.ai's flagship GLM 5.4 model is live on Bedrock, callable from the console or Python APIs and usable as a coding backend, adding another non-Anthropic option inside AWS.",
+      "why": "More model choice on the platform your agents already run on — relevant for cost/quality tradeoffs without leaving AWS.",
+      "score": 7,
+      "mustKnow": false,
+      "related": [
+        "c2"
+      ],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "d7e1ba763c",
+      "date": "2026-12-18T08:00:00.000Z",
+      "added": "2026-12-19T15:24:19.365Z",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/how-we-built-intelligent-ui",
+      "category": "pm",
+      "title": "How ChatGPT generates interface, not just text",
+      "summary": "OpenAI describes its Intelligent UI stack: the model emits a structured response format, a server-side compiler turns it into UI, and native renderers draw it on each client platform.",
+      "why": "Generative UI changes how you spec AI features — useful mental model for when the model, not design, produces the screen.",
+      "score": 6,
+      "mustKnow": false,
+      "related": [
+        "a0",
+        "a2"
+      ],
+      "cards": [],
+      "quiz": []
+    },
     {
       "id": "320a6dba16",
       "date": "2026-12-17T18:35:15.000Z",
@@ -9054,251 +9260,6 @@
       "related": [
         "b0"
       ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "ff7d6b6860",
-      "date": "2026-10-19T23:32:19.000Z",
-      "added": "2026-10-20T14:44:55.682Z",
-      "source": "AWS Machine Learning Blog",
-      "link": "https://aws.amazon.com/blogs/machine-learning/structured-outputs-for-anthropic-claude-models-on-amazon-bedrock/",
-      "category": "builders",
-      "title": "Bedrock now guarantees valid JSON from Claude models",
-      "summary": "Amazon Bedrock added structured outputs for all Anthropic Claude models: you supply a JSON Schema and the model's reply is guaranteed to match it, removing hand-written parsing, retries and cleanup code in agent pipelines.",
-      "why": "Your production agents run on Bedrock; this removes a common source of flaky failures when an agent's output feeds another system.",
-      "score": 9,
-      "mustKnow": true,
-      "related": [
-        "a2",
-        "b1"
-      ],
-      "cards": [
-        {
-          "front": "Structured outputs (LLM)",
-          "back": "A mode where the model is forced to return data matching a schema you define, instead of free-form text you must parse."
-        },
-        {
-          "front": "JSON Schema",
-          "back": "A written description of what fields a JSON object must have and their types — used to validate or constrain output."
-        },
-        {
-          "front": "Why structured outputs matter for agents",
-          "back": "Downstream code (Lambda, APIs, tools) needs predictable fields; guaranteed schema compliance removes parsing and retry logic."
-        }
-      ],
-      "quiz": [
-        {
-          "q": "What does enabling structured outputs with a JSON Schema on Bedrock actually change?",
-          "options": [
-            "The model's response is constrained to match the fields and types you defined",
-            "The model is given more context window to work with on long inputs",
-            "The model's answers are checked for factual accuracy before being returned",
-            "The model routes the request to a cheaper variant of the same model"
-          ],
-          "answer": 0,
-          "why": "Structured outputs constrain the response format to your schema; they say nothing about accuracy, cost or context size."
-        }
-      ]
-    },
-    {
-      "id": "af02b0baed",
-      "date": "2026-10-19T23:58:25.000Z",
-      "added": "2026-10-20T14:44:55.682Z",
-      "source": "Simon Willison",
-      "link": "https://simonwillison.net/2026/Oct/19/my-obituary-for-programming/",
-      "category": "pm",
-      "title": "What programmers lose when coding agents take over",
-      "summary": "Simon Willison highlights an essay mourning the craft of programming: the enjoyable logic-puzzle part of the job is being absorbed by coding agents, shifting developers toward review, specification and orchestration work.",
-      "why": "Useful empathy and vocabulary for leading engineers through the agent shift, and a hint at where your own leverage as a PM grows.",
-      "score": 7,
-      "mustKnow": false,
-      "related": [],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "fb236cc542",
-      "date": "2026-10-20T05:21:52.000Z",
-      "added": "2026-10-20T14:44:55.682Z",
-      "source": "Latent Space",
-      "link": "https://www.latent.space/p/ainews-not-much-happened-today-f09",
-      "category": "labs",
-      "title": "Quiet day, but three new fast models shipped",
-      "summary": "A roundup notes DeepSeek V4.1 Flash, MiniMax M3.1 Flash and Mercury 3 launching the same day — all cheap, speed-focused models not yet in wide use, signalling continued commoditisation at the low-latency tier.",
-      "why": "Keeps your mental map of the model landscape current: fast, cheap tiers are multiplying and may undercut your agent costs.",
-      "score": 7,
-      "mustKnow": false,
-      "related": [
-        "c2"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "7a364f356a",
-      "date": "2026-10-19T12:00:00.000Z",
-      "added": "2026-10-20T14:44:55.682Z",
-      "source": "OpenAI",
-      "link": "https://openai.com/index/low-resource-programming-languages",
-      "category": "labs",
-      "title": "OpenAI targets languages models are bad at, including COBOL",
-      "summary": "OpenAI published work and evaluations on improving coding help for low-resource languages — those with little public training data — including SQLite work and COBOL-to-modern migration benchmarks.",
-      "why": "Explains why AI coding help feels uneven across stacks, and flags legacy-migration as an emerging AI product opportunity.",
-      "score": 6,
-      "mustKnow": false,
-      "related": [
-        "c1"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "1288e651f2",
-      "date": "2026-10-19T21:34:39.000Z",
-      "added": "2026-10-20T14:44:55.682Z",
-      "source": "Claude Code releases",
-      "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.304",
-      "category": "claude-code",
-      "title": "Claude Code 2.1.304: clearer plugin and permission behaviour",
-      "summary": "This release mostly refines plugins: the transcript now tells you when one plugin skips another's hook, and tools can require a human decision, so approval must come from the permission dialog rather than being auto-granted.",
-      "why": "If you use plugins, you get visible reasons for skipped hooks and stronger guarantees that risky actions wait for your approval.",
-      "score": 6,
-      "mustKnow": false,
-      "related": [
-        "b0",
-        "b1"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "88f1e2c230",
-      "date": "2026-10-19T12:04:52.000Z",
-      "added": "2026-10-19T16:50:09.394Z",
-      "source": "Lenny's Newsletter",
-      "link": "https://www.lennysnewsletter.com/p/claude-cuts-my-tiktok-how-this-creator",
-      "category": "claude-code",
-      "title": "A creator uses Claude Code to edit TikToks in seconds",
-      "summary": "On How I AI, creator Brooke Lacey demos Claude Code turning a raw phone video into a captioned, jump-cut TikTok in roughly 15 seconds, showing non-coding uses of an agentic coding tool on local files.",
-      "why": "Shows you how Claude Code works as a general file-automation agent, not just a coding tool — directly transferable to your daily PM workflows.",
-      "score": 9,
-      "mustKnow": true,
-      "related": [
-        "b0",
-        "b1"
-      ],
-      "cards": [
-        {
-          "front": "Why can Claude Code edit videos if it's a 'coding' tool?",
-          "back": "It's an agent with terminal access: it writes and runs commands/scripts (e.g. ffmpeg) on your local files, so any task expressible as commands is in scope."
-        },
-        {
-          "front": "What tool call does Claude Code use to run a video-processing command?",
-          "back": "Bash — it executes a shell command on your machine, then reads the output to decide the next step."
-        }
-      ],
-      "quiz": [
-        {
-          "q": "What makes Claude Code able to automate non-coding tasks like video editing?",
-          "options": [
-            "It can run shell commands on your local files via its Bash tool",
-            "It streams the video to a hosted multimodal editing service",
-            "It converts the model's weights into a video processing pipeline",
-            "It uses a browser extension to control desktop editing apps"
-          ],
-          "answer": 0,
-          "why": "Claude Code is an agent in your terminal; it writes and executes commands (like ffmpeg) against local files rather than editing media itself."
-        }
-      ]
-    },
-    {
-      "id": "58ba945ca6",
-      "date": "2026-10-19T15:03:35.000Z",
-      "added": "2026-10-19T16:50:09.394Z",
-      "source": "Lenny's Newsletter",
-      "link": "https://www.lennysnewsletter.com/p/how-i-ai-meta-muse-wonder-how-brooke",
-      "category": "pm",
-      "title": "How I AI roundup: Meta's Muse Wonder and AI video workflows",
-      "summary": "Lenny's How I AI weekly digest bundles a look at Meta's Muse Wonder alongside Brooke Lacey's AI video-production workflow, with practical demos of how operators wire AI tools into real work.",
-      "why": "A quick scan of concrete AI workflows from practitioners — the fastest way to borrow patterns you can reuse in product work.",
-      "score": 7,
-      "mustKnow": false,
-      "related": [],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "d400a62569",
-      "date": "2026-10-19T16:49:19.000Z",
-      "added": "2026-10-19T16:50:09.394Z",
-      "source": "AWS Machine Learning Blog",
-      "link": "https://aws.amazon.com/blogs/machine-learning/pegasus-1-5-from-twelvelabs-is-now-available-in-amazon-bedrock/",
-      "category": "builders",
-      "title": "TwelveLabs Pegasus 1.5 video model lands in Amazon Bedrock",
-      "summary": "Bedrock now offers Pegasus 1.5, a video-understanding model that returns timestamped, structured JSON describing moments in up to two hours of video, with segmentation and image-based reference prompting.",
-      "why": "Your agents run on Bedrock; this adds video understanding with JSON output you can feed straight into Lambda pipelines.",
-      "score": 7,
-      "mustKnow": false,
-      "related": [
-        "a2",
-        "c2"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "a1d4cde3e7",
-      "date": "2026-10-19T16:03:23.000Z",
-      "added": "2026-10-19T16:50:09.394Z",
-      "source": "AWS Machine Learning Blog",
-      "link": "https://aws.amazon.com/blogs/machine-learning/improve-ttft-for-multi-turn-agentic-workloads-with-bi-directional-kv-transfer-in-vllm/",
-      "category": "builders",
-      "title": "Why multi-turn agents get slower each turn — and the KV cache fix",
-      "summary": "AWS explains that agent conversations reprocess an ever-growing context every turn, inflating latency, and shows how reusing cached context (KV cache) between serving nodes cuts time-to-first-token by up to 3x.",
-      "why": "Explains in plain terms why your production agents feel sluggish as conversations grow, and what levers reduce latency and cost.",
-      "score": 7,
-      "mustKnow": true,
-      "related": [
-        "c1"
-      ],
-      "cards": [
-        {
-          "front": "KV cache",
-          "back": "Stored intermediate results from text the model has already read, so it doesn't have to reprocess the whole conversation on every new turn."
-        },
-        {
-          "front": "TTFT (time to first token)",
-          "back": "How long a user waits before the model starts replying — dominated by processing the input context, so it grows as conversation history grows."
-        }
-      ],
-      "quiz": [
-        {
-          "q": "Why does time-to-first-token usually rise over a long agent conversation?",
-          "options": [
-            "The growing conversation context must be processed before any reply starts",
-            "The model's weights are reloaded from storage on every new turn",
-            "Each turn adds extra tool calls that must finish before generation",
-            "The model lowers its sampling temperature as history accumulates"
-          ],
-          "answer": 0,
-          "why": "TTFT is dominated by the prefill step over the input context; as history grows, so does that work — which is exactly what KV cache reuse avoids."
-        }
-      ]
-    },
-    {
-      "id": "4c6c987b65",
-      "date": "2026-10-18T16:49:35.513Z",
-      "added": "2026-10-19T16:50:09.394Z",
-      "source": "Anthropic",
-      "link": "https://www.anthropic.com/news/public-benefit-fund",
-      "category": "labs",
-      "title": "Anthropic pledges company shares to a public benefit fund",
-      "summary": "Anthropic is committing a slice of its equity to a new Anthropic Public Benefit Fund, structured so the fund's stake increases as the company grows in value.",
-      "why": "Context on the governance and incentives of the vendor behind the tool you use daily — useful when justifying tooling choices internally.",
-      "score": 6,
-      "mustKnow": false,
-      "related": [],
       "cards": [],
       "quiz": []
     }
