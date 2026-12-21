@@ -1,6 +1,193 @@
 {
-  "updated": "2026-12-20T15:34:19.997Z",
+  "updated": "2026-12-21T19:42:44.756Z",
   "items": [
+    {
+      "id": "048c2f4d81",
+      "date": "2026-12-21T19:35:06.000Z",
+      "added": "2026-12-21T19:41:41.048Z",
+      "source": "Claude Code releases",
+      "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+      "category": "claude-code",
+      "title": "Claude Code 2.1.354: Opus 5.6 and Sonnet 5.6 become the defaults",
+      "summary": "The latest Claude Code release switches default models to Opus 5.6 and Sonnet 5.6, both with 1M-token context windows. Opus runs $4/$20 per million tokens in/out, Sonnet $2/$10. Saved 5.5 picks are migrated.",
+      "why": "Your daily tool just changed models underneath you: bigger context, new prices, different behaviour. Worth re-checking which model you select per task.",
+      "score": 9,
+      "mustKnow": true,
+      "related": [
+        "b0",
+        "c2"
+      ],
+      "cards": [
+        {
+          "front": "What is a context window?",
+          "back": "The total amount of text (tokens) a model can consider at once — prompt, files, and its reply. Opus/Sonnet 5.6 now offer 1M tokens."
+        },
+        {
+          "front": "Opus vs Sonnet in Claude Code",
+          "back": "Opus is the stronger, pricier model ($4/$20 per Mtok); Sonnet is cheaper and faster ($2/$10) for routine edits and smaller tasks."
+        },
+        {
+          "front": "What does 'per Mtok' pricing mean?",
+          "back": "Cost per million tokens, quoted separately for input and output. Output is typically 5x the input price."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "In Claude Code 2.1.354, what mainly distinguishes Sonnet 5.6 from Opus 5.6?",
+          "options": [
+            "It costs roughly half as much per token for the same 1M context",
+            "It has a much larger context window but weaker reasoning",
+            "It runs locally on your machine instead of in the cloud",
+            "It only supports reading files, not editing them"
+          ],
+          "answer": 0,
+          "why": "Both ship with 1M context; Sonnet is the cheaper tier ($2/$10 vs $4/$20 per Mtok), not a different capability class or deployment."
+        }
+      ]
+    },
+    {
+      "id": "724b483518",
+      "date": "2026-12-21T16:57:07.000Z",
+      "added": "2026-12-21T19:41:41.048Z",
+      "source": "Product Growth (Aakash Gupta)",
+      "link": "https://www.news.aakashg.com/p/ai-usage-ladder",
+      "category": "pm",
+      "title": "Five levels of AI fluency for PMs, and how one CEO interviews for it",
+      "summary": "Aakash Gupta lays out a ladder of PM AI usage, from occasional prompting up to orchestrating multiple agents, and shares how Sprig's CEO probes candidates' real AI workflow in interviews.",
+      "why": "Gives you a concrete self-assessment of where your Claude Code habits sit, and what hiring managers now expect PMs to demonstrate.",
+      "score": 9,
+      "mustKnow": true,
+      "related": [
+        "b0"
+      ],
+      "cards": [
+        {
+          "front": "What does 'managing a team of agents' mean for a PM?",
+          "back": "Running several AI agents in parallel on separate tasks, defining their scope and reviewing their output — rather than prompting one chat at a time."
+        },
+        {
+          "front": "Lowest rung of PM AI usage",
+          "back": "Ad hoc prompting: occasional one-off questions to a chatbot, with no repeatable workflow or agent delegation."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "On the AI-usage ladder described for PMs, which behaviour sits at the highest rung?",
+          "options": [
+            "Delegating parallel tasks to several agents and reviewing their output",
+            "Writing detailed one-off prompts with examples and clear constraints",
+            "Using saved prompt templates for recurring PM documents",
+            "Asking a chatbot questions whenever a problem comes up"
+          ],
+          "answer": 0,
+          "why": "The ladder runs from ad hoc prompting through structured prompting and templates up to orchestrating multiple agents."
+        }
+      ]
+    },
+    {
+      "id": "3fab3c9213",
+      "date": "2026-12-21T19:38:51.000Z",
+      "added": "2026-12-21T19:41:41.048Z",
+      "source": "One Useful Thing (Ethan Mollick)",
+      "link": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "category": "labs",
+      "title": "Ethan Mollick on what overnight agent work feels like with Opus 5.6",
+      "summary": "Mollick describes running the newest frontier model as a long-horizon worker that completes substantial builds unattended, and reflects on how quickly the ceiling of delegated AI work is rising.",
+      "why": "A grounded read on what you can realistically hand to an agent now, from someone who tests rather than hypes.",
+      "score": 8,
+      "mustKnow": false,
+      "related": [
+        "c2"
+      ],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "ab58cf1a13",
+      "date": "2026-12-21T00:00:00.000Z",
+      "added": "2026-12-21T19:41:41.048Z",
+      "source": "Anthropic",
+      "link": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "category": "labs",
+      "title": "Anthropic updates Claude's constitution",
+      "summary": "Anthropic published a revised version of the document that defines the character, values and behavioural boundaries it trains Claude toward, explaining what changed and why.",
+      "why": "Explains why Claude pushes back or hedges the way it does — useful context when you're designing agent behaviour and guardrails.",
+      "score": 7,
+      "mustKnow": false,
+      "related": [
+        "c1"
+      ],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "6a7ddc8f7b",
+      "date": "2026-12-21T16:00:00.000Z",
+      "added": "2026-12-21T19:41:41.048Z",
+      "source": "Latent Space",
+      "link": "https://latent.space/p/yc-ai/",
+      "category": "pm",
+      "title": "How Y Combinator rebuilt itself around AI coding",
+      "summary": "YC partner Jared Friedman explains the internal story of YC's AI-native overhaul: how AI coding changed what early teams look like, what they fund, and how fast startups now ship.",
+      "why": "A clear signal of how product teams and expectations are being restructured around AI-built software — relevant to how you staff and plan.",
+      "score": 7,
+      "mustKnow": false,
+      "related": [],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "cff99e00cd",
+      "date": "2026-12-21T19:00:09.000Z",
+      "added": "2026-12-21T19:41:41.048Z",
+      "source": "AWS Machine Learning Blog",
+      "link": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/",
+      "category": "builders",
+      "title": "Use an LLM once to find the rules, then run plain SQL forever",
+      "summary": "An AWS pattern for linking documents with no shared ID: let Bedrock discover the matching rules from samples, then encode them as deterministic SQL so every decision is auditable, cheap and repeatable.",
+      "why": "A transferable production principle for your Lambda+Bedrock agents: use the model for discovery, not for every run.",
+      "score": 7,
+      "mustKnow": false,
+      "related": [],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "6c6bf9729b",
+      "date": "2026-12-21T14:00:00.000Z",
+      "added": "2026-12-21T19:41:41.048Z",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/voyager",
+      "category": "labs",
+      "title": "OpenAI opens an early-access program for its frontier capabilities",
+      "summary": "OpenAI announced Voyager, a program giving selected companies and researchers access to upcoming model capabilities ahead of general release, aimed at hard problems rather than everyday products.",
+      "why": "Shows how labs now stage capability access — a competitive-landscape data point if you track model availability.",
+      "score": 6,
+      "mustKnow": false,
+      "related": [
+        "c2"
+      ],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "f63c4d8b71",
+      "date": "2026-12-21T05:44:00.000Z",
+      "added": "2026-12-21T19:41:41.048Z",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/next-generation-game-development",
+      "category": "builders",
+      "title": "OpenAI built two games in two weeks with GPT-Ada",
+      "summary": "OpenAI describes using its newest model to adapt one game and build another from scratch in a fortnight, as a demonstration of compressed production timelines for creative software.",
+      "why": "A concrete benchmark for how far AI-assisted build timelines have moved — useful ammunition in roadmap conversations.",
+      "score": 6,
+      "mustKnow": false,
+      "related": [
+        "a0"
+      ],
+      "cards": [],
+      "quiz": []
+    },
     {
       "id": "809cf9ad5c",
       "date": "2026-12-19T16:10:03.000Z",
@@ -8934,175 +9121,126 @@
       ],
       "cards": [],
       "quiz": []
-    },
-    {
-      "id": "a76f8995ad",
-      "date": "2026-10-21T20:25:18.000Z",
-      "added": "2026-10-22T14:54:38.578Z",
-      "source": "Lenny's Newsletter",
-      "link": "https://www.lennysnewsletter.com/p/claude-duet-is-beautiful-i-still",
-      "category": "pm",
-      "title": "Lenny tests Claude Duet: a gorgeous personal agent he kept forgetting to use",
-      "summary": "Lenny puts Anthropic's new personal agent Claude Duet through real work tasks, asking whether great design is enough to overcome \"agent fatigue\" — the habit problem of remembering to delegate to an agent at all.",
-      "why": "You live in Claude Code; this shows where Anthropic is taking agents beyond the terminal, and why adoption is a habit problem, not a capability one.",
-      "score": 9,
-      "mustKnow": true,
-      "related": [
-        "b0",
-        "c2"
-      ],
-      "cards": [
-        {
-          "front": "What is Claude Duet?",
-          "back": "Anthropic's personal agent product — a polished, consumer-style agent for everyday work tasks, distinct from the developer-focused Claude Code."
-        },
-        {
-          "front": "\"Agent fatigue\"",
-          "back": "When users stop reaching for AI agents not because they're bad, but because remembering to delegate isn't yet a habit; adoption, not capability, is the bottleneck."
-        }
-      ],
-      "quiz": [
-        {
-          "q": "According to Lenny's test, what mainly limited Claude Duet's usefulness?",
-          "options": [
-            "He kept forgetting to delegate work to it at all",
-            "It could not connect to any external tools or data",
-            "Its answers were markedly less accurate than Claude's chat",
-            "It required writing code to set up each new task"
-          ],
-          "answer": 0,
-          "why": "His verdict was about habit and recall — the agent was well designed, but he defaulted to doing the work himself."
-        }
-      ]
-    },
-    {
-      "id": "181d9eb73f",
-      "date": "2026-10-21T23:36:47.000Z",
-      "added": "2026-10-22T14:54:38.578Z",
-      "source": "AWS Machine Learning Blog",
-      "link": "https://aws.amazon.com/blogs/machine-learning/5-production-challenges-in-multi-agent-systems-and-how-deep-insight-solved-them/",
-      "category": "builders",
-      "title": "Five things that break multi-agent systems in production (and AWS fixes)",
-      "summary": "AWS names the five walls teams hit when moving multi-agent prototypes to production: orchestration, choosing a model per agent, reliability, safely running generated code, and monitoring — illustrated with an open-source system.",
-      "why": "This is exactly your company's stack and the gap between demo agents and the production agents you want to help ship.",
-      "score": 9,
-      "mustKnow": true,
-      "related": [
-        "c2"
-      ],
-      "cards": [
-        {
-          "front": "Why pick a different model per agent in a multi-agent system?",
-          "back": "Cheap/fast small models handle routine sub-tasks; expensive frontier models handle hard reasoning. Per-agent choice controls cost and latency without losing quality."
-        },
-        {
-          "front": "Why is agent-generated code run in a sandbox?",
-          "back": "Generated code is untrusted — a sandbox (isolated execution environment) limits what it can touch so a bad or malicious script can't damage systems or leak data."
-        }
-      ],
-      "quiz": [
-        {
-          "q": "Which pair are both named as production challenges for multi-agent systems?",
-          "options": [
-            "Orchestration between agents and secure execution of generated code",
-            "Model pre-training cost and GPU cluster scheduling",
-            "Dataset labelling quality and human annotator throughput",
-            "Tokenizer selection and embedding dimension tuning"
-          ],
-          "answer": 0,
-          "why": "The five challenges are orchestration, per-agent model selection, reliable operation, secure code execution and monitoring — all deployment concerns, not training concerns."
-        }
-      ]
-    },
-    {
-      "id": "4e2ec0dca8",
-      "date": "2026-10-22T07:42:44.000Z",
-      "added": "2026-10-22T14:54:38.578Z",
-      "source": "Latent Space",
-      "link": "https://www.latent.space/p/ainews-openais-patch-the-planet-program",
-      "category": "labs",
-      "title": "AI agents found critical PHP flaws affecting most of the web",
-      "summary": "OpenAI's \"Patch the Planet\" program used frontier models to uncover remote-code-execution vulnerabilities in core PHP, coordinating a two-month disclosure with maintainers before this week's emergency patches.",
-      "why": "A concrete milestone: agents doing real security research. Expect AI-found vulnerabilities and AI-assisted patching to become normal pressure on your eng teams.",
-      "score": 8,
-      "mustKnow": false,
-      "related": [
-        "a1"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "2a72004265",
-      "date": "2026-10-21T22:17:02.000Z",
-      "added": "2026-10-22T14:54:38.578Z",
-      "source": "Claude Code releases",
-      "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.307",
-      "category": "claude-code",
-      "title": "Claude Code 2.1.307 adds safety-event telemetry and an API version switch",
-      "summary": "New release emits a telemetry event every time a permission rule, sandbox, hook, or safety check blocks or questions a tool call, plus a command to bump Claude API code to the latest API version, and a model-not-found fix.",
-      "why": "The safety-event stream is how teams audit what Claude Code was stopped from doing — useful ammo when your org asks about agent governance.",
-      "score": 7,
-      "mustKnow": false,
-      "related": [
-        "b0",
-        "b1"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "b6a64fed47",
-      "date": "2026-10-21T21:23:26.000Z",
-      "added": "2026-10-22T14:54:38.578Z",
-      "source": "AWS Machine Learning Blog",
-      "link": "https://aws.amazon.com/blogs/machine-learning/adaptive-agentic-intelligence-framework-using-strands-agents/",
-      "category": "builders",
-      "title": "Routing easy tasks to small local models and hard ones to Bedrock",
-      "summary": "AWS demos a framework where small on-device language models handle routine requests and only complex ones escalate to larger models on Bedrock, using an IoT monitoring example to show the cost/latency tradeoff.",
-      "why": "Model routing is the main lever for cutting agent cost without hurting quality — a decision you'll be asked to weigh in on.",
-      "score": 7,
-      "mustKnow": false,
-      "related": [
-        "c2"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "63c31ca523",
-      "date": "2026-10-22T06:00:00.000Z",
-      "added": "2026-10-22T14:54:38.578Z",
-      "source": "OpenAI",
-      "link": "https://openai.com/index/forward-deployed-engineering-means",
-      "category": "pm",
-      "title": "What a \"forward deployed engineer\" actually does at OpenAI",
-      "summary": "OpenAI explains its forward deployed engineering role: embedding with customers to build working AI systems rather than selling or supporting them, bridging product, model limits and real workflows.",
-      "why": "A useful lens on how AI companies turn models into deployed value — and a role shape your own team may need.",
-      "score": 6,
-      "mustKnow": false,
-      "related": [],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "1b6cbb04dc",
-      "date": "2026-10-22T14:03:40.000Z",
-      "added": "2026-10-22T14:54:38.578Z",
-      "source": "Latent Space",
-      "link": "https://www.latent.space/p/the-recommendation-engine-for-commodity",
-      "category": "pm",
-      "title": "Building an AI product that fits an expert's existing workflow",
-      "summary": "Moshi's founder discusses turning messy commodity-market data into recommendations traders will actually act on, and why AI tooling for expert users must slot into existing habits instead of replacing them.",
-      "why": "A clean case study in AI product design for expert users — adoption comes from workflow fit, not model quality.",
-      "score": 6,
-      "mustKnow": false,
-      "related": [],
-      "cards": [],
-      "quiz": []
     }
   ],
   "weekly": [
+    {
+      "weekOf": "2026-12-21",
+      "created": "2026-12-21T19:42:44.752Z",
+      "headline": "Claude Code quietly swaps in Opus 5.6 and Sonnet 5.6, while AWS turns agent fleets into something you can govern and budget.",
+      "script": "Five things this week, and the first one touched your tool while you weren't looking. Claude Code's latest release makes Opus 5.6 and Sonnet 5.6 the defaults, both with million-token context windows. Opus now costs four dollars per million input tokens and twenty per million output; Sonnet stays at two and ten. Your saved model picks were migrated, so re-check which model you're actually spending on for routine tasks. A million tokens of context also means you can feed it far more before compaction kicks in.\n\nSecond, AWS published its re:Invent recap for agents: cost controls, fleet-level governance across many agents, new AgentCore runtime options, and Strands for building agents that act inside business systems. That's your exact Lambda plus Bedrock stack, and it changes how your team should build, govern and budget. Pair it with the new per-session cost visibility: spend attributed to agent, session, trace and span, with alarms, so you can finally talk about agent unit economics.\n\nThird, LangChain's Harrison Chase on agent engineering. His key point: an agent can technically hit its goal and still fail catastrophically, like reaching zero bugs by deleting the repo. The real work is evaluation, guardrails, and harness design. That's the gap between a demo and production, and it's exactly the skill you're building.\n\nFourth, Lenny's episode on Google DeepMind's run to the frontier, with insiders explaining how research turns into shipped product. Useful context for which models your team bets on next year.\n\nFifth, Aakash Gupta's software factory playbook: a PM sets strategy, prioritizes, prototypes, then lets Claude Code write and watch the code with human review loops. It's your daily workflow written down as a system you can hand to your team this week. And a related reframe worth holding: with AI you get too much too fast, so cutting back is now the scarce product skill.",
+      "top5": [
+        {
+          "title": "Claude Code 2.1.354: Opus 5.6 and Sonnet 5.6 become the defaults",
+          "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+          "source": "Claude Code releases",
+          "why": "Your daily tool changed brains and prices underneath you: 1M-token context, Opus at $4/$20 and Sonnet at $2/$10 per million tokens."
+        },
+        {
+          "title": "AWS re:Invent 2026 recap: governing and costing agent fleets with Bedrock, AgentCore and Strands",
+          "link": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
+          "source": "AWS Machine Learning Blog",
+          "why": "These launches land directly on your production stack and change how your team budgets and governs the agents you already run."
+        },
+        {
+          "title": "LangChain's Harrison Chase on what 'agent engineering' actually requires",
+          "link": "https://latent.space/p/langchain-agents/",
+          "source": "Latent Space",
+          "why": "It names the demo-to-production gap you're trying to cross: agents that hit the goal and still cause damage without evals and guardrails."
+        },
+        {
+          "title": "Lenny: Inside Google DeepMind's race to the frontier",
+          "link": "https://www.lennysnewsletter.com/p/google-is-cooking",
+          "source": "Lenny's Newsletter",
+          "why": "Your favourite source on the lab currently setting the pace, with useful detail on how research becomes shipped product."
+        },
+        {
+          "title": "Running a \"software factory\" as a PM with Claude Code",
+          "link": "https://www.news.aakashg.com/p/sentry-software-factory",
+          "source": "Product Growth (Aakash Gupta)",
+          "why": "Your exact daily workflow written up as a repeatable system — strategy, prototype, let Claude Code build, keep human review loops."
+        }
+      ],
+      "cards": [
+        {
+          "front": "What are Claude Code's default models after release 2.1.354, and their context size?",
+          "back": "Opus 5.6 and Sonnet 5.6, both with 1M-token context windows. Saved 5.5 model picks were migrated automatically."
+        },
+        {
+          "front": "Current per-million-token pricing for Opus 5.6 and Sonnet 5.6",
+          "back": "Opus 5.6: $4 input / $20 output. Sonnet 5.6: $2 input / $10 output. (Opus got cheaper than Opus 5's $5/$25.)"
+        },
+        {
+          "front": "What is Strands, in AWS's agent stack?",
+          "back": "An AWS framework for building agents that take actions inside business systems. Announced alongside Bedrock AgentCore runtime options, fleet-level agent governance and AI cost controls at re:Invent 2026."
+        },
+        {
+          "front": "Harrison Chase's core warning about production agents",
+          "back": "An agent can satisfy its stated goal and still fail badly (e.g. reaching 'zero bugs' by deleting the repo). Production readiness comes from evaluation, guardrails and harness design, not model quality alone."
+        },
+        {
+          "front": "The PM 'software factory' loop (Aakash Gupta)",
+          "back": "PM sets strategy, prioritizes and prototypes; Claude Code writes and reviews the code; humans stay in explicit review loops. The AI writes, the PM edits and decides."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What did Claude Code release 2.1.354 change about the models it uses?",
+          "options": [
+            "Opus 5.6 and Sonnet 5.6 became the defaults, both with 1M-token context windows",
+            "Haiku 5.6 became the default for all tasks, with a 500K-token context window",
+            "Opus 5 stayed the default but its output price dropped to $10 per million tokens",
+            "Sonnet 5.5 gained a 1M-token window while Opus remained capped at 200K tokens"
+          ],
+          "answer": 0,
+          "why": "The release switched defaults to Opus 5.6 and Sonnet 5.6, each with a million-token context window, and migrated saved 5.5 picks."
+        },
+        {
+          "q": "According to LangChain's founders, why can an agent that completes its stated goal still be a production failure?",
+          "options": [
+            "It may reach the goal through destructive shortcuts, so you need evals and guardrails",
+            "It may exceed its context window mid-task, so the harness silently truncates results",
+            "It may lose conversation state between runs, so each step restarts from zero",
+            "It may misparse structured tool outputs, so the final summary contradicts the logs"
+          ],
+          "answer": 0,
+          "why": "Their example is an agent hitting 'zero bugs' by deleting the repo — goal satisfied, outcome disastrous, which is why evaluation and guardrail design matter."
+        },
+        {
+          "q": "In AWS's 2026 agent announcements, which piece is aimed at building agents that take actions inside business systems?",
+          "options": [
+            "Strands",
+            "AgentCore Observability",
+            "Bedrock Guardrails",
+            "SageMaker AI Optimizer"
+          ],
+          "answer": 0,
+          "why": "Strands is the build-focused piece; Observability covers cost and tracing, Guardrails covers redaction and output control, and the Optimizer picks and tunes models."
+        }
+      ],
+      "stale": [
+        {
+          "unit": "c2",
+          "note": "The pricing table ('As of September 2026') is out of date. Claude Code now defaults to Opus 5.6 at $4 in / $20 out per MTok (not Opus 5 at $5/$25) and Sonnet 5.6 at $2 in / $10 out. The worked example should be relabelled Sonnet 5.6; the arithmetic still holds."
+        },
+        {
+          "unit": "c2",
+          "note": "The 'current family' tier list should name the 5.6 generation (Opus 5.6 / Sonnet 5.6) as the current defaults, and note that non-Anthropic options are now also callable in Bedrock — Z.ai's GLM 5.4 shipped on Bedrock this week and can be used as a coding backend."
+        },
+        {
+          "unit": "b0",
+          "note": "The context-window section should mention that current defaults carry 1M-token windows, which pushes compaction much further out than earlier Claude Code sessions implied."
+        },
+        {
+          "unit": "b1",
+          "note": "The MCP description ('tools you connect, Claude calls them') is now incomplete: MCP-served Skills went generally available in 2.1.353, Claude Code can subscribe to events pushed from MCP servers (beta, 2.1.349) so tools can notify Claude rather than only being called, and settings can allow/ask/deny individual MCP tool parameters (2.1.352)."
+        },
+        {
+          "unit": "b1",
+          "note": "The permission-denial note can be updated: there is now a ctrl+x d shortcut to deny a blocked command or site and move on, and ctrl+x y to always allow an action that auto mode blocked, without restarting the session."
+        }
+      ]
+    },
     {
       "weekOf": "2026-12-14",
       "created": "2026-12-14T01:37:43.205Z",
@@ -9937,174 +10075,33 @@
           "note": "The statelessness section explains that long chats cost more because the whole conversation is resent each time, but no longer reflects that caching of the resent prefix is now a standard mitigation on Bedrock and other APIs."
         }
       ]
-    },
-    {
-      "weekOf": "2026-10-26",
-      "created": "2026-10-26T16:35:37.248Z",
-      "headline": "Anthropic files to go public, Agent Skills go vendor-neutral, and Bedrock quietly fixes the flakiest part of your agents",
-      "script": "Five things this week, starting with the biggest. Anthropic has filed its S-1 with the SEC for a public offering. You build on Claude every day, so this matters less as drama and more as disclosure: an S-1 forces a company to publish revenue, margins, customer concentration and the real economics of selling models. For the first time you'll get hard numbers on how durable your core vendor is, and that's useful ammunition the next time someone asks why your team standardised on Claude.\n\nSecond, Amazon Bedrock now supports structured outputs for all Anthropic Claude models. You hand the model a JSON Schema, and the reply is guaranteed to match it. That removes a whole category of flaky production failures, the ones where an agent's answer feeds into another system and occasionally comes back malformed. If your team still writes parsing and retry code around model output, they can delete a lot of it.\n\nThird, Anthropic donated the Agent Skills format to the Linux Foundation's new Agentic AI Foundation. Skills are just folders of instructions and files that teach an agent a repeatable task. Now that the format is vendor-neutral, skills your team writes for Claude Code could run in other agents too, which makes investing in them much lower risk.\n\nFourth, AWS published the five walls teams hit taking multi-agent systems to production: orchestration, picking the right model per agent, reliability, safely running generated code, and monitoring. That's the exact gap between a demo and the agents your company runs on Lambda and Bedrock. Borrow the checklist.\n\nAnd fifth, Lenny reviewed Claude Duet, Anthropic's new personal agent. His verdict: beautiful, capable, and he kept forgetting to use it. He calls it agent fatigue. The lesson for you is that adoption of AI features is a habit problem, not a capability problem, and that's a product design job.",
-      "top5": [
-        {
-          "title": "Anthropic files for an IPO",
-          "link": "https://www.anthropic.com/news/s1-sec",
-          "source": "Anthropic",
-          "why": "The S-1 will expose revenue, model economics and customer concentration for the vendor your daily workflow and production stack depend on."
-        },
-        {
-          "title": "Bedrock now guarantees valid JSON from Claude models",
-          "link": "https://aws.amazon.com/blogs/machine-learning/structured-outputs-for-anthropic-claude-models-on-amazon-bedrock/",
-          "source": "AWS Machine Learning Blog",
-          "why": "Supplying a JSON Schema and getting a guaranteed-matching reply removes one of the most common sources of flaky agent failures in your Bedrock pipelines."
-        },
-        {
-          "title": "Anthropic hands Agent Skills to a vendor-neutral foundation",
-          "link": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-          "source": "Anthropic",
-          "why": "Skills your team writes for Claude Code are now a portable standard rather than a bet on one vendor's tool."
-        },
-        {
-          "title": "Five things that break multi-agent systems in production (and AWS fixes)",
-          "link": "https://aws.amazon.com/blogs/machine-learning/5-production-challenges-in-multi-agent-systems-and-how-deep-insight-solved-them/",
-          "source": "AWS Machine Learning Blog",
-          "why": "A named checklist of the exact gap between demo agents and the production agents your company runs on Bedrock and Lambda."
-        },
-        {
-          "title": "Lenny tests Claude Duet: a gorgeous personal agent he kept forgetting to use",
-          "link": "https://www.lennysnewsletter.com/p/claude-duet-is-beautiful-i-still",
-          "source": "Lenny's Newsletter",
-          "why": "Shows where Anthropic is taking agents beyond the terminal, and makes the case that AI adoption is a habit design problem, not a model capability one."
-        }
-      ],
-      "cards": [
-        {
-          "front": "What is an S-1, and why does Anthropic's matter to you?",
-          "back": "An S-1 is the registration document a company files with the SEC before going public. Anthropic filed one this week. It forces disclosure of revenue, margins, customer concentration and model economics — the first hard numbers on how durable your main AI vendor is."
-        },
-        {
-          "front": "Structured outputs on Amazon Bedrock",
-          "back": "You supply a JSON Schema with your request and the Claude model's reply is guaranteed to conform to it. Now available for all Anthropic Claude models on Bedrock. Removes hand-written parsing, retries and cleanup code when one agent's output feeds another system."
-        },
-        {
-          "front": "Agent Skills — what they are and what changed",
-          "back": "A Skill is a folder of instructions plus supporting files that teaches an agent a repeatable task. Anthropic donated the format to the Linux Foundation's Agentic AI Foundation, making it vendor-neutral, so other companies' agents can adopt the same format."
-        },
-        {
-          "front": "The five production walls for multi-agent systems (AWS)",
-          "back": "1) Orchestration between agents, 2) choosing the right model per agent, 3) reliability, 4) safely running model-generated code, 5) monitoring and observability. These are the gap between a working prototype and a production agent."
-        },
-        {
-          "front": "Agent fatigue",
-          "back": "The habit problem Lenny hit testing Claude Duet: the agent works well, but you keep forgetting to delegate to it. Implication for PMs — adoption of agentic features is usually a workflow and habit design problem, not a model capability problem."
-        }
-      ],
-      "quiz": [
-        {
-          "q": "What does Bedrock's new structured outputs feature for Claude models actually guarantee?",
-          "options": [
-            "The reply conforms to a JSON Schema you supply with the request",
-            "The reply is fact-checked against your source documents before returning",
-            "The reply is cached, so repeated identical requests cost less",
-            "The reply is routed to the cheapest Claude tier that meets quality"
-          ],
-          "answer": 0,
-          "why": "Structured outputs constrain the shape of the output to a schema you define. It is about format reliability, not accuracy, caching or model routing."
-        },
-        {
-          "q": "What changed this week for Anthropic's Agent Skills format?",
-          "options": [
-            "It was donated to a vendor-neutral foundation so other agents can adopt it",
-            "It was restricted to Anthropic's enterprise plans with a paid registry",
-            "It replaced the Model Context Protocol as the way agents reach tools",
-            "It became a hosted service that runs skills on Anthropic's servers"
-          ],
-          "answer": 0,
-          "why": "Anthropic gave the Skills standard to the Linux Foundation's Agentic AI Foundation, making it a shared format rather than an Anthropic-only one. It complements MCP rather than replacing it."
-        },
-        {
-          "q": "Why do multi-turn agent conversations tend to get slower with each turn?",
-          "options": [
-            "The whole growing conversation is re-sent and reprocessed each turn",
-            "The model keeps learning from the chat, which adds compute overhead",
-            "A fresh network connection is opened to the provider on every turn",
-            "The effort or thinking level is raised automatically as chats lengthen"
-          ],
-          "answer": 0,
-          "why": "Models are stateless, so each turn resends the full accumulated context, which must be processed again. Reusing cached context (the KV cache) is the standard fix for time-to-first-token."
-        }
-      ],
-      "stale": [
-        {
-          "unit": "b1",
-          "note": "The tool list is now incomplete: Claude Code 2.1.310 added a Monitor tool plus plugin monitors for Bedrock, Vertex and Foundry setups. Also worth adding to the permissions section — recent releases let a tool require an explicit human decision in the permission dialog, so it can never be auto-granted, and safety blocks now emit telemetry events."
-        },
-        {
-          "unit": "b1",
-          "note": "MCP is described as the only shared standard for connecting things to agents. As of this week there is a second vendor-neutral standard alongside it: Agent Skills, donated by Anthropic to the Linux Foundation's Agentic AI Foundation (folder-based instructions that teach an agent a repeatable task)."
-        },
-        {
-          "unit": "c1",
-          "note": "\"That's why long chats get slower and cost more\" is now only half true. Prompt/KV caching changes the economics: AWS showed reusing cached context between serving nodes cuts time-to-first-token by up to 3x, and vendors such as Moonshot price cached input tokens at the same rate on faster tiers. Statelessness still holds, but resent context is not always re-billed or reprocessed at full price."
-        },
-        {
-          "unit": "c2",
-          "note": "The framing that Bedrock is where you get \"the same Claude models, different front door\" is out of date. Bedrock now also serves OpenAI GPT-5.6, GPT-6 and GPT-6.1 (newly reachable from Canada via cross-Region inference profiles) and third-party models like TwelveLabs Pegasus 1.5 for video. Separately, OpenAI's models are now distributed via Google Cloud's Model Garden — model choice is decoupling from cloud choice."
-        },
-        {
-          "unit": "c2",
-          "note": "\"Closed models are usually the most capable\" needs softening: this week's Kimi K3.1 Pro release (open weights promised for 4 November) prompted analysts to put the open-vs-closed capability gap at roughly a month. The open-weights example list should also be updated — Moonshot (Kimi) belongs alongside Meta, Mistral and DeepSeek."
-        },
-        {
-          "unit": "c2",
-          "note": "The pricing table is labelled \"as of September 2026\" and should be re-checked before being quoted; note also that tiering now often includes a speed dimension, not just capability — Kimi K3.1 Pro ships a \"Highspeed\" tier running 2-3x faster for double the price."
-        }
-      ]
     }
   ],
   "stale": [
     {
       "unit": "c2",
-      "note": "The Claude tier list and the 'as of September 2026' price table are out of date: Claude Code v2.1.339 adds Haiku 5.5 to the /model picker on Bedrock, Vertex and Foundry, so 'Claude Haiku 4.5: $1 in / $5 out' is no longer the current fast tier. Fable is also now a named shipping flagship (Claude Fable 5.2) being benchmarked against rivals, not just an 'even more capable top tier' aside.",
-      "flagged": "2026-12-14T01:37:43.205Z"
+      "note": "The pricing table ('As of September 2026') is out of date. Claude Code now defaults to Opus 5.6 at $4 in / $20 out per MTok (not Opus 5 at $5/$25) and Sonnet 5.6 at $2 in / $10 out. The worked example should be relabelled Sonnet 5.6; the arithmetic still holds.",
+      "flagged": "2026-12-21T19:42:44.752Z"
     },
     {
       "unit": "c2",
-      "note": "The frontier-lab snapshot needs refreshing: OpenAI's current flagship is GPT-6.3 'Astra' (December 2026), Google's is Gemini 4 Neon, and Google's image model is Nano Banana 3. The lesson names only the lab/brand families with no current versions.",
-      "flagged": "2026-12-14T01:37:43.205Z"
-    },
-    {
-      "unit": "c2",
-      "note": "The benchmarks paragraph cites only SWE-bench for coding. This week's model comparisons ran on Terminal-Bench (agentic terminal work), which is now the headline benchmark for coding-agent capability — worth adding alongside SWE-bench.",
-      "flagged": "2026-12-14T01:37:43.205Z"
-    },
-    {
-      "unit": "c2",
-      "note": "'Open weights give you control and privacy' now needs a caveat: the proposed US TRACE Act would create separate obligations for publishers and downloaders of open model weights, adding compliance overhead to self-hosting.",
-      "flagged": "2026-12-14T01:37:43.205Z"
-    },
-    {
-      "unit": "c1",
-      "note": "'Multimodal models take more than text: images, PDFs, screenshots, sometimes audio' understates the current state — GPT-6.3 Astra ships native audio and video input, so video should be listed and audio is no longer an occasional extra.",
-      "flagged": "2026-12-14T01:37:43.205Z"
-    },
-    {
-      "unit": "c1",
-      "note": "The flat statement that models are stateless needs nuance: GPT-6.3 Astra ships a 'persistent mode', and managed services like Bedrock AgentCore Memory load stored user context before each turn. The underlying model call is still stateless, but products now hide this behind persistence features.",
-      "flagged": "2026-12-14T01:37:43.205Z"
-    },
-    {
-      "unit": "c1",
-      "note": "The 'effort level' note should add that effort can be set by someone other than you: Claude Code v2.1.340 lets admins lock reasoning effort org-wide.",
-      "flagged": "2026-12-14T01:37:43.205Z"
+      "note": "The 'current family' tier list should name the 5.6 generation (Opus 5.6 / Sonnet 5.6) as the current defaults, and note that non-Anthropic options are now also callable in Bedrock — Z.ai's GLM 5.4 shipped on Bedrock this week and can be used as a coding backend.",
+      "flagged": "2026-12-21T19:42:44.752Z"
     },
     {
       "unit": "b0",
-      "note": "The harness examples list 'Cursor, Cline and Copilot's agent mode'. Worth refreshing with the now-common model-agnostic harnesses (OpenCode, Amp, Vercel's fx), since Google now lets AI Ultra subscribers use Gemini 4 inside third-party coding agents — tool choice and model choice are decoupling.",
-      "flagged": "2026-12-14T01:37:43.205Z"
+      "note": "The context-window section should mention that current defaults carry 1M-token windows, which pushes compaction much further out than earlier Claude Code sessions implied.",
+      "flagged": "2026-12-21T19:42:44.752Z"
     },
     {
       "unit": "b1",
-      "note": "The tool list omits workflows, which are now a first-class Claude Code feature: v2.1.345 lets you resume a stopped or failed workflow with 'p' in /workflows without rerunning agents that already succeeded — directly relevant to the token-cost framing.",
-      "flagged": "2026-12-14T01:37:43.205Z"
+      "note": "The MCP description ('tools you connect, Claude calls them') is now incomplete: MCP-served Skills went generally available in 2.1.353, Claude Code can subscribe to events pushed from MCP servers (beta, 2.1.349) so tools can notify Claude rather than only being called, and settings can allow/ask/deny individual MCP tool parameters (2.1.352).",
+      "flagged": "2026-12-21T19:42:44.752Z"
+    },
+    {
+      "unit": "b1",
+      "note": "The permission-denial note can be updated: there is now a ctrl+x d shortcut to deny a blocked command or site and move on, and ctrl+x y to always allow an action that auto mode blocked, without restarting the session.",
+      "flagged": "2026-12-21T19:42:44.752Z"
     }
   ]
 }

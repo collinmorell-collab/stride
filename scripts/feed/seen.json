@@ -12422,5 +12422,57 @@
   "bbc5bb7a87": {
     "source": "simon-willison",
     "at": "2026-12-20T15:34:06.229Z"
+  },
+  "3fab3c9213": {
+    "source": "one-useful-thing",
+    "at": "2026-12-21T19:41:02.402Z"
+  },
+  "724b483518": {
+    "source": "product-growth",
+    "at": "2026-12-21T19:41:02.505Z"
+  },
+  "ab58cf1a13": {
+    "source": "anthropic",
+    "at": "2026-12-21T19:41:02.640Z"
+  },
+  "6c6bf9729b": {
+    "source": "openai",
+    "at": "2026-12-21T19:41:02.856Z"
+  },
+  "161319e6b5": {
+    "source": "openai",
+    "at": "2026-12-21T19:41:02.856Z"
+  },
+  "f63c4d8b71": {
+    "source": "openai",
+    "at": "2026-12-21T19:41:02.856Z"
+  },
+  "048c2f4d81": {
+    "source": "claude-code",
+    "at": "2026-12-21T19:41:03.870Z"
+  },
+  "796d9b3784": {
+    "source": "aws-ml",
+    "at": "2026-12-21T19:41:04.026Z"
+  },
+  "cff99e00cd": {
+    "source": "aws-ml",
+    "at": "2026-12-21T19:41:04.026Z"
+  },
+  "6a4a3c88ad": {
+    "source": "aws-ml",
+    "at": "2026-12-21T19:41:04.026Z"
+  },
+  "cacd7c69d2": {
+    "source": "aws-ml",
+    "at": "2026-12-21T19:41:04.026Z"
+  },
+  "c8f82caec7": {
+    "source": "simon-willison",
+    "at": "2026-12-21T19:41:04.094Z"
+  },
+  "6a7ddc8f7b": {
+    "source": "latent-space",
+    "at": "2026-12-21T19:41:04.289Z"
   }
 }
