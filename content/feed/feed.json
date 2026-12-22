@@ -1,6 +1,225 @@
 {
-  "updated": "2026-12-21T19:42:44.756Z",
+  "updated": "2026-12-22T17:25:41.402Z",
   "items": [
+    {
+      "id": "df8f59160a",
+      "date": "2026-12-21T20:38:06.000Z",
+      "added": "2026-12-22T17:25:41.396Z",
+      "source": "Lenny's Newsletter",
+      "link": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
+      "category": "pm",
+      "title": "Lenny's honest review of Claude Opus 5.6 and Sonnet 5.6",
+      "summary": "Lenny walks through hands-on testing of the two new Claude models: where each shines, where their design and product judgment falls short, and the prompting patterns that kept Opus productive on long overnight runs.",
+      "why": "You use Claude Code daily; this tells you which new model to pick for which task and how to prompt for long runs.",
+      "score": 9,
+      "mustKnow": false,
+      "related": [
+        "c2",
+        "b0"
+      ],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "8afd950883",
+      "date": "2026-12-21T23:47:39.000Z",
+      "added": "2026-12-22T17:25:41.396Z",
+      "source": "Simon Willison",
+      "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "category": "labs",
+      "title": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6",
+      "summary": "Two new Claude models land at the same prices as their predecessors but with notably stronger capabilities, plus doubled usage limits and a limit reset for subscribers over the holidays.",
+      "why": "Same price, better models and double limits directly changes your daily Claude Code work and what your team should default to.",
+      "score": 9,
+      "mustKnow": true,
+      "related": [
+        "c2",
+        "b0"
+      ],
+      "cards": [
+        {
+          "front": "Opus vs Sonnet in the Claude family",
+          "back": "Opus is the largest, most capable (and priciest per token) tier; Sonnet is the balanced mid-tier built for speed and cost at near-frontier quality."
+        },
+        {
+          "front": "What changed with Claude 5.6?",
+          "back": "Opus 5.6 and Sonnet 5.6 keep their predecessors' pricing but improve capability, and Anthropic added 2x usage limits plus a limit reset for subscribers."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What is the most notable commercial detail of the Claude 5.6 release?",
+          "options": [
+            "Capabilities improved while per-token pricing stayed the same as the previous versions",
+            "Pricing rose in line with the measured jump in benchmark performance",
+            "Opus was discontinued so that Sonnet becomes the single flagship model",
+            "Access was restricted to enterprise contracts with annual commitments"
+          ],
+          "answer": 0,
+          "why": "Anthropic shipped major capability gains at unchanged prices, and added doubled usage limits for subscribers."
+        }
+      ]
+    },
+    {
+      "id": "7ee6c19090",
+      "date": "2026-12-22T13:31:57.000Z",
+      "added": "2026-12-22T17:25:41.396Z",
+      "source": "Lenny's Newsletter",
+      "link": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+      "category": "pm",
+      "title": "Suno's CPO on AI music, rights, and retention flywheels",
+      "summary": "Jack Brody, CPO of Suno, discusses how generative AI is minting new creators, the thorny music-rights questions, why demand for PMs is climbing, and how to design retention loops that actually compound.",
+      "why": "A rare AI-native product leader on retention design and why AI is raising, not lowering, demand for PMs like you.",
+      "score": 8,
+      "mustKnow": false,
+      "related": [],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "f0ef3d66e0",
+      "date": "2026-12-21T21:20:55.000Z",
+      "added": "2026-12-22T17:25:41.396Z",
+      "source": "AWS Machine Learning Blog",
+      "link": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+      "category": "builders",
+      "title": "Calibrating an LLM judge against human experts on Bedrock",
+      "summary": "AWS shows how to align an LLM-as-a-judge evaluator with expert ratings: build a calibration set from real sessions, collect ground-truth scores, compare candidate judges, then version judge and dataset so future agent changes are measured consistently.",
+      "why": "Your production agents run on Bedrock; this is the standard way to know whether an agent change actually improved quality.",
+      "score": 8,
+      "mustKnow": true,
+      "related": [],
+      "cards": [
+        {
+          "front": "LLM-as-a-judge",
+          "back": "Using a language model to score another model's or agent's outputs automatically, instead of relying only on slow, expensive human review."
+        },
+        {
+          "front": "Why calibrate a judge?",
+          "back": "To check the judge's scores track what human experts would say; otherwise your evaluation numbers move without real quality moving."
+        },
+        {
+          "front": "Why version the eval dataset?",
+          "back": "So every future agent change is scored against the same fixed benchmark, making improvements and regressions comparable over time."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What is the point of calibrating an LLM judge against human expert ratings?",
+          "options": [
+            "To confirm the judge's automated scores agree with expert judgment before trusting them",
+            "To reduce the number of tokens the agent consumes when answering user requests",
+            "To let the judge model fine-tune the agent's weights from the collected feedback",
+            "To make the agent respond faster by caching previously evaluated answers"
+          ],
+          "answer": 0,
+          "why": "Calibration establishes that the automated scores are a credible proxy for expert opinion; it is about evaluation trust, not speed or training."
+        }
+      ]
+    },
+    {
+      "id": "1d63b742de",
+      "date": "2026-12-21T19:58:28.000Z",
+      "added": "2026-12-22T17:25:41.396Z",
+      "source": "AWS Machine Learning Blog",
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+      "category": "builders",
+      "title": "Claude Opus 5.6 and Sonnet 5.6 now on Amazon Bedrock",
+      "summary": "AWS makes both new Claude models available via Bedrock and the Claude Platform on AWS, outlining what changed in each and how teams can pair the two models in one workflow.",
+      "why": "Your production agents run on Bedrock, so this is the upgrade path your team can actually adopt.",
+      "score": 8,
+      "mustKnow": false,
+      "related": [
+        "c2"
+      ],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "f152510a41",
+      "date": "2026-12-22T03:18:21.000Z",
+      "added": "2026-12-22T17:25:41.396Z",
+      "source": "Latent Space",
+      "link": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+      "category": "labs",
+      "title": "Opus 5.6 tops the intelligence leaderboard as cost per task collapses",
+      "summary": "A roundup reports Opus 5.6 taking the #1 spot on an independent intelligence index at a fraction of rivals' cost per task, alongside developer pushback over Anthropic's new pretraining safeguards.",
+      "why": "Cost-per-task, not price-per-token, is the number to quote when you justify model choices to stakeholders.",
+      "score": 7,
+      "mustKnow": false,
+      "related": [
+        "c2",
+        "c1"
+      ],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "62afc6f113",
+      "date": "2026-12-21T19:58:55.000Z",
+      "added": "2026-12-22T17:25:41.396Z",
+      "source": "Latent Space",
+      "link": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+      "category": "pm",
+      "title": "YC's Jared Friedman on building products for agents, not humans",
+      "summary": "Y Combinator's rebuild around AI: startups now reaching roughly $2M ARR within a batch, and an argument that the next large market is software whose primary customer is an AI agent rather than a person.",
+      "why": "A concrete framing for where AI product opportunities are heading, useful for your roadmap and positioning arguments.",
+      "score": 7,
+      "mustKnow": false,
+      "related": [],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "02568edd5c",
+      "date": "2026-12-21T00:00:00.000Z",
+      "added": "2026-12-22T17:25:41.396Z",
+      "source": "Anthropic",
+      "link": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "category": "labs",
+      "title": "Anthropic trialled a 14-day hold on a frontier model's self-improvement work",
+      "summary": "Anthropic describes deliberately withholding a new frontier model from its own capabilities research for two weeks, and what that pause revealed about pacing AI self-improvement safely.",
+      "why": "Useful vocabulary for governance conversations about how fast AI capability is allowed to compound inside labs.",
+      "score": 7,
+      "mustKnow": false,
+      "related": [],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "c942bab67f",
+      "date": "2026-12-21T21:09:52.000Z",
+      "added": "2026-12-22T17:25:41.396Z",
+      "source": "Lenny's Newsletter",
+      "link": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
+      "category": "pm",
+      "title": "How I AI: weekly episode roundup on the new Claude models",
+      "summary": "The How I AI feed collects this week's episodes, headlined by a verdict that the new Claude models write excellent code but show weak design and product taste.",
+      "why": "Reinforces where to trust the model (code) and where you still own the call (taste and design).",
+      "score": 6,
+      "mustKnow": false,
+      "related": [
+        "b0"
+      ],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "f3e7113f70",
+      "date": "2026-12-22T14:02:46.000Z",
+      "added": "2026-12-22T17:25:41.396Z",
+      "source": "Google DeepMind",
+      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "category": "builders",
+      "title": "DeepMind adds a real-time security watchdog for agents",
+      "summary": "Google DeepMind shares an early assessment of a built-in oversight agent that monitors another agent's actions as they happen, aiming to catch unsafe or manipulated behaviour before it executes.",
+      "why": "Runtime guardrails are becoming a standard component of production agents; useful pattern to raise with your team.",
+      "score": 6,
+      "mustKnow": false,
+      "related": [],
+      "cards": [],
+      "quiz": []
+    },
     {
       "id": "048c2f4d81",
       "date": "2026-12-21T19:35:06.000Z",
@@ -8911,213 +9130,6 @@
       "mustKnow": false,
       "related": [
         "c1"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "86405d6d1e",
-      "date": "2026-10-22T00:00:00.000Z",
-      "added": "2026-10-23T14:43:09.861Z",
-      "source": "Anthropic",
-      "link": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-      "category": "labs",
-      "title": "Anthropic hands Agent Skills to a vendor-neutral foundation",
-      "summary": "Anthropic donated the Agent Skills standard — folder-based instructions plus files that teach an agent a repeatable task — to the Linux Foundation's Agentic AI Foundation, so other vendors' agents can adopt the same format.",
-      "why": "Skills you write for Claude Code may soon run in other agents too, so investing in them is lower-risk for your team.",
-      "score": 9,
-      "mustKnow": true,
-      "related": [
-        "b0",
-        "b1"
-      ],
-      "cards": [
-        {
-          "front": "What is an Agent Skill?",
-          "back": "A folder of instructions (plus optional scripts/files) that teaches an agent how to do a specific recurring task, loaded only when relevant."
-        },
-        {
-          "front": "Why donate a standard to a foundation?",
-          "back": "Vendor-neutral governance makes other companies willing to adopt it, so the format becomes portable instead of locked to one product."
-        },
-        {
-          "front": "Skill vs MCP server",
-          "back": "A Skill is instructions/know-how for the agent; an MCP server is a connection that gives the agent live tools and data."
-        }
-      ],
-      "quiz": [
-        {
-          "q": "What does making Agent Skills a vendor-neutral standard most directly change for a team?",
-          "options": [
-            "Skills written once can be reused across different AI coding agents",
-            "Skills run faster because the agent caches them between sessions",
-            "Skills replace the need for a model to call external tools",
-            "Skills let the agent fine-tune the underlying model on your code"
-          ],
-          "answer": 0,
-          "why": "Open, neutral governance is about portability and adoption across vendors — not speed, tool calls, or training."
-        }
-      ]
-    },
-    {
-      "id": "fd3ae03361",
-      "date": "2026-10-22T07:42:44.000Z",
-      "added": "2026-10-23T14:43:09.861Z",
-      "source": "Latent Space",
-      "link": "https://latent.space/p/ainews-openais-patch-the-planet-program/",
-      "category": "labs",
-      "title": "AI models reportedly found critical flaws in core PHP affecting much of the web",
-      "summary": "Reports say an OpenAI security program used a frontier model to uncover serious remote-code-execution bugs in core PHP, disclosed over a two-month coordinated response. Signals a shift to AI-driven vulnerability discovery at internet scale.",
-      "why": "Expect security questions about AI-found bugs and AI-written code to land on your roadmap and your Lambda/Bedrock services.",
-      "score": 8,
-      "mustKnow": true,
-      "related": [
-        "a1"
-      ],
-      "cards": [
-        {
-          "front": "Coordinated disclosure",
-          "back": "Reporting a vulnerability privately to maintainers and agreeing a timeline to patch before the details are published."
-        },
-        {
-          "front": "Why does AI change vulnerability research?",
-          "back": "Models can scan huge codebases cheaply, so both defenders and attackers find more bugs faster — patch cadence matters more."
-        }
-      ],
-      "quiz": [
-        {
-          "q": "What is 'coordinated disclosure' in software security?",
-          "options": [
-            "Privately telling maintainers about a flaw and publishing only after a fix ships",
-            "Publishing full exploit details immediately so users can defend themselves",
-            "Paying researchers a bounty before they are allowed to test a system",
-            "Rotating all production credentials after a suspected breach is detected"
-          ],
-          "answer": 0,
-          "why": "Coordinated disclosure gives maintainers time to patch before details become public; the others describe full disclosure, bug bounties, and incident response."
-        }
-      ]
-    },
-    {
-      "id": "27825e3003",
-      "date": "2026-10-22T19:00:00.000Z",
-      "added": "2026-10-23T14:43:09.861Z",
-      "source": "OpenAI",
-      "link": "https://openai.com/index/decisions-api",
-      "category": "builders",
-      "title": "OpenAI ships a 'Decisions API' for fast, cheap classification calls",
-      "summary": "A new endpoint aimed at small, low-latency judgement calls inside apps — routing, classifying, approving — rather than long generative responses, priced and tuned for high-volume decision points.",
-      "why": "Most agent latency and cost hides in small decisions; this is a pattern you can copy on Bedrock too.",
-      "score": 8,
-      "mustKnow": false,
-      "related": [
-        "c2"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "d85b259ea5",
-      "date": "2026-10-22T22:18:57.000Z",
-      "added": "2026-10-23T14:43:09.861Z",
-      "source": "Claude Code releases",
-      "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.309",
-      "category": "claude-code",
-      "title": "Claude Code 2.1.309 tightens sandbox escapes",
-      "summary": "Bug-fix release: sandboxed Bash commands no longer run shell startup files outside the sandbox, deny-write rules now follow symlinks correctly, and sandboxed or auto-accepted edits can no longer modify protected config.",
-      "why": "If you use auto-accept edits or sandboxed Bash daily, this closes paths where Claude could change things you thought were protected.",
-      "score": 6,
-      "mustKnow": false,
-      "related": [
-        "b1",
-        "a3"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "f27a2223f1",
-      "date": "2026-10-22T23:40:49.000Z",
-      "added": "2026-10-23T14:43:09.861Z",
-      "source": "Product Growth (Aakash Gupta)",
-      "link": "https://www.news.aakashg.com/p/product-manager-salary-hiring-report-2026",
-      "category": "pm",
-      "title": "2026 PM pay and hiring data, by level and region",
-      "summary": "Aakash Gupta combines Levels.fyi data with a survey of 276 PMs to map 2026 compensation by seniority, company size and country, plus where hiring demand is actually concentrated.",
-      "why": "Concrete benchmarks for your next review or job move, and a read on which PM skills the market is paying for.",
-      "score": 8,
-      "mustKnow": false,
-      "related": [],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "03f220919b",
-      "date": "2026-10-22T16:25:57.000Z",
-      "added": "2026-10-23T14:43:09.861Z",
-      "source": "AWS Machine Learning Blog",
-      "link": "https://aws.amazon.com/blogs/machine-learning/how-rescale-built-an-ai-triage-agent-with-strands-agents-and-ai-dlc/",
-      "category": "builders",
-      "title": "A structured 'AI-driven development lifecycle' used to ship a triage agent",
-      "summary": "Rescale built a test-triage agent on Bedrock with the Strands Agents framework, using AWS's AI-DLC process to break work into AI-assisted phases — and is now spreading that way of working across engineering.",
-      "why": "Closest thing to a playbook for how your Bedrock-and-Lambda team could standardise agent development, not just one-off prototypes.",
-      "score": 7,
-      "mustKnow": false,
-      "related": [
-        "a0"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "cb51b79b07",
-      "date": "2026-10-21T05:01:26.000Z",
-      "added": "2026-10-23T14:43:09.861Z",
-      "source": "Latent Space",
-      "link": "https://latent.space/p/tenex/",
-      "category": "pm",
-      "title": "Selling AI outcomes, not seats: Tenex on enterprise adoption",
-      "summary": "Alex Lieberman and CJ Hess discuss building an AI-native software lifecycle for large enterprises, charging for outcomes instead of licences, and why the hard part is the last mile of adoption.",
-      "why": "Outcome-based pricing and adoption friction are the two AI product debates you'll face in roadmap and pricing meetings.",
-      "score": 7,
-      "mustKnow": false,
-      "related": [],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "12d4585120",
-      "date": "2026-10-21T13:04:19.000Z",
-      "added": "2026-10-23T14:43:09.861Z",
-      "source": "Latent Space",
-      "link": "https://latent.space/p/claude-mods/",
-      "category": "claude-code",
-      "title": "Claude Mods and the idea of an 'attention interface'",
-      "summary": "An essay arguing agent harnesses have been designed for the model; Claude Mods instead shapes what the human sees and approves, turning the harness into an interface for directing your attention.",
-      "why": "Useful framing for designing agent UX: the product question is what the human must look at, not what the model can do.",
-      "score": 7,
-      "mustKnow": false,
-      "related": [
-        "b0"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "6018ea9507",
-      "date": "2026-10-21T06:54:09.000Z",
-      "added": "2026-10-23T14:43:09.861Z",
-      "source": "Latent Space",
-      "link": "https://latent.space/p/ainews-deepseek-deepinfer-open-source/",
-      "category": "labs",
-      "title": "DeepSeek open-sources a high-throughput inference stack",
-      "summary": "DeepSeek released DeepInfer, an open inference system claimed to serve enormous token volumes per cluster at high margin, with a fast hardware payback — more downward pressure on what model serving should cost.",
-      "why": "Inference costs set your agent's unit economics; open stacks like this push Bedrock-style pricing down over time.",
-      "score": 6,
-      "mustKnow": false,
-      "related": [
-        "c1",
-        "c2"
       ],
       "cards": [],
       "quiz": []

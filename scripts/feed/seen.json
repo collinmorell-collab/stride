@@ -12474,5 +12474,85 @@
   "6a7ddc8f7b": {
     "source": "latent-space",
     "at": "2026-12-21T19:41:04.289Z"
+  },
+  "7ee6c19090": {
+    "source": "lenny-newsletter",
+    "at": "2026-12-22T17:24:56.881Z"
+  },
+  "c942bab67f": {
+    "source": "lenny-newsletter",
+    "at": "2026-12-22T17:24:56.881Z"
+  },
+  "df8f59160a": {
+    "source": "lenny-newsletter",
+    "at": "2026-12-22T17:24:56.881Z"
+  },
+  "02568edd5c": {
+    "source": "anthropic",
+    "at": "2026-12-22T17:24:57.296Z"
+  },
+  "28d968d7b7": {
+    "source": "openai",
+    "at": "2026-12-22T17:24:57.541Z"
+  },
+  "1c9692f315": {
+    "source": "openai",
+    "at": "2026-12-22T17:24:57.541Z"
+  },
+  "996a2b0ffa": {
+    "source": "openai",
+    "at": "2026-12-22T17:24:57.541Z"
+  },
+  "2217be69bc": {
+    "source": "openai",
+    "at": "2026-12-22T17:24:57.542Z"
+  },
+  "7bf8937b38": {
+    "source": "google-ai",
+    "at": "2026-12-22T17:24:57.896Z"
+  },
+  "f3e7113f70": {
+    "source": "deepmind",
+    "at": "2026-12-22T17:24:58.068Z"
+  },
+  "27b1f68b20": {
+    "source": "claude-code",
+    "at": "2026-12-22T17:24:58.492Z"
+  },
+  "c077045303": {
+    "source": "aws-ml",
+    "at": "2026-12-22T17:24:58.598Z"
+  },
+  "f0ef3d66e0": {
+    "source": "aws-ml",
+    "at": "2026-12-22T17:24:58.598Z"
+  },
+  "1d63b742de": {
+    "source": "aws-ml",
+    "at": "2026-12-22T17:24:58.598Z"
+  },
+  "ff61a7f527": {
+    "source": "aws-ml",
+    "at": "2026-12-22T17:24:58.598Z"
+  },
+  "c051e19295": {
+    "source": "simon-willison",
+    "at": "2026-12-22T17:24:58.724Z"
+  },
+  "8afd950883": {
+    "source": "simon-willison",
+    "at": "2026-12-22T17:24:58.724Z"
+  },
+  "71cca59d69": {
+    "source": "simon-willison",
+    "at": "2026-12-22T17:24:58.724Z"
+  },
+  "f152510a41": {
+    "source": "latent-space",
+    "at": "2026-12-22T17:24:59.015Z"
+  },
+  "62afc6f113": {
+    "source": "latent-space",
+    "at": "2026-12-22T17:24:59.015Z"
   }
 }
