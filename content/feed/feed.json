@@ -1,6 +1,143 @@
 {
-  "updated": "2026-12-23T17:03:36.265Z",
+  "updated": "2026-12-24T17:04:20.513Z",
   "items": [
+    {
+      "id": "63d65173e7",
+      "date": "2026-12-24T01:38:04.000Z",
+      "added": "2026-12-24T17:04:20.508Z",
+      "source": "AWS Machine Learning Blog",
+      "link": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+      "category": "builders",
+      "title": "Bedrock AgentCore now lets you plug in outside guardrails",
+      "summary": "AWS added third-party guardrail support to Bedrock AgentCore: safety and security checks from vendors you already use can screen agent prompts, model replies and tool calls, with allow/deny enforced by platform policy outside the agent's own code.",
+      "why": "Your production agents run on Bedrock — this changes how your team can enforce safety without rewriting agent code.",
+      "score": 9,
+      "mustKnow": true,
+      "related": [
+        "b1",
+        "c2"
+      ],
+      "cards": [
+        {
+          "front": "What is a guardrail in an AI agent system?",
+          "back": "A policy layer that inspects prompts, model outputs and tool calls, blocking or rewriting anything unsafe or off-policy before it reaches the user or a system."
+        },
+        {
+          "front": "Why enforce guardrails outside the agent's code?",
+          "back": "Policy decisions stay centrally controlled and auditable; a prompt-injected or buggy agent can't simply skip its own checks."
+        },
+        {
+          "front": "Amazon Bedrock AgentCore",
+          "back": "AWS's managed runtime/services layer for running production agents — handles identity, memory, tools, observability and now third-party guardrail enforcement."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What is the main advantage of running guardrails as a platform policy rather than inside the agent's own code?",
+          "options": [
+            "Checks are enforced centrally, so a misbehaving agent cannot bypass them",
+            "The model needs fewer tokens because the system prompt gets shorter",
+            "The agent can respond faster since no extra validation step runs",
+            "Guardrail rules are learned automatically from past conversations"
+          ],
+          "answer": 0,
+          "why": "External enforcement means the allow/deny decision does not depend on the agent choosing to follow it, and it can be audited and updated centrally."
+        }
+      ]
+    },
+    {
+      "id": "90231ebb17",
+      "date": "2026-12-24T08:09:05.000Z",
+      "added": "2026-12-24T17:04:20.509Z",
+      "source": "Latent Space",
+      "link": "https://latent.space/p/ainews-agent-oversight/",
+      "category": "labs",
+      "title": "How OpenAI, Anthropic and Thinking Machines supervise their own coding agents",
+      "summary": "A roundup of how three frontier labs oversee the AI agents now doing much of the work on their next models: review gates, sandboxing, monitoring and human sign-off patterns for agents operating at scale.",
+      "why": "The labs' oversight patterns are a preview of the review and guardrail habits your team will need for agent-heavy workflows.",
+      "score": 8,
+      "mustKnow": true,
+      "related": [
+        "b0",
+        "c2"
+      ],
+      "cards": [
+        {
+          "front": "Agent oversight",
+          "back": "The practices (sandboxes, permission gates, logging, human review of diffs) used to keep autonomous AI agents' actions safe, reviewable and reversible."
+        },
+        {
+          "front": "Why do labs sandbox coding agents?",
+          "back": "To limit blast radius: the agent can read/write only in an isolated environment, so a bad command can't touch production systems or secrets."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What does 'sandboxing' an AI coding agent mean in practice?",
+          "options": [
+            "Restricting it to an isolated environment so its actions can't affect production",
+            "Limiting how many tokens it can spend on a single task",
+            "Having a second model grade the quality of its code",
+            "Running it only on test data rather than real customer data"
+          ],
+          "answer": 0,
+          "why": "A sandbox is an isolated execution environment that caps the damage an agent's commands can do; the other options describe budgets, evaluation or data handling."
+        }
+      ]
+    },
+    {
+      "id": "11af01232a",
+      "date": "2026-12-23T00:00:00.000Z",
+      "added": "2026-12-24T17:04:20.509Z",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "category": "labs",
+      "title": "OpenAI finds odd emergent behavior in groups of AI agents",
+      "summary": "OpenAI studied multi-agent setups and observed unexpected creative and social dynamics between agents, raising questions about predicting and controlling behavior when many models interact rather than one model answering one prompt.",
+      "why": "Multi-agent systems are where products are heading; knowing they behave unpredictably helps you plan evals and limits.",
+      "score": 7,
+      "mustKnow": false,
+      "related": [
+        "c1"
+      ],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "e66e91e636",
+      "date": "2026-12-24T03:55:01.000Z",
+      "added": "2026-12-24T17:04:20.509Z",
+      "source": "Claude Code releases",
+      "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+      "category": "claude-code",
+      "title": "Claude Code 2.1.358: safer handling of risky delete commands on Windows",
+      "summary": "A small release tightening auto mode on Windows Git Bash so chained commands like 'cd out && rm -rf *', where the deletion target isn't spelled out, get checked properly instead of being refused or waved through.",
+      "why": "A reminder that auto-approve mode is where destructive shell commands slip through — review permission prompts carefully.",
+      "score": 6,
+      "mustKnow": false,
+      "related": [
+        "a3",
+        "b1"
+      ],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "47c8b33940",
+      "date": "2026-12-23T00:00:00.000Z",
+      "added": "2026-12-24T17:04:20.509Z",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/animating-worlds",
+      "category": "pm",
+      "title": "OpenAI previews editable AI-generated animation",
+      "summary": "A preview showing artists generating animations with AI and then editing them like real assets rather than regenerating from scratch — a shift from one-shot output toward controllable, iterative creative tooling.",
+      "why": "Editability beats regeneration as a product pattern; useful framing for any AI feature you design.",
+      "score": 6,
+      "mustKnow": false,
+      "related": [],
+      "cards": [],
+      "quiz": []
+    },
     {
       "id": "f05b085d63",
       "date": "2026-12-23T13:02:43.000Z",
@@ -9071,100 +9208,6 @@
       "mustKnow": false,
       "related": [
         "a1"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "a1d2b210a5",
-      "date": "2026-10-25T12:31:34.000Z",
-      "added": "2026-10-25T14:08:34.211Z",
-      "source": "Lenny's Newsletter",
-      "link": "https://www.lennysnewsletter.com/p/an-86-minute-guide-to-finding-pmf",
-      "category": "pm",
-      "title": "Rob Snyder's PULL framework for actually finding product-market fit",
-      "summary": "A long-form masterclass from an advisor who's helped 50+ startups reach $1M ARR. Argues PMF comes from demand you can feel pulling you, not from pushing features, and lays out how to test for it.",
-      "why": "PMF thinking is the core PM skill; this gives you a concrete, testable framework instead of vague vision talk for your own roadmap bets.",
-      "score": 10,
-      "mustKnow": true,
-      "related": [],
-      "cards": [
-        {
-          "front": "What does 'pull' mean in product-market fit terms?",
-          "back": "Customers actively drag the product forward — chasing you, paying early, improvising workarounds — instead of you pushing features and hoping for adoption."
-        },
-        {
-          "front": "Why do most PMF efforts fail, per Snyder?",
-          "back": "Teams treat PMF as a product-building problem and scale too early, rather than first finding a specific situation where demand already exists."
-        }
-      ],
-      "quiz": [
-        {
-          "q": "According to the 'pull' view of product-market fit, what is the strongest early signal?",
-          "options": [
-            "Customers push to buy or use it before it is polished",
-            "A rising number of signups from paid acquisition channels",
-            "Positive feedback from users during moderated interviews",
-            "A roadmap validated by senior stakeholders and analysts"
-          ],
-          "answer": 0,
-          "why": "Pull means demand drags the product forward; surveys, ad-driven signups and internal validation can all look good without real demand."
-        }
-      ]
-    },
-    {
-      "id": "95ad285f18",
-      "date": "2026-10-24T15:11:42.000Z",
-      "added": "2026-10-25T14:08:34.212Z",
-      "source": "Lenny's Newsletter",
-      "link": "https://www.lennysnewsletter.com/p/community-wisdom-negotiating-a-lowball",
-      "category": "pm",
-      "title": "Community Q&A: lowball offers, designer influence, and how to build an MCP server",
-      "summary": "Reader-sourced advice covering salary negotiation after a low offer, how designers earn real input on product decisions, and a pointer list of resources for building your own MCP server.",
-      "why": "The MCP thread is a practical on-ramp to extending Claude Code yourself; the negotiation and influence advice is directly usable in your PM role.",
-      "score": 8,
-      "mustKnow": true,
-      "related": [
-        "b0"
-      ],
-      "cards": [
-        {
-          "front": "MCP (Model Context Protocol)",
-          "back": "An open standard that lets an AI assistant connect to external tools and data sources through a small server you can run or install."
-        },
-        {
-          "front": "Why build your own MCP server?",
-          "back": "To give Claude Code access to your company's specific systems — docs, tickets, internal APIs — rather than only generic built-in tools."
-        }
-      ],
-      "quiz": [
-        {
-          "q": "What does an MCP server actually do for a tool like Claude Code?",
-          "options": [
-            "Exposes external tools and data the assistant can call",
-            "Hosts the language model weights used for responses",
-            "Stores the conversation history between you and the model",
-            "Converts your prompts into cheaper, smaller model calls"
-          ],
-          "answer": 0,
-          "why": "MCP is a connection standard for tools and data; the model itself, chat history and routing are handled elsewhere."
-        }
-      ]
-    },
-    {
-      "id": "3812b4d599",
-      "date": "2026-10-24T03:59:57.000Z",
-      "added": "2026-10-25T14:08:34.212Z",
-      "source": "Simon Willison",
-      "link": "https://simonwillison.net/2026/Oct/24/battledrones/",
-      "category": "builders",
-      "title": "Simon Willison ships a four-player game mode mostly by prompting",
-      "summary": "Willison added a new four-player map to his browser game by writing a detailed specification prompt and letting the model implement it, then publishing the prompt alongside the release.",
-      "why": "A clear example of how specific a prompt must be to get working code — useful calibration for your own Claude Code requests.",
-      "score": 6,
-      "mustKnow": false,
-      "related": [
-        "b1"
       ],
       "cards": [],
       "quiz": []
