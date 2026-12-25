@@ -1,6 +1,104 @@
 {
-  "updated": "2026-12-24T17:04:20.513Z",
+  "updated": "2026-12-25T17:06:19.770Z",
   "items": [
+    {
+      "id": "3aefe50d30",
+      "date": "2026-12-24T20:38:35.000Z",
+      "added": "2026-12-25T17:06:19.765Z",
+      "source": "Product Growth (Aakash Gupta)",
+      "link": "https://www.news.aakashg.com/p/grok-bot-for-pms",
+      "category": "pm",
+      "title": "How a PM Should Run a Team of AI Agents",
+      "summary": "A practical playbook for product managers: which agents to stand up first, weekly feedback loops to make them better, and a comparison of Claude Code against rival agent bots for PM work.",
+      "why": "You already use Claude Code daily; this turns ad-hoc prompting into a repeatable system of agents you manage like direct reports.",
+      "score": 9,
+      "mustKnow": true,
+      "related": [
+        "b0",
+        "b1"
+      ],
+      "cards": [
+        {
+          "front": "What is an \"agent\" in the PM sense?",
+          "back": "An LLM given tools, instructions and a goal, which takes multiple steps on its own (reading files, running commands, calling APIs) instead of just answering one prompt."
+        },
+        {
+          "front": "Why run a learning loop on your agents?",
+          "back": "Agents drift and fail in repeatable ways; reviewing their outputs weekly and updating instructions/context files is what turns a demo into reliable daily leverage."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What most distinguishes an AI agent from a plain chatbot answer?",
+          "options": [
+            "It takes multiple steps and uses tools to reach a goal",
+            "It uses a larger model with a longer context window",
+            "It is fine-tuned on your company's internal documents",
+            "It runs locally on your machine instead of the cloud"
+          ],
+          "answer": 0,
+          "why": "Agency comes from looping over tool calls toward a goal, not from model size, fine-tuning or where it runs."
+        }
+      ]
+    },
+    {
+      "id": "ba4045c1a8",
+      "date": "2026-12-24T19:22:22.000Z",
+      "added": "2026-12-25T17:06:19.765Z",
+      "source": "Latent Space",
+      "link": "https://latent.space/p/greptile/",
+      "category": "builders",
+      "title": "Greptile's CEO on AI Taking Over Code Review",
+      "summary": "Interview with Greptile's founder: customers let the AI reviewer approve and merge pull requests sooner than the builders themselves were comfortable with, raising questions about trust, oversight and what review is actually for.",
+      "why": "Your team ships via pull requests in Bitbucket; this previews how AI review changes quality gates and where humans still need to sign off.",
+      "score": 8,
+      "mustKnow": true,
+      "related": [
+        "a5"
+      ],
+      "cards": [
+        {
+          "front": "Pull request (PR)",
+          "back": "A proposed set of code changes submitted for review before merging into the main branch. It is the main quality gate in Git-based workflows like Bitbucket."
+        },
+        {
+          "front": "Why is AI code review adoption risky?",
+          "back": "Users trust it faster than its makers do. Without a human gate on merges, subtle bugs and judgement calls about intent can slip into production."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "In a Git workflow, what happens when a pull request is merged?",
+          "options": [
+            "The proposed changes are added into the target branch",
+            "The branch is copied to a new remote repository",
+            "The changes are deployed directly to production servers",
+            "The commit history of the branch is permanently erased"
+          ],
+          "answer": 0,
+          "why": "Merging folds a branch's commits into the target branch; deployment is a separate step handled by CI/CD."
+        }
+      ]
+    },
+    {
+      "id": "c8c84f9757",
+      "date": "2026-12-25T11:31:54.000Z",
+      "added": "2026-12-25T17:06:19.765Z",
+      "source": "Simon Willison",
+      "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "category": "builders",
+      "title": "A Full Ship-It Workflow: Template, CI, and Claude Code",
+      "summary": "Simon Willison walks through his end-to-end process for building and releasing a small software package: starting from a project template, automating tests and publishing with CI, and using Claude Code along the way.",
+      "why": "A concrete, watchable example of how real code goes from empty folder to released package, useful background for talking shop with your engineers.",
+      "score": 6,
+      "mustKnow": false,
+      "related": [
+        "a0",
+        "a5"
+      ],
+      "cards": [],
+      "quiz": []
+    },
     {
       "id": "63d65173e7",
       "date": "2026-12-24T01:38:04.000Z",
@@ -9089,125 +9187,6 @@
       "related": [
         "c2",
         "a3"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "c6373e1c52",
-      "date": "2026-10-26T12:04:20.000Z",
-      "added": "2026-10-26T16:34:25.486Z",
-      "source": "Lenny's Newsletter",
-      "link": "https://www.lennysnewsletter.com/p/why-reddit-built-its-own-ai-prototyping",
-      "category": "pm",
-      "title": "How Reddit's design team prototypes with a custom Figma MCP + Cursor pipeline",
-      "summary": "Reddit's principal UX engineer walks through an in-house prototyping setup: a custom Figma MCP server feeds design context to Cursor, letting designers go from blank slate to shareable, production-shaped prototypes without touching Git.",
-      "why": "A concrete template for giving your design and PM team AI prototyping power, and a clear example of what an MCP server actually does.",
-      "score": 9,
-      "mustKnow": true,
-      "related": [
-        "b0",
-        "b1"
-      ],
-      "cards": [
-        {
-          "front": "What is an MCP server?",
-          "back": "A small service that exposes tools and data (e.g. Figma files) to an AI coding agent through the Model Context Protocol, so the agent can fetch real context instead of guessing."
-        },
-        {
-          "front": "Why build a custom MCP instead of using the default one?",
-          "back": "To shape exactly what context the model gets — design tokens, components, conventions — so output matches your production system rather than generic code."
-        },
-        {
-          "front": "'Production-shaped prototype'",
-          "back": "A prototype built with your real design system and code patterns, so engineers can reuse it rather than rebuild from scratch."
-        }
-      ],
-      "quiz": [
-        {
-          "q": "In Reddit's workflow, what role does the custom Figma MCP server play?",
-          "options": [
-            "It gives the AI coding tool structured access to design files and components",
-            "It converts Figma frames directly into a deployed web application",
-            "It fine-tunes a model on Reddit's past design decisions",
-            "It stores prototype versions so designers avoid using Git"
-          ],
-          "answer": 0,
-          "why": "MCP servers expose tools and context to an agent; the model still writes the code, and version storage or fine-tuning isn't what MCP does."
-        }
-      ]
-    },
-    {
-      "id": "2f03fd1eed",
-      "date": "2026-10-26T15:00:53.000Z",
-      "added": "2026-10-26T16:34:25.486Z",
-      "source": "Lenny's Newsletter",
-      "link": "https://www.lennysnewsletter.com/p/how-i-ai-claude-duet-honest-review",
-      "category": "pm",
-      "title": "How I AI roundup: an honest review of Claude's 'Duet' and Reddit's prototyping stack",
-      "summary": "This week's How I AI episodes pair a candid hands-on assessment of Anthropic's Duet collaboration feature with Reddit's custom AI prototyping pipeline — practical takes on where these tools help real product work and where they fall short.",
-      "why": "Short, practitioner-level reviews of the exact Anthropic tooling you use daily — useful before you push a new workflow to your team.",
-      "score": 8,
-      "mustKnow": false,
-      "related": [
-        "b0"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "edf59637f5",
-      "date": "2026-10-26T00:00:00.000Z",
-      "added": "2026-10-26T16:34:25.486Z",
-      "source": "Anthropic",
-      "link": "https://www.anthropic.com/news/s1-sec",
-      "category": "labs",
-      "title": "Anthropic files for an IPO",
-      "summary": "Anthropic submitted its S-1 registration to the SEC for a proposed public offering. The filing will expose revenue, model economics and customer concentration figures that labs have so far kept private.",
-      "why": "You build on Claude daily; public financials reveal pricing pressure, enterprise traction and how durable your core vendor really is.",
-      "score": 8,
-      "mustKnow": true,
-      "related": [
-        "c2"
-      ],
-      "cards": [
-        {
-          "front": "What is an S-1?",
-          "back": "The registration document a US company files with the SEC before going public, disclosing financials, risks and business model."
-        },
-        {
-          "front": "Why does a lab's IPO matter to product teams?",
-          "back": "Public reporting forces disclosure of revenue, margins and customer mix — signals about future pricing, roadmap stability and vendor risk."
-        }
-      ],
-      "quiz": [
-        {
-          "q": "What does filing an S-1 with the SEC indicate about a company?",
-          "options": [
-            "It is preparing to sell shares to the public",
-            "It has completed a public share offering",
-            "It is raising a private round from institutions",
-            "It is being formally audited by regulators"
-          ],
-          "answer": 0,
-          "why": "An S-1 is the pre-IPO registration statement; the offering itself has not happened yet and it isn't a private round or an audit."
-        }
-      ]
-    },
-    {
-      "id": "0c0ce1d912",
-      "date": "2026-10-25T15:10:19.000Z",
-      "added": "2026-10-26T16:34:25.486Z",
-      "source": "Simon Willison",
-      "link": "https://simonwillison.net/2026/Oct/25/seam-cutter/",
-      "category": "builders",
-      "title": "A one-off image tool built in an afternoon, as a model for AI-assisted building",
-      "summary": "Simon Willison built a niche cropping tool that slices an image and slides the halves to remove a middle section. The point is less the tool than the habit: disposable, AI-built utilities for personal workflow friction.",
-      "why": "A good mental model for your own learning — build tiny throwaway tools with Claude Code rather than waiting for a big project.",
-      "score": 6,
-      "mustKnow": false,
-      "related": [
-        "a1"
       ],
       "cards": [],
       "quiz": []
