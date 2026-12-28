@@ -1,6 +1,159 @@
 {
-  "updated": "2026-12-27T16:49:23.518Z",
+  "updated": "2026-12-28T20:40:05.569Z",
   "items": [
+    {
+      "id": "47c0defb2d",
+      "date": "2026-12-28T13:02:52.000Z",
+      "added": "2026-12-28T20:38:59.168Z",
+      "source": "Lenny's Newsletter",
+      "link": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+      "category": "pm",
+      "title": "How Loom rebuilt its Mac app from scratch in six weeks using AI coding agents",
+      "summary": "Loom engineers Zach Waugh and Rick Messer walk through rewriting the Loom desktop app with Codex and Cursor, how a tiny team split work across agents, what they reviewed by hand, and where agents failed.",
+      "why": "A concrete picture of how small teams ship real products with coding agents — directly transferable to how you brief and supervise Claude Code.",
+      "score": 9,
+      "mustKnow": true,
+      "related": [
+        "b0",
+        "b1"
+      ],
+      "cards": [
+        {
+          "front": "What made Loom's six-week Mac app rewrite possible?",
+          "back": "A tiny team using AI coding agents (Codex, Cursor) in parallel, with humans setting scope, reviewing output, and owning architecture decisions."
+        },
+        {
+          "front": "Why do small teams benefit disproportionately from coding agents?",
+          "back": "Coordination overhead stays low while output per person rises; the bottleneck shifts from writing code to specifying and reviewing it."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "In AI-assisted rewrites like Loom's, what typically becomes the main human bottleneck?",
+          "options": [
+            "Specifying intent clearly and reviewing generated code",
+            "Typing speed when editing files in the IDE",
+            "Choosing between competing programming languages",
+            "Waiting for model inference to finish running"
+          ],
+          "answer": 0,
+          "why": "Agents produce code quickly, so the scarce human work moves to writing good specs and judging the output, not producing keystrokes."
+        }
+      ]
+    },
+    {
+      "id": "0f6381c962",
+      "date": "2026-12-28T16:01:03.000Z",
+      "added": "2026-12-28T20:38:59.168Z",
+      "source": "Lenny's Newsletter",
+      "link": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
+      "category": "pm",
+      "title": "How I AI: Microsoft's bet on 'AI coworkers', plus Loom's AI playbook",
+      "summary": "This week's How I AI roundup pairs Microsoft's view of agents as persistent coworkers inside workflows with Loom's practical account of building with coding agents on a very small team.",
+      "why": "Gives you the enterprise framing for agents-as-coworkers plus a hands-on team example — useful vocabulary for your own roadmap conversations.",
+      "score": 8,
+      "mustKnow": false,
+      "related": [],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "5eda730a2e",
+      "date": "2026-12-28T16:30:45.000Z",
+      "added": "2026-12-28T20:38:59.168Z",
+      "source": "AWS Machine Learning Blog",
+      "link": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+      "category": "builders",
+      "title": "Plan for models dying: Bedrock's Active → Legacy → End-of-Life lifecycle",
+      "summary": "AWS explains that Bedrock foundation models are retired on a published schedule and recommends designing for it: inventory models by region, treat model IDs as config, keep a standing eval suite, and pre-qualify a fallback model.",
+      "why": "Your production agents run on Bedrock; a Legacy notice can break them. These four practices are a checklist you can hand your team now.",
+      "score": 9,
+      "mustKnow": true,
+      "related": [
+        "c2"
+      ],
+      "cards": [
+        {
+          "front": "Bedrock model lifecycle stages",
+          "back": "Active (fully supported) → Legacy (deprecation announced, migrate now) → End-of-Life (no longer callable)."
+        },
+        {
+          "front": "Why treat the model ID as configuration?",
+          "back": "So you can swap models without code changes when one is retired or a better/cheaper one ships."
+        },
+        {
+          "front": "What is a standing evaluation harness?",
+          "back": "A reusable test set plus scoring that lets you compare a candidate model against your current one before switching."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A Bedrock model your agent uses moves to 'Legacy'. What does that mean?",
+          "options": [
+            "It still works, but retirement is announced and you should plan migration",
+            "It has been removed and calls to it now fail immediately",
+            "It is frozen at a lower rate limit until you request an increase",
+            "It is only available in a reduced number of AWS regions"
+          ],
+          "answer": 0,
+          "why": "Legacy signals a scheduled end-of-life: the model still serves traffic, but you have a migration window before End-of-Life."
+        }
+      ]
+    },
+    {
+      "id": "e9f115e0c3",
+      "date": "2026-12-28T17:08:11.000Z",
+      "added": "2026-12-28T20:38:59.168Z",
+      "source": "AWS Machine Learning Blog",
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "category": "builders",
+      "title": "Bedrock can now run OpenAI's Codex agent loop as a managed service",
+      "summary": "Amazon Bedrock Managed Agents (preview) hosts OpenAI's Codex agent loop for you: inference and session state live in Bedrock, while tool execution stays on compute you control, enabling stateful long-running agents.",
+      "why": "Your stack is Lambda + Bedrock; this could remove the agent-loop and state plumbing your team currently builds by hand.",
+      "score": 8,
+      "mustKnow": false,
+      "related": [
+        "c2"
+      ],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "c889e5234a",
+      "date": "2026-12-28T18:05:17.000Z",
+      "added": "2026-12-28T20:38:59.168Z",
+      "source": "AWS Machine Learning Blog",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+      "category": "builders",
+      "title": "A shared MCP gateway so humans and agents access tools under one identity",
+      "summary": "WEX built an identity-aware MCP gateway on Bedrock AgentCore: Okta login fronts access to Jira, GitHub and Splunk for ~6,500 people plus agents, with every action traceable to a named human or service identity.",
+      "why": "Shows the governance pattern enterprises need before agents touch real systems — the question your security team will ask you first.",
+      "score": 7,
+      "mustKnow": false,
+      "related": [
+        "b0"
+      ],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "a0ae909045",
+      "date": "2026-12-28T15:00:00.000Z",
+      "added": "2026-12-28T20:38:59.168Z",
+      "source": "Latent Space",
+      "link": "https://latent.space/p/ai-media-2026/",
+      "category": "labs",
+      "title": "AI entertainment in 2026: viral AI songs, microdramas and explorable worlds",
+      "summary": "Latent Space's year review argues generative media crossed into mainstream consumption — AI-made music charting, AI microdramas topping viewership, and video models producing real-time navigable worlds rather than fixed clips.",
+      "why": "Useful trend context on where generative models are heading beyond text, and what consumer expectations of AI products now look like.",
+      "score": 6,
+      "mustKnow": false,
+      "related": [
+        "c2"
+      ],
+      "cards": [],
+      "quiz": []
+    },
     {
       "id": "c131aa7ec7",
       "date": "2026-12-27T11:54:04.000Z",
@@ -8746,190 +8899,122 @@
       ],
       "cards": [],
       "quiz": []
-    },
-    {
-      "id": "b0da25ea6c",
-      "date": "2026-10-28T17:00:58.000Z",
-      "added": "2026-10-29T16:40:44.965Z",
-      "source": "Google DeepMind",
-      "link": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
-      "category": "labs",
-      "title": "Google ships Gemini 4 Carbon, its new frontier model",
-      "summary": "Google DeepMind announced Gemini 4 Carbon, a new top-end model that leads several independent evaluations. Initial access is restricted to vetted cyber-defence partners rather than general availability, with wider rollout expected later.",
-      "why": "The frontier leaderboard just shifted again; you should know where Gemini sits versus Claude when choosing models for your agents.",
-      "score": 9,
-      "mustKnow": true,
-      "related": [
-        "c2"
-      ],
-      "cards": [
-        {
-          "front": "Gemini 4 Carbon",
-          "back": "Google DeepMind's newest frontier model (Oct 2026), topping independent evals; first released to trusted cyber-defence partners before broad availability."
-        },
-        {
-          "front": "Why do labs do limited 'trusted tester' releases?",
-          "back": "To test safety and misuse risk (e.g. cyber capabilities) with vetted users before opening a powerful model to everyone."
-        }
-      ],
-      "quiz": [
-        {
-          "q": "What does a 'frontier model' usually mean in AI coverage?",
-          "options": [
-            "The most capable current generation of general-purpose model from a major lab",
-            "A small model tuned to run locally on a laptop or phone",
-            "A model that only answers questions about its own training data",
-            "An open-weights model anyone can download and fine-tune freely"
-          ],
-          "answer": 0,
-          "why": "Frontier refers to the leading-edge, most capable models; size, openness and local deployment are separate dimensions."
-        }
-      ]
-    },
-    {
-      "id": "81ea71b472",
-      "date": "2026-10-28T18:28:26.000Z",
-      "added": "2026-10-29T16:40:44.965Z",
-      "source": "AWS Machine Learning Blog",
-      "link": "https://aws.amazon.com/blogs/machine-learning/building-an-agentic-ai-platform-on-amazon-bedrock-agentcore/",
-      "category": "builders",
-      "title": "AWS blueprint for running agents in production on Bedrock AgentCore",
-      "summary": "AWS published a reference architecture for a governed agent platform: a central control plane, isolated per-team environments, separate gateways for model inference and tools, and a CI/CD evaluation pipeline that must pass before an agent reaches production.",
-      "why": "Your company's agents run on Bedrock; this is the shape of a grown-up platform and gives you vocabulary for architecture conversations.",
-      "score": 9,
-      "mustKnow": true,
-      "related": [],
-      "cards": [
-        {
-          "front": "Tool gateway (agent platform)",
-          "back": "A central service agents call to reach external tools/APIs, so access, auth and logging are controlled in one place instead of per agent."
-        },
-        {
-          "front": "Evaluation gate in CI/CD",
-          "back": "An automated test step that scores an agent against a fixed set of cases; the agent can't deploy to production unless it passes."
-        }
-      ],
-      "quiz": [
-        {
-          "q": "In the AWS agent platform blueprint, what is the purpose of putting an evaluation pipeline in CI/CD?",
-          "options": [
-            "To block an agent from reaching production until it passes scored test cases",
-            "To reduce inference cost by routing requests to the cheapest available model",
-            "To let each team manage its own AWS account permissions and billing",
-            "To convert agent prompts into reusable tool definitions automatically"
-          ],
-          "answer": 0,
-          "why": "The evaluation pipeline acts as a quality gate before deployment; cost routing and account isolation are handled by other parts of the architecture."
-        }
-      ]
-    },
-    {
-      "id": "0dc3cf0b7c",
-      "date": "2026-10-28T10:00:00.000Z",
-      "added": "2026-10-29T16:40:44.965Z",
-      "source": "OpenAI",
-      "link": "https://openai.com/index/the-future-of-the-firm",
-      "category": "pm",
-      "title": "OpenAI's essay on how AI reshapes the org chart",
-      "summary": "OpenAI argues AI agents will sit beneath, beside and between human roles, changing how firms coordinate work, allocate accountability and decide what stays human. A conceptual piece about org design rather than a product announcement.",
-      "why": "Useful framing for how your PM role and team structure change when agents do a growing share of the work.",
-      "score": 8,
-      "mustKnow": false,
-      "related": [],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "d8f853e661",
-      "date": "2026-10-28T16:45:23.000Z",
-      "added": "2026-10-29T16:40:44.966Z",
-      "source": "Simon Willison",
-      "link": "https://simonwillison.net/2026/Oct/28/github-octoverse-2026/",
-      "category": "builders",
-      "title": "GitHub Octoverse 2026: agent-driven development hits new highs",
-      "summary": "GitHub's annual developer report shows record commits and pushes, with a large share now involving coding agents. It tracks language shifts, new-developer growth and how agent-assisted workflows are becoming mainstream on the platform.",
-      "why": "Hard numbers on how fast agent-written code is spreading — useful evidence when you argue for AI workflow investment.",
-      "score": 8,
-      "mustKnow": false,
-      "related": [
-        "a5"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "b0fbfced4c",
-      "date": "2026-10-28T23:23:21.000Z",
-      "added": "2026-10-29T16:40:44.966Z",
-      "source": "Simon Willison",
-      "link": "https://simonwillison.net/2026/Oct/28/ted-sanders/",
-      "category": "pm",
-      "title": "Why model rankings don't transfer between tasks",
-      "summary": "OpenAI's Ted Sanders notes that LLM ability is multidimensional — the best model at maths isn't automatically best at humour — yet much of the variation still tracks a single factor: model size.",
-      "why": "A clean mental model for reading benchmarks: pick models per task, and treat leaderboard order as task-specific.",
-      "score": 7,
-      "mustKnow": false,
-      "related": [
-        "c1",
-        "c2"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "18c36f7241",
-      "date": "2026-10-29T14:06:27.000Z",
-      "added": "2026-10-29T16:40:44.966Z",
-      "source": "Simon Willison",
-      "link": "https://simonwillison.net/2026/Oct/29/ben-hylak/",
-      "category": "pm",
-      "title": "The 'every product should be a headless MCP' joke",
-      "summary": "Ben Hylak quips that every product he uses should be a headless MCP server feeding an agent — except his own, where customers supposedly love the UI. A pointed jab at founder blind spots about interfaces.",
-      "why": "Forces the question you'll face soon: which parts of your product should be agent-callable instead of clicked by humans.",
-      "score": 7,
-      "mustKnow": false,
-      "related": [
-        "b0"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "2ad8f77a17",
-      "date": "2026-10-28T19:48:05.000Z",
-      "added": "2026-10-29T16:40:44.966Z",
-      "source": "Latent Space",
-      "link": "https://latent.space/p/supabase/",
-      "category": "builders",
-      "title": "Supabase founders on building a backend agents can use",
-      "summary": "Supabase's founders discuss why agents gravitate to their platform: instant databases, predictable APIs and auth that an AI can provision without human setup, plus what breaks when agents spin up infrastructure at scale.",
-      "why": "Concrete picture of what 'backend' means and why agent-friendly infrastructure is becoming a product category of its own.",
-      "score": 7,
-      "mustKnow": false,
-      "related": [
-        "a0"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "75e2017ed4",
-      "date": "2026-10-28T13:15:00.000Z",
-      "added": "2026-10-29T16:40:44.966Z",
-      "source": "OpenAI",
-      "link": "https://openai.com/index/openai-servicenow-partnership-expansion",
-      "category": "labs",
-      "title": "OpenAI and ServiceNow push agents into enterprise workflows",
-      "summary": "The two companies deepen their partnership: OpenAI models and agents get embedded in ServiceNow workflows, while ServiceNow processes become callable from ChatGPT and Codex in both directions.",
-      "why": "Signals the enterprise pattern to watch — agents embedded in systems of record, not standalone chat apps.",
-      "score": 6,
-      "mustKnow": false,
-      "related": [],
-      "cards": [],
-      "quiz": []
     }
   ],
   "weekly": [
+    {
+      "weekOf": "2026-12-28",
+      "created": "2026-12-28T20:40:05.565Z",
+      "headline": "Claude 5.6 lands at the same price with double the limits — and the week's real lesson is that context, not model choice, is where PM leverage lives.",
+      "script": "Good morning. Five things this week.\n\nFirst, Anthropic shipped Claude Opus 5.6 and Sonnet 5.6. The headline is the economics: same price per token as the previous versions, noticeably stronger, and usage limits doubled for subscribers. If your Claude Code setup or your Bedrock agents are pinned to an older model ID, that's a cheap upgrade conversation to have this week. Both models are already available through Bedrock.\n\nSecond, a caveat on those models. Anthropic researcher Sholto Douglas called the new model brilliant but spiky — specifically, over-cautious, fussing about rules and guardrails on harmless tasks. He says it's the biggest drag on Anthropic's own internal productivity. So when your agent hedges or refuses something obviously fine, that's a known model trait, not bad prompting on your part.\n\nThird, and my favourite of the week: Microsoft's Jacob Andreou on Lenny's podcast, on how they turned Copilot around. His argument is that enterprise AI value doesn't come from waiting for a smarter frontier model. It comes from plumbing the right organizational context into the model — docs, meetings, who's who. That's the lever you actually control as a PM, and it reframes a roadmap from model-chasing to context engineering.\n\nFourth, an operational one. AWS published guidance on foundation model end-of-life on Bedrock. Models move from Active to Legacy to End-of-Life on a published schedule. Their advice: inventory which models you use per region, treat model IDs as configuration rather than hardcoded values, keep a standing eval suite, and pre-qualify a fallback. Hand that to your team as a checklist.\n\nFifth, Loom rewrote its Mac app from scratch in six weeks using Codex and Cursor — a tiny team splitting work across agents, with deliberate human review where agents fail.\n\nAlso worth a click: Aakash Gupta's playbook on running agents like direct reports.",
+      "top5": [
+        {
+          "title": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6 — same price, double the limits",
+          "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+          "source": "Simon Willison",
+          "why": "Stronger models at unchanged per-token prices plus doubled usage limits changes what you and your team should default to in Claude Code today."
+        },
+        {
+          "title": "Anthropic researcher: Claude 5.6 is brilliant but over-cautious",
+          "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+          "source": "Simon Willison",
+          "why": "When your agent refuses or hedges on something harmless, it's a documented trait of the new model — not a failure of your prompt."
+        },
+        {
+          "title": "Microsoft's Jacob Andreou: context, not smarter models, makes AI useful at work",
+          "link": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
+          "source": "Lenny's Newsletter",
+          "why": "The Copilot turnaround story reframes your roadmap from chasing frontier models to feeding them organizational context — the lever you actually own."
+        },
+        {
+          "title": "Plan for models dying: Bedrock's Active → Legacy → End-of-Life lifecycle",
+          "link": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+          "source": "AWS Machine Learning Blog",
+          "why": "Your production agents run on Bedrock, so a Legacy notice is a live risk — and these four practices are a checklist you can hand your team now."
+        },
+        {
+          "title": "How Loom rebuilt its Mac app from scratch in six weeks using AI coding agents",
+          "link": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+          "source": "Lenny's Newsletter",
+          "why": "A concrete account of how a tiny team split real product work across coding agents, and what they still reviewed by hand — directly transferable to how you brief Claude Code."
+        }
+      ],
+      "cards": [
+        {
+          "front": "What changed with the Claude Opus 5.6 and Sonnet 5.6 release?",
+          "back": "Both models shipped at the same per-token prices as their predecessors, with meaningfully stronger capabilities, doubled usage limits for subscribers, and a holiday limit reset. They're available on Amazon Bedrock as well as Anthropic's own API."
+        },
+        {
+          "front": "Why does Claude 5.6 sometimes refuse harmless tasks?",
+          "back": "Anthropic's Sholto Douglas describes the model as 'spiky': extremely capable but over-cautious about rules and guardrails. He calls it the biggest drag on Anthropic's own internal productivity, and METR's alignment assessment noted similar agent paranoia. It's a model trait, not a prompting error."
+        },
+        {
+          "front": "Jacob Andreou's thesis on enterprise AI value (Microsoft Copilot)",
+          "back": "Value comes from feeding models the right organizational context — documents, meetings, people, workflows — rather than waiting for a stronger frontier model. For a PM, context plumbing is the controllable lever; model capability is not."
+        },
+        {
+          "front": "The Bedrock foundation model lifecycle, and how to design for it",
+          "back": "Models move Active → Legacy → End-of-Life on a published schedule. AWS recommends: inventory which models you use per region, treat model IDs as configuration rather than hardcoded values, keep a standing eval suite, and pre-qualify a fallback model before you need it."
+        },
+        {
+          "front": "What Loom's six-week Mac app rewrite shows about coding agents",
+          "back": "A very small team rebuilt the desktop app from scratch using Codex and Cursor, splitting work across multiple agents, hand-reviewing selected areas, and documenting where agents failed. The pattern: parallel delegation plus deliberate human review gates."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "On Amazon Bedrock, what is the published lifecycle a foundation model passes through before it stops serving requests?",
+          "options": [
+            "Active, then Legacy, then End-of-Life",
+            "Preview, then Active, then Retired",
+            "General, then Deprecated, then Archived",
+            "Stable, then Sunset, then Withdrawn"
+          ],
+          "answer": 0,
+          "why": "AWS publishes an Active → Legacy → End-of-Life schedule, which is why teams should treat model IDs as config and pre-qualify a fallback."
+        },
+        {
+          "q": "How did the pricing and limits of Claude Opus 5.6 and Sonnet 5.6 compare to the models they replaced?",
+          "options": [
+            "Same per-token prices, with usage limits doubled for subscribers",
+            "Higher per-token prices, offset by usage limits doubled for subscribers",
+            "Lower per-token prices, with subscriber usage limits left unchanged",
+            "Same per-token prices, with subscriber usage limits tightened somewhat"
+          ],
+          "answer": 0,
+          "why": "The release kept prices flat versus the prior generation while doubling usage limits, which is what makes it an easy upgrade decision."
+        },
+        {
+          "q": "According to Microsoft's Jacob Andreou, where does most enterprise AI value actually come from?",
+          "options": [
+            "Connecting models to organizational context like docs, meetings and people",
+            "Upgrading to each new frontier model as soon as it becomes available",
+            "Fine-tuning a base model on the company's own historical data",
+            "Routing simpler requests to smaller models to reduce per-task cost"
+          ],
+          "answer": 0,
+          "why": "His Copilot turnaround argument is that context plumbing, not raw model capability, is the lever that makes AI useful at work."
+        }
+      ],
+      "stale": [
+        {
+          "unit": "c2",
+          "note": "The pricing table ('As of September 2026': Claude Opus 5 at $5/$25 per MTok, Sonnet 5 at $2/$10) now names superseded models. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 this week at the same per-token prices as their predecessors, so the dollar figures survive but the model names and the 'as of' date need updating — and the worked example should say 'Sonnet 5.6'."
+        },
+        {
+          "unit": "c2",
+          "note": "'Tiers: big, balanced, fast' describes Claude's current family without version numbers; the current generation is Opus 5.6 / Sonnet 5.6 (Haiku 4.5 unchanged), both now live on AWS Bedrock and the Claude Platform on AWS. Worth noting the new release also doubled subscriber usage limits."
+        },
+        {
+          "unit": "c2",
+          "note": "'Effort, speed and versions' says models are 'versioned and eventually deprecated' but gives no mechanics. Add the Bedrock specifics from this week: models follow a published Active → Legacy → End-of-Life schedule, so teams should inventory models per region, keep model IDs in configuration rather than hardcoded, and pre-qualify a fallback before a Legacy notice lands."
+        },
+        {
+          "unit": "b0",
+          "note": "'Claude Code is a harness. So are Cursor, Cline and Copilot's agent mode' is still correct, but the harness list is now incomplete for this reader's stack: Amazon Bedrock Managed Agents (preview) hosts OpenAI's Codex agent loop as a managed service, keeping inference and session state in Bedrock while tool execution runs on your own compute."
+        }
+      ]
+    },
     {
       "weekOf": "2026-12-21",
       "created": "2026-12-21T19:42:44.752Z",
@@ -9764,150 +9849,28 @@
           "note": "The \"As of September 2026\" price table (Opus 5 $5/$25, Sonnet 5 $2/$10, Haiku 4.5 $1/$5) no longer reflects the current lineup: Fable 5.2 now has published per-million-token pricing of its own and is the default in Claude Code, so any cost math based on Sonnet 5 as the daily driver is out of date."
         }
       ]
-    },
-    {
-      "weekOf": "2026-11-02",
-      "created": "2026-11-02T20:01:36.815Z",
-      "headline": "Figma's PMs ship a shared AI skill library, Anthropic files to go public, and Gemini 4 Carbon takes the frontier crown",
-      "script": "Five things worth your walk this week.\n\nFirst, Lenny published the clearest look yet at how PMs actually work with AI every day. Figma growth PM Ezra Mechaber describes PM OS, a shared repository of thirty-one reusable AI skills that more than sixty product managers draw on, plus AutoXP, an agent that designs and runs growth experiments with exactly one human approval step. The lesson for you: your personal Claude Code habits are only valuable once they become shared, named skills your team can reuse. That's a quarter-sized project you could propose on Monday.\n\nSecond, Anthropic's team went on Latent Space to explain how they build agents, and the core idea is separating the model's brain from its hands. One part reasons and decides, a separate execution layer actually runs the tools. That split is what makes agents reliable at scale, and it's directly relevant to your Lambda and Bedrock agents.\n\nThird, Google DeepMind announced Gemini 4 Carbon, a new frontier model leading several independent evaluations. Access is initially limited to vetted cyber-defence partners, with broader rollout later. So the leaderboard moved, but you can't act on it yet. Worth noting before anyone quotes a model ranking as settled fact.\n\nFourth, a very practical one. AWS published how prompt caching works on Bedrock. An agent re-sends its whole context, tools, instructions and history, on every single step. Caching that stable prefix cuts both input cost and latency. This is probably the cheapest unit economics win you can ask your engineers for.\n\nFifth, Anthropic filed for an IPO at a reported two trillion dollar valuation, with around fourteen hundred percent growth, eighty-five percent gross margins, and nearly half its revenue flowing through cloud partners like AWS Bedrock. Translation: your main tool is a durable platform bet, and the Bedrock route your company already uses is strategically core, not a side channel.",
-      "top5": [
-        {
-          "title": "How Figma's PMs use AI daily: a shared 31-skill repo and an experiment-running agent",
-          "link": "https://www.lennysnewsletter.com/p/how-figmas-pms-actually-use-ai-every",
-          "source": "Lenny's Newsletter",
-          "why": "The most copyable thing you'll read this month: it turns one person's Claude Code tricks into a shared team asset plus a semi-autonomous experiment loop."
-        },
-        {
-          "title": "Anthropic on building agents: separate the model's \"brain\" from its \"hands\"",
-          "link": "https://latent.space/p/opus55/",
-          "source": "Latent Space",
-          "why": "The architectural principle behind reliable production agents, from the team that ships Claude — directly applicable to your Lambda plus Bedrock setup."
-        },
-        {
-          "title": "Google ships Gemini 4 Carbon, its new frontier model",
-          "link": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
-          "source": "Google DeepMind",
-          "why": "The frontier leaderboard moved again, but access is restricted to vetted partners, so know the news without rewriting your model choices yet."
-        },
-        {
-          "title": "Prompt caching for agents on Amazon Bedrock",
-          "link": "https://aws.amazon.com/blogs/machine-learning/groundhog-day-for-ai-agents-prompt-caching-patterns-for-using-openai-models-on-amazon-bedrock/",
-          "source": "AWS Machine Learning Blog",
-          "why": "Agents resend their whole context every step; caching the stable prefix is the cheapest cost-and-latency win you can ask your engineers for this quarter."
-        },
-        {
-          "title": "Anthropic files for a $2T IPO",
-          "link": "https://latent.space/p/ainews-anthropic-s1/",
-          "source": "Latent Space",
-          "why": "Your main work tool's vendor is going public with real profits and roughly half its revenue through cloud partners like Bedrock — that's a platform you can safely build on."
-        }
-      ],
-      "cards": [
-        {
-          "front": "What is Figma's \"PM OS\"?",
-          "back": "A shared repository of 31 reusable AI skills used by 60+ Figma PMs, paired with AutoXP — an agent that designs and runs growth experiments with a single human approval step."
-        },
-        {
-          "front": "What does \"separate the brain from the hands\" mean in agent design?",
-          "back": "Anthropic's pattern of splitting the reasoning model (decides what to do) from the execution layer that actually runs tools, which makes managed agents more reliable and safer at scale."
-        },
-        {
-          "front": "Gemini 4 Carbon: what is it and who can use it?",
-          "back": "Google DeepMind's new frontier model, leading several independent evaluations. Initial access is limited to vetted cyber-defence partners; general availability comes later."
-        },
-        {
-          "front": "What is prompt caching, and why does it matter for agents?",
-          "back": "An agent re-sends its full context (tools, instructions, history) on every step. Caching that stable prefix means you aren't charged full price or full latency for re-processing it each time — a big saving in multi-step loops."
-        },
-        {
-          "front": "Key numbers from Anthropic's S-1 filing",
-          "back": "~$2T target valuation, ~1400% growth, 85% gross margin, $1B operating profit in Q2, $134B cash, and nearly half of revenue flowing through cloud partners such as AWS Bedrock."
-        }
-      ],
-      "quiz": [
-        {
-          "q": "In an agent loop on Bedrock, what does prompt caching actually save you money on?",
-          "options": [
-            "Re-processing the stable prompt prefix that is resent on every step",
-            "Repeated user questions, by returning a previously generated answer",
-            "Older conversation turns, by summarizing them into a shorter form",
-            "Repeated tool calls, by storing and reusing each tool's output"
-          ],
-          "answer": 0,
-          "why": "Caching applies to the unchanging front of the prompt (tools, instructions, history) that the agent must resend each step; the other options describe answer caching, compaction and tool memoization."
-        },
-        {
-          "q": "Anthropic describes separating an agent's \"brain\" from its \"hands.\" What is the split?",
-          "options": [
-            "Reasoning and decision-making are kept separate from the layer that executes tools",
-            "The system prompt is kept in a separate context window from the chat history",
-            "One model generates the input embedding and another produces the output tokens",
-            "Easy requests are routed to a small model and hard ones to a larger model"
-          ],
-          "answer": 0,
-          "why": "The brain/hands split is reasoning versus tool execution; the last option describes model routing, which is a different cost-control technique."
-        },
-        {
-          "q": "How is Google DeepMind's Gemini 4 Carbon being made available at launch?",
-          "options": [
-            "Restricted to vetted cyber-defence partners, with wider rollout expected later",
-            "Released as open weights so teams can host it on their own servers",
-            "Available immediately to all cloud customers through standard API endpoints",
-            "Offered only inside consumer chat apps, with no developer API at all"
-          ],
-          "answer": 0,
-          "why": "Initial access is limited to vetted cyber-defence partners; it is neither open weights nor generally available yet."
-        }
-      ],
-      "stale": [
-        {
-          "unit": "c2",
-          "note": "The Claude tier list and the \"as of September 2026\" price table name Claude Opus 5 as the top Opus model. This week's Latent Space episode with Anthropic covers the platform engineering behind Opus 5.5, so the current Opus version — and very likely its $5 in / $25 out per MTok pricing line — needs re-checking before the lesson is trusted."
-        },
-        {
-          "unit": "c2",
-          "note": "The \"who makes the models\" and benchmarks sections treat the frontier line-up as settled. Google DeepMind announced Gemini 4 Carbon this week, which leads several independent evaluations but is initially restricted to vetted cyber-defence partners rather than generally available — worth adding as an example that 'most capable' and 'available to you' are different things."
-        },
-        {
-          "unit": "c2",
-          "note": "The pricing math example implies you always pay full input price per request. On Bedrock, prompt caching now lets an agent's stable prompt prefix be reused at reduced input cost and latency, so naive tokens-times-price estimates overstate the bill for multi-step agents."
-        },
-        {
-          "unit": "b1",
-          "note": "The section says Write, Edit and Bash are guarded by asking your permission. Claude Code 2.1.314 adds a setting that hard-blocks Write, Edit and NotebookEdit from touching files outside your working directories in every permission mode — a guard that applies even when permissions would otherwise allow it."
-        },
-        {
-          "unit": "c1",
-          "note": "The statelessness section explains that long chats cost more because the whole conversation is resent each time, but no longer reflects that caching of the resent prefix is now a standard mitigation on Bedrock and other APIs."
-        }
-      ]
     }
   ],
   "stale": [
     {
       "unit": "c2",
-      "note": "The pricing table ('As of September 2026') is out of date. Claude Code now defaults to Opus 5.6 at $4 in / $20 out per MTok (not Opus 5 at $5/$25) and Sonnet 5.6 at $2 in / $10 out. The worked example should be relabelled Sonnet 5.6; the arithmetic still holds.",
-      "flagged": "2026-12-21T19:42:44.752Z"
+      "note": "The pricing table ('As of September 2026': Claude Opus 5 at $5/$25 per MTok, Sonnet 5 at $2/$10) now names superseded models. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 this week at the same per-token prices as their predecessors, so the dollar figures survive but the model names and the 'as of' date need updating — and the worked example should say 'Sonnet 5.6'.",
+      "flagged": "2026-12-28T20:40:05.565Z"
     },
     {
       "unit": "c2",
-      "note": "The 'current family' tier list should name the 5.6 generation (Opus 5.6 / Sonnet 5.6) as the current defaults, and note that non-Anthropic options are now also callable in Bedrock — Z.ai's GLM 5.4 shipped on Bedrock this week and can be used as a coding backend.",
-      "flagged": "2026-12-21T19:42:44.752Z"
+      "note": "'Tiers: big, balanced, fast' describes Claude's current family without version numbers; the current generation is Opus 5.6 / Sonnet 5.6 (Haiku 4.5 unchanged), both now live on AWS Bedrock and the Claude Platform on AWS. Worth noting the new release also doubled subscriber usage limits.",
+      "flagged": "2026-12-28T20:40:05.565Z"
+    },
+    {
+      "unit": "c2",
+      "note": "'Effort, speed and versions' says models are 'versioned and eventually deprecated' but gives no mechanics. Add the Bedrock specifics from this week: models follow a published Active → Legacy → End-of-Life schedule, so teams should inventory models per region, keep model IDs in configuration rather than hardcoded, and pre-qualify a fallback before a Legacy notice lands.",
+      "flagged": "2026-12-28T20:40:05.565Z"
     },
     {
       "unit": "b0",
-      "note": "The context-window section should mention that current defaults carry 1M-token windows, which pushes compaction much further out than earlier Claude Code sessions implied.",
-      "flagged": "2026-12-21T19:42:44.752Z"
-    },
-    {
-      "unit": "b1",
-      "note": "The MCP description ('tools you connect, Claude calls them') is now incomplete: MCP-served Skills went generally available in 2.1.353, Claude Code can subscribe to events pushed from MCP servers (beta, 2.1.349) so tools can notify Claude rather than only being called, and settings can allow/ask/deny individual MCP tool parameters (2.1.352).",
-      "flagged": "2026-12-21T19:42:44.752Z"
-    },
-    {
-      "unit": "b1",
-      "note": "The permission-denial note can be updated: there is now a ctrl+x d shortcut to deny a blocked command or site and move on, and ctrl+x y to always allow an action that auto mode blocked, without restarting the session.",
-      "flagged": "2026-12-21T19:42:44.752Z"
+      "note": "'Claude Code is a harness. So are Cursor, Cline and Copilot's agent mode' is still correct, but the harness list is now incomplete for this reader's stack: Amazon Bedrock Managed Agents (preview) hosts OpenAI's Codex agent loop as a managed service, keeping inference and session state in Bedrock while tool execution runs on your own compute.",
+      "flagged": "2026-12-28T20:40:05.565Z"
     }
   ]
 }
