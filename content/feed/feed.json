@@ -1,6 +1,169 @@
 {
-  "updated": "2026-12-28T20:40:05.569Z",
+  "updated": "2026-12-29T17:45:26.865Z",
   "items": [
+    {
+      "id": "0eff6305aa",
+      "date": "2026-12-28T23:45:21.000Z",
+      "added": "2026-12-29T17:45:26.858Z",
+      "source": "Product Growth (Aakash Gupta)",
+      "link": "https://www.news.aakashg.com/p/ai-prototyping-stakeholder-meeting",
+      "category": "pm",
+      "title": "Live AI prototyping in meetings: six tools timed on one real feature",
+      "summary": "Aakash Gupta races Claude Code, Codex, Base44, Bolt, Antigravity and Magic Patterns to build the same feature, arguing PMs should now produce a clickable prototype during the meeting rather than writing a spec afterward.",
+      "why": "You already use Claude Code daily; this shows how to turn it into a live stakeholder-alignment tool instead of a post-meeting chore.",
+      "score": 9,
+      "mustKnow": true,
+      "related": [
+        "b0",
+        "a0"
+      ],
+      "cards": [
+        {
+          "front": "What is \"live prototyping\" for a PM?",
+          "back": "Generating a clickable UI prototype with an AI tool during the meeting itself, so stakeholders react to something real instead of a written spec."
+        },
+        {
+          "front": "Why use a prototype instead of a spec for alignment?",
+          "back": "A clickable artifact surfaces disagreement about behaviour immediately; written specs hide ambiguity until build time."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What is the main PM argument for prototyping live in a meeting with an AI tool?",
+          "options": [
+            "Stakeholders react to concrete behaviour, so ambiguity surfaces while everyone is still in the room",
+            "It removes the need for engineers to review the feature before it ships to production",
+            "Generated prototype code is usually production-ready and can be merged straight away",
+            "It guarantees the design system and accessibility standards are applied automatically"
+          ],
+          "answer": 0,
+          "why": "The value is faster, concrete alignment — not production code; AI prototypes are throwaway artifacts for decision-making."
+        }
+      ]
+    },
+    {
+      "id": "d9df964af7",
+      "date": "2026-12-29T16:50:05.000Z",
+      "added": "2026-12-29T17:45:26.858Z",
+      "source": "AWS Machine Learning Blog",
+      "link": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+      "category": "builders",
+      "title": "Giving unattended agents their own identity on Bedrock AgentCore",
+      "summary": "AWS shows how agents running without a human present can get short-lived, revocable machine credentials via OAuth client-credentials, accessing models through Bedrock AgentCore gateway inference targets instead of a person's browser login.",
+      "why": "Your production agents run on Lambda + Bedrock; this is the standard pattern for authenticating agents that nobody is watching.",
+      "score": 8,
+      "mustKnow": true,
+      "related": [
+        "a1"
+      ],
+      "cards": [
+        {
+          "front": "Machine identity (for an AI agent)",
+          "back": "Credentials belonging to the agent itself, not a human user, so access can be scoped, audited and revoked per agent."
+        },
+        {
+          "front": "OAuth 2.0 client credentials grant",
+          "back": "An auth flow where a service exchanges a client ID and secret for a short-lived access token — no human login or browser required."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Why do unattended coding agents need the OAuth client credentials grant rather than a normal user login?",
+          "options": [
+            "No human is present to complete an interactive browser sign-in, so the agent authenticates as itself",
+            "It encrypts the model's responses end-to-end so prompts cannot be read in transit",
+            "It lets the agent run without any network access to the model provider",
+            "It allows multiple agents to share one long-lived password more safely"
+          ],
+          "answer": 0,
+          "why": "Client credentials is the machine-to-machine flow: a service gets a short-lived token with no interactive login step."
+        }
+      ]
+    },
+    {
+      "id": "dde94cbe14",
+      "date": "2026-12-28T23:00:00.000Z",
+      "added": "2026-12-29T17:45:26.858Z",
+      "source": "Product Growth (Aakash Gupta)",
+      "link": "https://www.news.aakashg.com/p/ryan-glasgow-podcast",
+      "category": "pm",
+      "title": "Sprig's CEO on the five levels of AI usage for PMs",
+      "summary": "Ryan Glasgow describes a ladder of AI maturity, from basic chat prompting up to orchestrating agents, plus the four interview questions he uses to screen whether a PM candidate actually works this way.",
+      "why": "A concrete self-assessment of where your AI practice sits, and what hiring managers now expect PMs to demonstrate.",
+      "score": 8,
+      "mustKnow": false,
+      "related": [],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "c5486f4810",
+      "date": "2026-12-28T23:15:00.000Z",
+      "added": "2026-12-29T17:45:26.858Z",
+      "source": "Product Growth (Aakash Gupta)",
+      "link": "https://www.news.aakashg.com/p/rachel-dowling-podcast",
+      "category": "pm",
+      "title": "Running a business on a team of agents",
+      "summary": "Rachel Dowling walks through how she delegates recurring work to a fleet of bots, building a new one live — essentially treating agent setup as hiring, with scope, instructions and review loops.",
+      "why": "Useful mental model for moving from one-off prompts to durable agents that do repeat work for your team.",
+      "score": 7,
+      "mustKnow": false,
+      "related": [
+        "b0"
+      ],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "1c94844603",
+      "date": "2026-12-29T06:27:20.000Z",
+      "added": "2026-12-29T17:45:26.858Z",
+      "source": "Latent Space",
+      "link": "https://latent.space/p/ainews-declaude/",
+      "category": "labs",
+      "title": "Developer backlash against Anthropic as valuation hits $2T",
+      "summary": "A news roundup on souring developer sentiment toward Anthropic — pricing, limits and product changes dominating Hacker News — set against the company's soaring valuation.",
+      "why": "You depend on Claude Code daily; vendor goodwill and pricing pressure shape what your team can rely on next year.",
+      "score": 7,
+      "mustKnow": false,
+      "related": [
+        "c2"
+      ],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "bf206f71dd",
+      "date": "2026-12-28T23:30:00.000Z",
+      "added": "2026-12-29T17:45:26.858Z",
+      "source": "Product Growth (Aakash Gupta)",
+      "link": "https://www.news.aakashg.com/p/dejan-krstic-podcast",
+      "category": "pm",
+      "title": "An ex-Spotify PM prototypes while the stakeholder is still talking",
+      "summary": "Dejan Krstic demonstrates his workflow for turning a stakeholder request into a working prototype in real time, including how he frames the output so people treat it as a sketch, not a commitment.",
+      "why": "The practical companion to the tool comparison: how to actually run this without over-promising to stakeholders.",
+      "score": 7,
+      "mustKnow": false,
+      "related": [],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "42998fc413",
+      "date": "2026-12-29T16:52:04.000Z",
+      "added": "2026-12-29T17:45:26.858Z",
+      "source": "AWS Machine Learning Blog",
+      "link": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+      "category": "builders",
+      "title": "Building a \"reuse layer\" so AI work survives staff turnover",
+      "summary": "AWS proposes a governed catalog of validated prompts, pipelines and components, indexed by intent, so both humans and agents can find and reuse proven building blocks after the original engineers move on.",
+      "why": "Relevant org design thinking for your AI platform: how to stop prompt and pipeline knowledge from walking out the door.",
+      "score": 6,
+      "mustKnow": false,
+      "related": [],
+      "cards": [],
+      "quiz": []
+    },
     {
       "id": "47c0defb2d",
       "date": "2026-12-28T13:02:52.000Z",
@@ -8698,205 +8861,6 @@
       "score": 6,
       "mustKnow": false,
       "related": [],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "d820d0beaa",
-      "date": "2026-10-30T01:06:26.000Z",
-      "added": "2026-10-30T16:34:12.498Z",
-      "source": "Claude Code releases",
-      "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.314",
-      "category": "claude-code",
-      "title": "Claude Code 2.1.314 adds a hard guard against edits outside your project folder",
-      "summary": "New setting blocks Write, Edit and NotebookEdit from touching files outside your working directories in every permission mode, plus enterprise gateway routing by identity group and added guardrail options.",
-      "why": "You run Claude Code daily; this setting stops accidental edits to files outside your repo, a common and messy mistake.",
-      "score": 8,
-      "mustKnow": true,
-      "related": [
-        "b0",
-        "b1"
-      ],
-      "cards": [
-        {
-          "front": "permissions.blockWritesOutsideWorkingDirectories",
-          "back": "A Claude Code setting that makes Write/Edit/NotebookEdit refuse any file path outside your configured working directories, in every permission mode."
-        },
-        {
-          "front": "What is a 'working directory' in Claude Code?",
-          "back": "The folder(s) Claude Code is allowed to treat as your project — usually where you launched it, plus any you explicitly add."
-        }
-      ],
-      "quiz": [
-        {
-          "q": "What does blockWritesOutsideWorkingDirectories change in Claude Code?",
-          "options": [
-            "File-editing tools refuse paths outside your project folders in all permission modes",
-            "File-editing tools ask for approval once per session instead of per file",
-            "Bash commands are restricted to read-only operations across the whole machine",
-            "Edits are written to a staging copy and merged after you review a diff"
-          ],
-          "answer": 0,
-          "why": "The setting is a hard refusal on write paths outside the working directories, not a prompt, a Bash restriction, or a staging workflow."
-        }
-      ]
-    },
-    {
-      "id": "66eaaf2a56",
-      "date": "2026-10-29T16:54:52.000Z",
-      "added": "2026-10-30T16:34:12.499Z",
-      "source": "AWS Machine Learning Blog",
-      "link": "https://aws.amazon.com/blogs/machine-learning/how-moengage-turned-over-400-apis-into-agent-tools-with-agentcore-gateway/",
-      "category": "builders",
-      "title": "Turning 400 internal APIs into agent tools without blowing up context",
-      "summary": "A team exposed ~400 private REST APIs as permission-scoped agent tools via Bedrock AgentCore Gateway, using OpenAPI specs instead of custom MCP servers, Cedar policies for access, and private networking — avoiding a 400-tool context overload.",
-      "why": "Your agents run on Bedrock; this is the pattern for giving them safe access to many internal APIs without tool bloat.",
-      "score": 9,
-      "mustKnow": true,
-      "related": [
-        "b1",
-        "a1"
-      ],
-      "cards": [
-        {
-          "front": "Why can't you just give an agent 400 tools?",
-          "back": "Every tool definition consumes context window and confuses tool selection. You need a gateway that filters/searches tools and exposes only the relevant few."
-        },
-        {
-          "front": "OpenAPI spec",
-          "back": "A standard machine-readable description of a REST API's endpoints, inputs and outputs — it can be auto-converted into agent tool definitions."
-        }
-      ],
-      "quiz": [
-        {
-          "q": "Why did the team route agent tool access through a gateway rather than wiring each API directly?",
-          "options": [
-            "To avoid loading hundreds of tool definitions into the model's context at once",
-            "To let the model call APIs without any authentication or permission checks",
-            "To convert REST responses into training data for a fine-tuned model",
-            "To replace OpenAPI specs with hand-written prompts for each endpoint"
-          ],
-          "answer": 0,
-          "why": "Tool-definition bloat eats the context window and degrades tool choice; the gateway scopes permissions and surfaces only relevant tools."
-        }
-      ]
-    },
-    {
-      "id": "423d32319d",
-      "date": "2026-10-30T00:58:06.000Z",
-      "added": "2026-10-30T16:34:12.499Z",
-      "source": "Product Growth (Aakash Gupta)",
-      "link": "https://www.news.aakashg.com/p/pm-take-home-assignment-playbook",
-      "category": "pm",
-      "title": "Acing PM interview take-homes and presentations in the AI era",
-      "summary": "A breakdown of who assigns PM homework assignments, two worked examples, and how to use AI tools in the process without producing generic output that hiring managers now instantly recognize.",
-      "why": "Even if you're not job-hunting, these frameworks sharpen how you structure product proposals and presentations at work.",
-      "score": 7,
-      "mustKnow": false,
-      "related": [],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "8d9b5cf421",
-      "date": "2026-10-29T16:58:57.000Z",
-      "added": "2026-10-30T16:34:12.499Z",
-      "source": "AWS Machine Learning Blog",
-      "link": "https://aws.amazon.com/blogs/machine-learning/lend-and-borrow-resources-across-teams-with-aws-batchs-quota-management-for-sagemaker-training-jobs/",
-      "category": "builders",
-      "title": "AWS Batch can now share GPU quota across teams",
-      "summary": "New scheduling feature splits GPU capacity into per-team quota shares, automatically lends idle capacity to others, and preempts lower-priority SageMaker training jobs so urgent work runs first.",
-      "why": "Useful vocabulary on how GPU scarcity is actually managed inside companies — context for why model training timelines slip.",
-      "score": 6,
-      "mustKnow": false,
-      "related": [],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "1f3c261e4a",
-      "date": "2026-10-29T18:20:27.000Z",
-      "added": "2026-10-30T16:34:12.499Z",
-      "source": "AWS Machine Learning Blog",
-      "link": "https://aws.amazon.com/blogs/machine-learning/building-intent-driven-ui-testing-with-amazon-nova-act/",
-      "category": "builders",
-      "title": "Writing UI tests in plain English with Bedrock AgentCore",
-      "summary": "A team built a shared service where product teams describe tests in natural language and an agent drives real browsers hosted by AWS, replacing brittle scripted selectors with intent-based checks.",
-      "why": "A concrete, PM-friendly example of agents doing QA on your exact stack — plausible to pitch to your own team.",
-      "score": 7,
-      "mustKnow": false,
-      "related": [
-        "b1"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "672400a4a7",
-      "date": "2026-10-29T17:00:26.000Z",
-      "added": "2026-10-30T16:34:12.499Z",
-      "source": "Simon Willison",
-      "link": "https://simonwillison.net/2026/Oct/29/how-i-built-the-most-ai-pilled-company-in-the-world/",
-      "category": "builders",
-      "title": "Inside a company building almost entirely with agents",
-      "summary": "A founder describes running a game studio where frontier models do most of the engineering: long autonomous runs, heavy parallelism, and new workflows for reviewing work humans didn't write.",
-      "why": "A realistic look at what fully agentic product teams look like, and which human skills become the bottleneck.",
-      "score": 7,
-      "mustKnow": false,
-      "related": [],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "7bf0065ceb",
-      "date": "2026-10-29T17:00:00.000Z",
-      "added": "2026-10-30T16:34:12.499Z",
-      "source": "OpenAI",
-      "link": "https://openai.com/index/updated-model-spec",
-      "category": "labs",
-      "title": "OpenAI rewrites its Model Spec around five core values",
-      "summary": "The updated spec defines how OpenAI wants models to behave as they become more capable: exercising judgment, preserving user agency, and staying faithful to intent rather than following literal instructions.",
-      "why": "Model Specs are the product requirements doc for a model's behavior — worth reading as a PM to see how behavior is specified.",
-      "score": 7,
-      "mustKnow": false,
-      "related": [
-        "c1",
-        "c2"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "d28967fce9",
-      "date": "2026-10-29T09:00:00.000Z",
-      "added": "2026-10-30T16:34:12.499Z",
-      "source": "OpenAI",
-      "link": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
-      "category": "labs",
-      "title": "How OpenAI watches for agents going off the rails",
-      "summary": "An overview of layered monitoring used to spot misaligned model behavior and unauthorized agent actions early enough for human responders to intervene before problems compound.",
-      "why": "Monitoring and escalation design is the part of production agents PMs usually under-spec; borrow the layered approach.",
-      "score": 6,
-      "mustKnow": false,
-      "related": [],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "07b8277675",
-      "date": "2026-10-29T22:48:29.000Z",
-      "added": "2026-10-30T16:34:12.499Z",
-      "source": "Simon Willison",
-      "link": "https://simonwillison.net/2026/Oct/29/api-credits/",
-      "category": "labs",
-      "title": "OpenAI copies Anthropic's API credits perk for subscribers",
-      "summary": "Eligible ChatGPT subscription tiers now include monthly API credits, mirroring the benefit Anthropic added for Max and Team plans earlier in the month — pushing subscribers toward building with the API.",
-      "why": "If you already pay for a plan, you may have free API credits sitting unused for prototyping your own agents.",
-      "score": 6,
-      "mustKnow": false,
-      "related": [
-        "c2"
-      ],
       "cards": [],
       "quiz": []
     }
