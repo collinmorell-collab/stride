@@ -1,6 +1,155 @@
 {
-  "updated": "2026-12-29T17:45:26.865Z",
+  "updated": "2026-12-30T21:55:22.344Z",
   "items": [
+    {
+      "id": "3e6002aa05",
+      "date": "2026-12-30T19:26:23.000Z",
+      "added": "2026-12-30T21:55:22.339Z",
+      "source": "AWS Machine Learning Blog",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+      "category": "builders",
+      "title": "A logistics agent built on Bedrock AgentCore and an MCP server",
+      "summary": "A delivery company exposed its live operational data through an MCP server and ran an agent on Amazon Bedrock AgentCore, letting dispatchers ask questions in plain language and get answers or reports in under a minute.",
+      "why": "This is your exact stack: AWS Bedrock plus agents. It shows how MCP turns internal systems into tools an agent can safely call.",
+      "score": 9,
+      "mustKnow": true,
+      "related": [
+        "b0",
+        "b1"
+      ],
+      "cards": [
+        {
+          "front": "What is an MCP server?",
+          "back": "A standard wrapper around a system's data or actions so any AI agent can discover and call them as tools, without custom glue code per model."
+        },
+        {
+          "front": "What is Amazon Bedrock AgentCore?",
+          "back": "AWS's managed runtime for hosting agents: it handles sessions, memory, identity and tool connections so you don't build the agent plumbing yourself."
+        },
+        {
+          "front": "Why expose internal data via MCP instead of a custom API call?",
+          "back": "One reusable interface: the same server works for Claude Code, a Bedrock agent or any MCP client, with permissions defined in one place."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "In this architecture, what job does the MCP server actually do?",
+          "options": [
+            "Gives the agent a standard way to call the company's live data and actions",
+            "Trains a custom model on the company's historical delivery records",
+            "Stores conversation history so the agent remembers past dispatcher chats",
+            "Routes each request to the cheapest available foundation model"
+          ],
+          "answer": 0,
+          "why": "MCP standardises tool/data access for agents; training, memory and model routing are separate concerns handled elsewhere."
+        }
+      ]
+    },
+    {
+      "id": "17a126bdef",
+      "date": "2026-12-29T15:00:00.000Z",
+      "added": "2026-12-30T21:55:22.339Z",
+      "source": "Google AI",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "category": "labs",
+      "title": "Google's 2026 AI year in review: Gemini 4, Gemini Omni and more",
+      "summary": "Google published a month-by-month timeline of its sixty biggest AI launches of 2026, covering the Gemini 4 family, the multimodal Gemini Omni, device integrations and developer tooling.",
+      "why": "A fast way to refresh your mental map of the model landscape before 2027 planning, without reading a year of release notes.",
+      "score": 8,
+      "mustKnow": true,
+      "related": [
+        "c2"
+      ],
+      "cards": [
+        {
+          "front": "Why track competing model families (Gemini, Claude, GPT) as a PM?",
+          "back": "Capability, context window, latency and price differ a lot; your build-vs-buy and routing decisions depend on which family fits each task."
+        },
+        {
+          "front": "What does 'multimodal' mean for a model?",
+          "back": "It can take in and/or produce more than text — images, audio, video — in the same conversation, rather than needing separate specialist models."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What does it mean when a model is described as multimodal?",
+          "options": [
+            "It handles inputs or outputs beyond text, such as images and audio",
+            "It can be fine-tuned by customers on their own private datasets",
+            "It splits each request across several smaller specialised models",
+            "It runs on both cloud servers and on-device hardware equally well"
+          ],
+          "answer": 0,
+          "why": "Multimodal refers to the kinds of data a model can take in or produce; the others describe fine-tuning, mixture-of-experts routing and deployment options."
+        }
+      ]
+    },
+    {
+      "id": "7413416011",
+      "date": "2026-12-29T21:57:06.000Z",
+      "added": "2026-12-30T21:55:22.339Z",
+      "source": "Latent Space",
+      "link": "https://latent.space/p/dailygram/",
+      "category": "builders",
+      "title": "Why voice is becoming the next interface for AI products",
+      "summary": "Deepgram's Kwindla Hultman Kramer argues conversational, real-time voice is becoming a primary computing interface, and digs into why latency and dead air make or break a voice agent's usability.",
+      "why": "Voice agents fail on latency, not intelligence — a product constraint you should understand before scoping any voice feature.",
+      "score": 7,
+      "mustKnow": false,
+      "related": [],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "8f5e311dbe",
+      "date": "2026-12-29T15:00:00.000Z",
+      "added": "2026-12-30T21:55:22.339Z",
+      "source": "Google AI",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "category": "pm",
+      "title": "Dropbox automated launch readiness with an AI content pipeline",
+      "summary": "Dropbox replaced a roughly 40-hour manual process of assembling release notes, FAQs and support docs from 20+ systems with an AI workflow that non-technical teams own and maintain themselves.",
+      "why": "A concrete template for using agents on your own PM busywork: launch comms assembled from scattered sources, owned by non-engineers.",
+      "score": 6,
+      "mustKnow": false,
+      "related": [],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "03a6920f74",
+      "date": "2026-12-30T12:44:22.000Z",
+      "added": "2026-12-30T21:55:22.339Z",
+      "source": "Simon Willison",
+      "link": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "category": "labs",
+      "title": "Questions over whether Google's model weights were stolen",
+      "summary": "Policy researcher Helen Toner notes that Google's vague security announcement leaves open whether model weights were taken — which would be the first known theft of a frontier lab's weights.",
+      "why": "Model weights are the crown jewels; a confirmed theft would reshape AI security rules and vendor trust decisions you make.",
+      "score": 7,
+      "mustKnow": false,
+      "related": [
+        "c1"
+      ],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "965f2e280b",
+      "date": "2026-12-30T10:40:07.000Z",
+      "added": "2026-12-30T21:55:22.339Z",
+      "source": "Latent Space",
+      "link": "https://latent.space/p/ainews-gemini-4-breach/",
+      "category": "builders",
+      "title": "The themes AI engineers expect to dominate 2027",
+      "summary": "Latent Space's roundup previews the major topics shaping the AI Engineer Europe agenda for 2027 — a useful signal of where agent and tooling practice is heading next year.",
+      "why": "A cheap way to see which agent patterns practitioners think will matter next year, before they hit your roadmap.",
+      "score": 7,
+      "mustKnow": false,
+      "related": [],
+      "cards": [],
+      "quiz": []
+    },
     {
       "id": "0eff6305aa",
       "date": "2026-12-28T23:45:21.000Z",
@@ -8712,155 +8861,6 @@
       "related": [
         "a1"
       ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "3d38f84a40",
-      "date": "2026-10-31T05:00:48.000Z",
-      "added": "2026-10-31T15:37:56.172Z",
-      "source": "Latent Space",
-      "link": "https://latent.space/p/ainews-google-admits-ai-mode-hurts-search-revenue-15-500b-drop-worst-since-2004-ipo-ai-bear-market-c/",
-      "category": "labs",
-      "title": "Google admits AI answers eat into Search revenue — market wobbles",
-      "summary": "Google acknowledged that its AI Mode search experience reduces ad revenue, triggering a sharp stock drop and renewed talk of an AI-driven market correction. Signals that AI interfaces are reshaping the economics of search and distribution.",
-      "why": "Search-driven traffic and ad economics underpin many product plans; AI answers changing that affects your acquisition assumptions and roadmap bets.",
-      "score": 9,
-      "mustKnow": true,
-      "related": [
-        "c2"
-      ],
-      "cards": [
-        {
-          "front": "Why does \"AI Mode\" threaten Google's revenue?",
-          "back": "AI-generated answers reduce clicks on ad-bearing result links, so each query earns less even if usage grows."
-        },
-        {
-          "front": "What is the product-side implication of AI search answers?",
-          "back": "Less referral traffic to websites — acquisition shifts toward being cited inside AI answers rather than ranking on a results page."
-        }
-      ],
-      "quiz": [
-        {
-          "q": "Why can AI-generated search answers lower a search engine's revenue per query?",
-          "options": [
-            "Users click fewer ad-bearing result links when the answer is shown directly",
-            "Generating answers requires training a new model for every user query",
-            "Ad buyers are legally barred from bidding on AI-generated result pages",
-            "Answers are served from a cache that cannot display sponsored results"
-          ],
-          "answer": 0,
-          "why": "Search ads monetize clicks; answering in-page removes the click, so revenue per query falls even as usage rises."
-        }
-      ]
-    },
-    {
-      "id": "963a648bea",
-      "date": "2026-10-30T22:42:24.000Z",
-      "added": "2026-10-31T15:37:56.172Z",
-      "source": "AWS Machine Learning Blog",
-      "link": "https://aws.amazon.com/blogs/machine-learning/managing-amazon-bedrock-costs-end-to-end-a-playbook-for-finops-and-platform-teams/",
-      "category": "builders",
-      "title": "A practical playbook for controlling Amazon Bedrock costs",
-      "summary": "AWS outlines a five-step operating model for Bedrock spend: tag every call to an owner, make requests observable, enforce budgets, tune platform defaults (model choice, caching, token limits), and run a regular cost review.",
-      "why": "Your production agents run on Bedrock; these are the levers you can own as PM to keep unit economics from quietly breaking.",
-      "score": 8,
-      "mustKnow": true,
-      "related": [
-        "c2"
-      ],
-      "cards": [
-        {
-          "front": "What drives most LLM API cost?",
-          "back": "Tokens in and out per request — so model choice, prompt size, context reuse/caching and retries are the main cost levers."
-        },
-        {
-          "front": "Cost attribution in Bedrock",
-          "back": "Tagging each request to a team/feature owner so spend can be traced, budgeted and reviewed instead of appearing as one opaque bill."
-        }
-      ],
-      "quiz": [
-        {
-          "q": "Which change most directly reduces per-request cost of an LLM feature without removing the feature?",
-          "options": [
-            "Shortening prompts and routing simple calls to a smaller model",
-            "Increasing the maximum output token limit for every request",
-            "Adding more retries so failed calls still return an answer",
-            "Deploying the same agent into a second AWS region"
-          ],
-          "answer": 0,
-          "why": "Cost scales with tokens and model price; trimming context and right-sizing the model cuts spend directly, while retries, higher limits and extra regions add cost."
-        }
-      ]
-    },
-    {
-      "id": "1ac62f843e",
-      "date": "2026-10-31T01:01:35.000Z",
-      "added": "2026-10-31T15:37:56.172Z",
-      "source": "Claude Code releases",
-      "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.316",
-      "category": "claude-code",
-      "title": "Claude Code 2.1.316: turn off ultrathink, shared team budgets",
-      "summary": "New environment settings let you disable the `ultrathink` keyword (and a looped-feature flag), and admins can now set a pooled monthly spend budget shared across a group, layered on top of each member's individual limit.",
-      "why": "If your team shares a Claude plan, pooled budgets change how usage is governed; useful to know before someone's limit blocks work.",
-      "score": 7,
-      "mustKnow": false,
-      "related": [
-        "b0"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "168738aae1",
-      "date": "2026-10-30T21:40:03.000Z",
-      "added": "2026-10-31T15:37:56.172Z",
-      "source": "AWS Machine Learning Blog",
-      "link": "https://aws.amazon.com/blogs/machine-learning/preview-web-apps-live-as-your-coding-agent-builds-them-with-amazon-bedrock-agentcore-runtime/",
-      "category": "builders",
-      "title": "Watch a coding agent's web app update live with Bedrock AgentCore",
-      "summary": "Bedrock AgentCore session endpoints give each agent session an authenticated URL that forwards HTTP and WebSocket traffic to allowed ports, so you can preview a site in your browser as the agent edits the code behind it.",
-      "why": "A concrete pattern for giving agents a live, inspectable workspace on the AWS stack your company already runs.",
-      "score": 7,
-      "mustKnow": false,
-      "related": [
-        "a1",
-        "b1"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "25cc4c9bb2",
-      "date": "2026-10-30T09:30:00.000Z",
-      "added": "2026-10-31T15:37:56.172Z",
-      "source": "OpenAI",
-      "link": "https://openai.com/index/helping-websites-express-ai-training-preferences",
-      "category": "labs",
-      "title": "OpenAI will respect a shared robots.txt signal for AI training",
-      "summary": "OpenAI is adopting a common robots.txt signal so site owners can state whether their content may be used for AI training, with multiple providers agreeing to honor the same convention.",
-      "why": "If you own web content, this is the simple control you'd use — and it shapes what data future models can learn from.",
-      "score": 7,
-      "mustKnow": false,
-      "related": [
-        "a1"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "c7606af40d",
-      "date": "2026-10-30T09:00:00.000Z",
-      "added": "2026-10-31T15:37:56.172Z",
-      "source": "OpenAI",
-      "link": "https://openai.com/index/community-safety-report-and-new-protections-for-teens",
-      "category": "labs",
-      "title": "OpenAI adds teen safeguards and promises recurring safety reporting",
-      "summary": "OpenAI describes expanded violence-prevention safeguards in ChatGPT, earlier intervention when conversations escalate, extra protections for teenagers, and a commitment to publish regular public safety reports.",
-      "why": "Useful reference for how consumer AI products handle escalation, age signals and transparency reporting when you design your own guardrails.",
-      "score": 6,
-      "mustKnow": false,
-      "related": [],
       "cards": [],
       "quiz": []
     }
