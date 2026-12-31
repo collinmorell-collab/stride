@@ -1,6 +1,137 @@
 {
-  "updated": "2026-12-30T21:55:22.344Z",
+  "updated": "2026-12-31T17:44:15.381Z",
   "items": [
+    {
+      "id": "7a8c30dd81",
+      "date": "2026-12-31T15:38:00.000Z",
+      "added": "2026-12-31T17:44:15.377Z",
+      "source": "AWS Machine Learning Blog",
+      "link": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore/",
+      "category": "builders",
+      "title": "How Samsung runs production agents on Bedrock AgentCore (architecture)",
+      "summary": "Samsung's reliability team describes a multi-agent operations system built on Amazon Bedrock AgentCore: a managed runtime, observability, evaluation harnesses, and guardrails, with humans approving anything risky. A rare look at production agent plumbing at huge scale.",
+      "why": "Your company's agents run on Lambda + Bedrock; this is a concrete template for what 'production-grade' means beyond a working prompt.",
+      "score": 9,
+      "mustKnow": true,
+      "related": [
+        "b0",
+        "c1"
+      ],
+      "cards": [
+        {
+          "front": "What does Amazon Bedrock AgentCore provide?",
+          "back": "A managed runtime and supporting services (observability, memory, tools, guardrails) for running AI agents in production on AWS, instead of hand-rolling the infrastructure."
+        },
+        {
+          "front": "Four pillars of a dependable production agent system",
+          "back": "Managed runtime, observability (traces/logs of each step), evaluation (scoring agent output), and guardrails plus human approval for high-risk actions."
+        },
+        {
+          "front": "What is a multi-agent system?",
+          "back": "Several specialised agents (e.g. diagnose, investigate, remediate) coordinated by an orchestrator, instead of one agent trying to do everything."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "In the Samsung AIOps setup, what role do guardrails and human approval play?",
+          "options": [
+            "They block or escalate higher-risk actions before the agent executes them",
+            "They reduce model inference cost by trimming the prompt context",
+            "They rank serving configurations so deployment stays within latency budgets",
+            "They fine-tune the base model on past incident tickets each week"
+          ],
+          "answer": 0,
+          "why": "Guardrails constrain what agents may do autonomously; risky changes route to a human, which is the core safety pattern in production agent systems."
+        }
+      ]
+    },
+    {
+      "id": "0d69908df2",
+      "date": "2026-12-31T15:38:20.000Z",
+      "added": "2026-12-31T17:44:15.377Z",
+      "source": "AWS Machine Learning Blog",
+      "link": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore/",
+      "category": "builders",
+      "title": "Samsung part 2: what daily life looks like with agents in operations",
+      "summary": "The follow-up covers real day-to-day use of Samsung's agent system, how engineers' jobs shifted toward designing and supervising agents, and the staged path to letting agents act more autonomously over time.",
+      "why": "Shows the organisational side of shipping agents: roles change, and autonomy is earned gradually rather than switched on.",
+      "score": 7,
+      "mustKnow": false,
+      "related": [],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "88f667516f",
+      "date": "2026-12-30T22:00:00.000Z",
+      "added": "2026-12-31T17:44:15.377Z",
+      "source": "Product Growth (Aakash Gupta)",
+      "link": "https://www.news.aakashg.com/p/sc-moatti-podcast",
+      "category": "pm",
+      "title": "SC Moatti: the PM becomes a 'product builder' by 2030",
+      "summary": "Interview arguing AI lets one person cover work that used to need a dozen, pushing PMs toward hands-on building, and that strong product leaders increasingly reason like investors allocating bets rather than backlog managers.",
+      "why": "This is your exact career trajectory: PM who builds. Useful framing for how to position your AI-assisted work internally.",
+      "score": 8,
+      "mustKnow": true,
+      "related": [],
+      "cards": [
+        {
+          "front": "What is a 'product builder' (vs classic PM)?",
+          "back": "A PM who uses AI tools to prototype, ship and iterate directly, compressing spec→design→build handoffs that previously required a whole team."
+        },
+        {
+          "front": "What does it mean for a CPO to 'think like an investor'?",
+          "back": "Treating products and bets as a portfolio: allocating scarce resources by expected return and killing losers fast, rather than managing a feature backlog."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What does 'CPOs think like investors' mean in this discussion?",
+          "options": [
+            "Allocating effort across a portfolio of bets by expected return",
+            "Prioritising the roadmap strictly by customer request volume",
+            "Tying every feature to a quarterly OKR owned by one team",
+            "Shipping continuously and measuring success after each release"
+          ],
+          "answer": 0,
+          "why": "The investor framing is about portfolio allocation and cutting losses, not about process rituals or release cadence."
+        }
+      ]
+    },
+    {
+      "id": "54706946f5",
+      "date": "2026-12-30T22:45:31.000Z",
+      "added": "2026-12-31T17:44:15.377Z",
+      "source": "Latent Space",
+      "link": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+      "category": "builders",
+      "title": "AI agents eating healthcare billing — and insurers answering with their own",
+      "summary": "Commure's Dhruv Parthasarathy on agents automating medical billing, why a VC bought a hospital system as a live testbed, and the emerging dynamic of agents negotiating against counterparty agents.",
+      "why": "A clear example of agents in a messy regulated workflow, plus the agent-vs-agent arms race you'll soon see in other industries.",
+      "score": 7,
+      "mustKnow": false,
+      "related": [],
+      "cards": [],
+      "quiz": []
+    },
+    {
+      "id": "cbb13dcdb2",
+      "date": "2026-12-31T06:33:49.000Z",
+      "added": "2026-12-31T17:44:15.377Z",
+      "source": "Latent Space",
+      "link": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "category": "labs",
+      "title": "Alibaba's Qwen ships top-tier image and voice models — but closes them",
+      "summary": "Qwen Image 3.5 lands near the top of image generation rankings and Qwen Audio 4 leads text-to-speech, yet Alibaba dropped open weights for these releases, signalling a shift away from its open-source positioning.",
+      "why": "Keeps your model-landscape map current, and flags that 'open' labs can close once a model becomes commercially valuable.",
+      "score": 6,
+      "mustKnow": false,
+      "related": [
+        "c2"
+      ],
+      "cards": [],
+      "quiz": []
+    },
     {
       "id": "3e6002aa05",
       "date": "2026-12-30T19:26:23.000Z",
@@ -8744,122 +8875,6 @@
       "related": [
         "a1",
         "a2"
-      ],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "d0139d3297",
-      "date": "2026-11-01T13:31:36.000Z",
-      "added": "2026-11-01T16:36:48.948Z",
-      "source": "Lenny's Newsletter",
-      "link": "https://www.lennysnewsletter.com/p/how-a-19-year-old-intern-built-the",
-      "category": "pm",
-      "title": "Wispr Flow's growth engine: paid UGC, young hires, and marketers who avoid AI",
-      "summary": "Lenny interviews Hector Serrano, who joined Wispr Flow as a 19-year-old intern and built its paid creator-content growth machine. Covers hiring for raw hunger over resumes, and why great marketers resist AI-generated copy.",
-      "why": "A concrete playbook for AI-product growth and a counterpoint to 'AI writes everything' — useful when you shape go-to-market for AI features.",
-      "score": 8,
-      "mustKnow": false,
-      "related": [],
-      "cards": [],
-      "quiz": []
-    },
-    {
-      "id": "60ae10a553",
-      "date": "2026-10-31T16:14:41.000Z",
-      "added": "2026-11-01T16:36:48.948Z",
-      "source": "Lenny's Newsletter",
-      "link": "https://www.lennysnewsletter.com/p/community-wisdom-the-biggest-sources",
-      "category": "pm",
-      "title": "PM community wisdom: building a 'product harness' for AI-driven development",
-      "summary": "Lenny's community roundup covers taming PM interruptions, junior PM interviews (case study vs behavioral), and how PMs can set up a repeatable 'harness' — specs, context, guardrails — so AI coding agents produce usable product work.",
-      "why": "The harness idea maps directly onto how you brief Claude Code daily; peer practices here are immediately copyable at your job.",
-      "score": 9,
-      "mustKnow": true,
-      "related": [
-        "b0"
-      ],
-      "cards": [
-        {
-          "front": "What is a 'harness' around an AI coding agent?",
-          "back": "The scaffolding you give the agent — specs, context files, rules, tests and review steps — so its output is repeatable and production-usable, rather than ad-hoc prompting."
-        },
-        {
-          "front": "Why do PMs need a product harness, not just prompts?",
-          "back": "Prompts vary per person; a harness encodes product context and quality gates once, so any teammate (or agent run) produces consistent results."
-        }
-      ],
-      "quiz": [
-        {
-          "q": "In AI-assisted development, what does a 'harness' mainly provide?",
-          "options": [
-            "Reusable context, rules and checks that shape and verify the agent's output",
-            "A larger context window so the model can read the whole codebase at once",
-            "A fine-tuned private model trained on your company's past pull requests",
-            "A faster inference endpoint that reduces the cost of each agent run"
-          ],
-          "answer": 0,
-          "why": "A harness is scaffolding around the model — context, instructions, guardrails, verification — not a change to the model itself or its serving infrastructure."
-        }
-      ]
-    },
-    {
-      "id": "9350ae34d9",
-      "date": "2026-10-31T16:05:00.000Z",
-      "added": "2026-11-01T16:36:48.948Z",
-      "source": "Latent Space",
-      "link": "https://latent.space/p/arca/",
-      "category": "builders",
-      "title": "Agents that work for days: memory, custom harnesses, and agents that ask humans",
-      "summary": "Arca's head of AI describes production agents handling multi-day financial workflows: persistent memory across sessions, a purpose-built harness instead of an off-the-shelf framework, and agents that pause to prompt humans for input.",
-      "why": "Your Lambda+Bedrock agents are short-lived; this shows the patterns needed when real work spans days and needs human checkpoints.",
-      "score": 8,
-      "mustKnow": true,
-      "related": [
-        "b1"
-      ],
-      "cards": [
-        {
-          "front": "Long-horizon agent",
-          "back": "An agent whose task spans hours or days and multiple sessions, so it needs persistent memory, state storage and resumability rather than a single context window."
-        },
-        {
-          "front": "'Agents prompt people' pattern",
-          "back": "The agent pauses and asks a human for a decision or missing data, then resumes — turning humans into a tool the agent can call."
-        },
-        {
-          "front": "Why build a custom harness?",
-          "back": "Generic frameworks hide control over memory, retries and tool permissions; a custom harness lets you tune reliability for your specific workflow."
-        }
-      ],
-      "quiz": [
-        {
-          "q": "Why does a multi-day agent workflow need persistent memory outside the model?",
-          "options": [
-            "Context windows reset between sessions, so state must be stored and reloaded",
-            "Models forget their system prompt after a fixed number of tool calls",
-            "Persistent memory is required before an agent can call any external tool",
-            "Long outputs degrade model weights unless results are written to a database"
-          ],
-          "answer": 0,
-          "why": "An LLM is stateless between runs; anything that must survive across sessions has to be saved externally and fed back in as context."
-        }
-      ]
-    },
-    {
-      "id": "0def4a2fca",
-      "date": "2026-10-31T23:15:22.000Z",
-      "added": "2026-11-01T16:36:48.948Z",
-      "source": "Simon Willison",
-      "link": "https://simonwillison.net/2026/Oct/31/how-we-took-over-chatgpt-accounts/",
-      "category": "labs",
-      "title": "Researchers hijacked ChatGPT accounts via the artifacts/canvas feature",
-      "summary": "Parameter Labs found a flaw in how ChatGPT renders artifacts (canvas-style documents) that allowed account takeover. A reminder that AI features rendering model-generated content create new attack surfaces.",
-      "why": "If your agents render model output in a UI, the same class of bug applies — worth raising with your engineers as a security review item.",
-      "score": 6,
-      "mustKnow": false,
-      "related": [
-        "a1"
       ],
       "cards": [],
       "quiz": []
